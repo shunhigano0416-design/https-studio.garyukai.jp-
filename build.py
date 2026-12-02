@@ -51,7 +51,7 @@ img{max-width:100%;display:block}a{color:inherit}
 .navr{display:flex;gap:22px;font-family:var(--sans);font-size:12px;letter-spacing:.1em}
 .navr a{color:var(--ink2);text-decoration:none}.navr a:hover{color:var(--shu)}
 main{padding:clamp(26px,4vw,44px) 0 clamp(48px,7vw,80px)}
-.eyecatch{width:100%;aspect-ratio:16/8;object-fit:cover;margin:0 0 24px;display:block}
+.eyecatch{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;margin:0 0 24px;display:block}
 .eyebrow{font-family:var(--mincho);font-weight:700;font-size:14px;letter-spacing:.08em;color:var(--shu);display:block}
 h1{font-family:var(--mincho);font-weight:800;font-size:clamp(28px,4.6vw,44px);line-height:1.3;letter-spacing:.01em;margin:10px 0 0;text-wrap:pretty}
 .byline{margin:18px 0 0;font-size:13.5px;color:var(--faint)}
@@ -98,7 +98,7 @@ h1{font-family:var(--mincho);font-weight:800;font-size:clamp(28px,4.6vw,44px);li
 .card{display:flex;flex-direction:column;text-decoration:none;background:var(--surface);border:1px solid var(--line);border-radius:7px;box-shadow:var(--shadow-h);overflow:hidden;transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s,border-color .25s}
 .card:hover{transform:translateY(-4px);border-color:var(--shu)}
 .card .thumb{border-bottom:1px solid var(--line2)}
-.card .thumb{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.card .thumb{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
 .card .body{padding:clamp(18px,2vw,22px)}
 .card .k{font-family:var(--mincho);font-weight:700;font-size:12px;letter-spacing:.06em;color:var(--shu)}
 .card h3{font-family:var(--mincho);font-weight:800;font-size:19px;margin:7px 0 0;color:var(--ink);line-height:1.4}
@@ -410,7 +410,7 @@ def build_article(a,lang,arts=None):
             rel_html=(f'<hr class="divider"><p class="eyebrow">{rtitle}</p>'
                       f'<div class="cards">'+"".join(card(x,lang) for x in picked)+'</div>')
     h=head(lang,title,desc,url,alt_ja,alt_en,ld,image=img,extra=extra)
-    page=(h+f'<img class="eyecatch" src="{img}" alt="{esc(title)}" width="1200" height="600" decoding="async" fetchpriority="high">'
+    page=(h+f'<img class="eyecatch" src="{img}" alt="{esc(title)}" width="1200" height="675" decoding="async" fetchpriority="high">'
           f'<p class="eyebrow">{esc(eyebrow)}</p><h1>{esc(title)}</h1>'
           f'<p class="byline">{by}</p>'
           + f'<p class="pubdate"><time datetime="{date}">{("公開 " if lang=="ja" else "Published ")}{disp_date(date)}</time>'
