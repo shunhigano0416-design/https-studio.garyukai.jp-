@@ -12,7 +12,7 @@ excerpt_ja: "「良い字」とは何か、なぜ古代文字に惹かれるの�
 excerpt_en: "What makes a hand truly good, why a calligrapher is drawn to the ancient scripts, and what it means to live by the brush — Taku Higano, third-generation head of Garyukai, speaks candidly."
 desc_ja: "書家・日賀野 琢へのインタビュー。「うまい字」と「良い字」の違い、篆書・隷書など古代文字の魅力、そして「書道家になるには」という問いまで、臥龍会 三代目が率直に語ります。"
 desc_en: "An interview with calligrapher Taku Higano: the difference between a skilled and a good hand, the allure of the ancient seal and clerical scripts, and how one becomes a calligrapher — answered candidly by the third-generation head of Garyukai."
-answer_ja: "「書道家」に免許は要りません。やりたいと思えば、いつでも始められます。ただし人に教えるには、自分も学び続けること——そこだけは欠かせません。"
+answer_ja: "「書道家」に免許は要りません。やりたいと思えば、いつでも始められます。ただし人に教えるには、自分も学び続けること。そこだけは欠かせません。"
 answer_en: "There is no licence to become a calligrapher — if you wish to, you may begin at any time. But to teach others, you must keep learning yourself; that alone is indispensable."
 faq_ja:
   - q: "書道家になるにはどうすればいいですか？"

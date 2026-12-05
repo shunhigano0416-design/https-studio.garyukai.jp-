@@ -15,7 +15,7 @@ excerpt_ja: 漢字には五つの書体があります。最古の篆書から�
 excerpt_en: Kanji have five scripts, from the ancient seal script to standard, semi-cursive and cursive — including the surprising order in which they were born.
 desc_ja: 漢字の書体は五つ（五体）。篆書・隷書・楷書・行書・草書を入門解説します。最古の篆書と小篆、篆額・篆刻に残る理由、そして楷・行・草の意外な誕生順まで、臥龍会 三代目・日賀野琢がやさしく語ります。
 desc_en: An introduction to the five scripts of kanji — seal, clerical, standard, semi-cursive and cursive — including small seal script, why seal survives in seals and monument titles, and the surprising order of their birth.
-answer_ja: "現在使われている漢字の書体は5つ（五体）——篆書・隷書・楷書・行書・草書です。日常では主に楷書・行書・草書が使われ、歴史的には篆書が最も古く、楷書が最後に整えられました。"
+answer_ja: "現在使われている漢字の書体は5つ（五体）。篆書・隷書・楷書・行書・草書です。日常では主に楷書・行書・草書が使われ、歴史的には篆書が最も古く、楷書が最後に整えられました。"
 answer_en: "There are five scripts (gotai): seal, clerical, standard, semi-cursive and cursive. Today we mainly use standard, semi-cursive and cursive — seal is the oldest, and standard was the last to be refined."
 faq_ja:
   - q: "現在使われている漢字の書体はいくつありますか？"
@@ -31,10 +31,10 @@ faq_en:
     a: "Standard (kaisho) keeps every stroke distinct; semi-cursive (gyosho) loosens it a little; cursive (sosho) simplifies further into a flowing, joined hand."
   - q: "Which of the five scripts is the oldest?"
     a: "Seal script (tensho), which still holds the pictograph. Standard was the last to be refined — and surprisingly, cursive and semi-cursive were born before it."
-body_ja: '漢字には、五つの書体——「五体」があります。篆書（てんしょ）・隷書（れいしょ）・楷書（かいしょ）・行書（ぎょうしょ）・草書（そうしょ）。まずは、一番古い篆書から見ていきましょう。
+body_ja: '漢字には五つの書体、いわゆる「五体」があります。篆書（てんしょ）・隷書（れいしょ）・楷書（かいしょ）・行書（ぎょうしょ）・草書（そうしょ）。まずは、一番古い篆書から見ていきましょう。
 
 
-  ## 篆書——もっとも古く、象形の面影を残す
+  ## 篆書　もっとも古く、象形の面影を残す
 
 
   篆書は、五体のなかで最も古い書体です。先にお話しした“絵のような”記号的な文字も、大きくは篆書の仲間。その完成形が、秦の始皇帝が統一した「小篆（しょうてん）」です。さらにさかのぼれば、甲骨文字や、青銅器に鋳造された「金文（きんぶん）」もあります。ひと言でいえば、最も古く、[象形](https://studio.garyukai.jp/journal/kanji-origins/)の面影が色濃く残る書体です。
@@ -43,7 +43,7 @@ body_ja: '漢字には、五つの書体——「五体」があります。篆�
   やがて隷書の時代になると、篆書は日常では使われなくなります。けれど、その荘厳さは失われませんでした。石碑の題字＝「篆額（てんがく）」に、そして印の世界＝「篆刻（てんこく）」に。公的で神秘的な場面にこそ、篆書は今も生き続けています。
 
 
-  ## 楷・行・草——そして「意外な順番」
+  ## 楷・行・草　そして「意外な順番」
 
 
   一言でいえば、こうです。
@@ -65,7 +65,7 @@ body_ja: '漢字には、五つの書体——「五体」があります。篆�
   ## どの書体を選ぶか
 
 
-  作品では、用途や込めたい雰囲気に合わせて書体を選びます。荘厳さや格式には篆書・隷書、明快さには楷書、やわらかな動きには行書・草書。この一枚にどの書体がふさわしいか——相談は、いつもそこから始まります。
+  作品では、用途や込めたい雰囲気に合わせて書体を選びます。荘厳さや格式には篆書・隷書、明快さには楷書、やわらかな動きには行書・草書。この一枚にどの書体がふさわしいか。相談は、いつもそこから始まります。
 
 
   書体の世界は、知るほどに奥深いもの。作品のご依頼や書道体験のご相談は、[いつでもこちらへ](https://studio.garyukai.jp/#contact)。'
