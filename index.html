@@ -141,7 +141,7 @@ a{color:inherit}
 @media(max-width:680px){.oneline{white-space:normal;max-width:100%;text-wrap:balance}}
 
 /* reveal */
-.reveal{opacity:0;transform:translateY(24px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal{opacity:1;transform:none}
 .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}
   .hero-img{animation:none;transform:none}.scrollcue span{animation:none}}
@@ -264,11 +264,11 @@ a.tag:hover{color:var(--shu)}
 .jcta-btn:hover{background:var(--shu-deep);transform:translateY(-1px)}
 .flow-head{font-family:var(--mincho);font-weight:800;font-size:clamp(20px,2.4vw,26px);color:var(--ink);margin:clamp(40px,6vw,72px) 0 0;text-align:center}
 .flow{margin-top:clamp(26px,3.5vw,40px);display:grid;grid-template-columns:repeat(4,1fr);gap:28px;align-items:stretch}
-.fstep{background:var(--surface);border:1px solid var(--line2);border-radius:3px;box-shadow:var(--shadow);padding:clamp(26px,2.8vw,32px) clamp(16px,1.6vw,20px);text-align:center;position:relative}
+.fstep{background:none;border:none;border-radius:0;box-shadow:none;padding:clamp(18px,2.2vw,24px) clamp(14px,1.4vw,18px);text-align:center;position:relative}
 .fstep:not(:last-child)::after{content:"→";position:absolute;top:50%;right:-20px;transform:translateY(-50%);color:var(--faint);font-size:18px;line-height:1;pointer-events:none}
 .ficon{width:52px;height:52px;margin:0 auto;color:var(--shu);display:flex;align-items:center;justify-content:center}
 .ficon svg{width:40px;height:40px}
-.fn{display:block;margin-top:12px;font-family:var(--mincho);font-weight:800;font-size:13px;letter-spacing:.1em;color:var(--shu)}
+.fn{display:block;margin-top:0;font-family:var(--mincho);font-weight:800;font-size:13px;letter-spacing:.1em;color:var(--shu)}
 .fstep h4{font-family:var(--mincho);font-weight:800;font-size:16px;margin:4px 0 0;color:var(--ink)}
 .fstep p{margin:8px 0 0;font-size:13px;line-height:1.8;color:var(--ink2)}
 @media(max-width:720px){.flow{grid-template-columns:1fr 1fr;gap:16px}.fstep:not(:last-child)::after{display:none}}
@@ -359,7 +359,7 @@ footer{background:var(--bg2);border-top:1px solid var(--line);padding:66px 0 52p
 <header class="hero" id="top">
   <div class="hero-img" style="background-image:url('/assets/img_f047b20968b9.jpg')"></div>
   <div class="wrap">
-    <p class="eyebrow">書道研究 臥龍会 &middot; Since 1940</p>
+    <p class="eyebrow">書道研究 臥龍会</p>
     <h1>一本の線に、<br>想いをのせて。</h1>
     <p class="sub"><span class="nb">一つの点に、</span><span class="nb">心をこめて。</span><span class="nb">80余年、</span><span class="nb">文字を通して</span><span class="nb">個性と向き合ってきた</span><span class="nb">書道会です。</span></p>
     <span class="en">The Art of Japanese Calligraphy</span>
@@ -377,7 +377,7 @@ footer{background:var(--bg2);border-top:1px solid var(--line);padding:66px 0 52p
       <p class="eyebrow">臥龍会とは</p>
       <h2 style="font-size:clamp(26px,4vw,48px);white-space:nowrap">80余年、書と歩んできた。</h2>
       <p class="lead about-lead" style="margin-top:24px"><span class="nb">1940 年、</span><span class="nb">書道教育の普及と研究を</span><span class="nb">目的に設立。</span><span class="nb">月刊競書誌「臥龍」は</span><span class="nb">通巻 1,850 号を超え、</span><span class="nb">全国の同種書道誌の</span><span class="nb">最古参として</span><span class="nb">発行を続けています。</span><span class="nb">国内約 130 箇所の支部で</span><span class="nb">教室が開講し、</span><span class="nb">約 2,000 名の会員が、</span><span class="nb">今日も書と向き合っています。</span></p>
-      <p style="margin-top:22px"><a href="/journal/garyukai-85-years/" style="font-family:var(--mincho);font-weight:800;font-size:16px;color:var(--shu);text-decoration:none;letter-spacing:.04em">臥龍会 八十五年の歩みを読む →</a></p>
+      <p style="margin-top:22px"><a href="/journal/garyukai-85-years/" style="font-family:var(--mincho);font-weight:800;font-size:16px;color:var(--shu);text-decoration:none;letter-spacing:.04em">臥龍会 八十五年の歩みを読む</a></p>
     </div>
     <div class="stats tabnum reveal">
       <div class="stat"><div class="num">1940<small>年</small></div><div class="cap">設立｜FOUNDED</div></div>
@@ -419,7 +419,7 @@ footer{background:var(--bg2);border-top:1px solid var(--line);padding:66px 0 52p
           <a class="tag" href="http://www.shoren.jp/" target="_blank" rel="noopener noreferrer">全日本書道連盟 監事</a><a class="tag" href="https://www.kensinn.org/" target="_blank" rel="noopener noreferrer">謙慎書道会 副事務局長</a>
           <a class="tag" href="https://www.saigaku.ac.jp/" target="_blank" rel="noopener noreferrer">埼玉学園大学 講師</a>
         </div>
-        <a class="ceo-more" href="/about/higano-taku/"><span class="cm-t">臥龍会の系譜と、三代目の歩み</span><span class="cm-d">初代 日賀野東華・二代 日賀野溥・三代 日賀野 <span class="name-jp">琢</span>。日賀野 <span class="name-jp">琢</span>のあゆみと作品への姿勢を、詳しくご紹介します。</span><span class="cm-btn">詳しく見る →</span></a>
+        <a class="ceo-more" href="/about/higano-taku/"><span class="cm-t">臥龍会の系譜と、三代目の歩み</span><span class="cm-d">初代 日賀野東華・二代 日賀野溥・三代 日賀野 <span class="name-jp">琢</span>。日賀野 <span class="name-jp">琢</span>のあゆみと作品への姿勢を、詳しくご紹介します。</span><span class="cm-btn">詳しく見る</span></a>
       </div>
     </div>
   </div>
@@ -431,8 +431,8 @@ footer{background:var(--bg2);border-top:1px solid var(--line);padding:66px 0 52p
       <h2 class="oneline">読み物　書家に聞く</h2>
       <p class="lead"><span class="nb">臥龍会 三代目・日賀野<span class="name-jp">琢</span>の言葉で、</span><span class="nb">書道の奥深さをお伝えします。</span></p>
     </div>
-    <div class="jgrid reveal"><!--JCARDS--><a class="jhero" href="https://studio.garyukai.jp/journal/shodo-unesco-registered/"><div class="jthumb"><img loading="lazy" decoding="async" src="https://studio.garyukai.jp/assets/img_shodo-unesco-life.jpg" alt="書道、ユネスコ無形文化遺産に正式登録　暮らしに根づく手書き文化を世界へ"></div><div class="jbody"><span class="jcat">お知らせ</span><h3>書道、ユネスコ無形文化遺産に正式登録　暮らしに根づく手書き文化を世界へ</h3><p>2026年12月1日、日本の「書道」がユネスコ無形文化遺産に正式登録されました。書き初めや年賀状、熨斗袋など、暮らしに根づく手書き文化が世界に認められた意義と、書を世界へ広げる臥龍会 三代目・日賀野 <span class="name-jp">琢</span>の想いをお伝えします。</p><time class="jdate" datetime="2026-12-01">2026.12.01</time><span class="jmore">続きを読む →</span></div></a><div class="jlist"><a class="jrow" href="https://studio.garyukai.jp/journal/taku-higano-interview/"><span class="jrow-t">書家・日賀野 <span class="name-jp">琢</span>に聞く　「良い字」、古代文字、そして書で生きること</span><time class="jdate" datetime="2026-11-28">2026.11.28</time></a><a class="jrow" href="https://studio.garyukai.jp/journal/garyukai-85-years/"><span class="jrow-t">臥龍会 八十五年の歩み　墨とともに歩んだ家族と仲間の物語</span><time class="jdate" datetime="2026-10-25">2026.10.25</time></a><a class="jrow" href="https://studio.garyukai.jp/journal/what-is-shodo/"><span class="jrow-t">書道とは何か？　習字・カリグラフィーとの違い</span><time class="jdate" datetime="2026-10-14">2026.10.14</time></a><a class="jrow" href="https://studio.garyukai.jp/journal/kanji-origins/"><span class="jrow-t">象形文字とは？　漢字のはじまりと成り立ちのはなし</span><time class="jdate" datetime="2026-10-14">2026.10.14</time></a><a class="jrow" href="https://studio.garyukai.jp/journal/five-scripts/"><span class="jrow-t">漢字の五つの書体（五体）入門　篆書・隷書・楷書・行書・草書</span><time class="jdate" datetime="2026-10-14">2026.10.14</time></a></div><a class="jmore-all" href="https://studio.garyukai.jp/journal/">そのほかの記事はこちら →</a><!--/JCARDS--></div>
-    <div class="jcta reveal"><h3>御社の場面に、書を。</h3><p>ロゴや記念品、空間を飾る一点から、企業研修や講演まで。まずは、お話を聞かせてください。</p><a class="jcta-btn" href="#contact">お問い合わせはこちら →</a></div>
+    <div class="jgrid reveal"><!--JCARDS--><a class="jhero" href="https://studio.garyukai.jp/journal/shodo-unesco-registered/"><div class="jthumb"><img loading="lazy" decoding="async" src="https://studio.garyukai.jp/assets/img_shodo-unesco-life.jpg" alt="書道、ユネスコ無形文化遺産に正式登録　暮らしに根づく手書き文化を世界へ"></div><div class="jbody"><span class="jcat">お知らせ</span><h3>書道、ユネスコ無形文化遺産に正式登録　暮らしに根づく手書き文化を世界へ</h3><p>2026年12月1日、日本の「書道」がユネスコ無形文化遺産に正式登録されました。書き初めや年賀状、熨斗袋など、暮らしに根づく手書き文化が世界に認められた意義と、書を世界へ広げる臥龍会 三代目・日賀野 <span class="name-jp">琢</span>の想いをお伝えします。</p><time class="jdate" datetime="2026-12-01">2026.12.01</time><span class="jmore">続きを読む</span></div></a><div class="jlist"><a class="jrow" href="https://studio.garyukai.jp/journal/taku-higano-interview/"><span class="jrow-t">書家・日賀野 <span class="name-jp">琢</span>に聞く　「良い字」、古代文字、そして書で生きること</span><time class="jdate" datetime="2026-11-28">2026.11.28</time></a><a class="jrow" href="https://studio.garyukai.jp/journal/garyukai-85-years/"><span class="jrow-t">臥龍会 八十五年の歩み　墨とともに歩んだ家族と仲間の物語</span><time class="jdate" datetime="2026-10-25">2026.10.25</time></a><a class="jrow" href="https://studio.garyukai.jp/journal/what-is-shodo/"><span class="jrow-t">書道とは何か？　習字・カリグラフィーとの違い</span><time class="jdate" datetime="2026-10-14">2026.10.14</time></a><a class="jrow" href="https://studio.garyukai.jp/journal/kanji-origins/"><span class="jrow-t">象形文字とは？　漢字のはじまりと成り立ちのはなし</span><time class="jdate" datetime="2026-10-14">2026.10.14</time></a><a class="jrow" href="https://studio.garyukai.jp/journal/five-scripts/"><span class="jrow-t">漢字の五つの書体（五体）入門　篆書・隷書・楷書・行書・草書</span><time class="jdate" datetime="2026-10-14">2026.10.14</time></a></div><a class="jmore-all" href="https://studio.garyukai.jp/journal/">そのほかの記事はこちら</a><!--/JCARDS--></div>
+    <div class="jcta reveal"><h3>御社の場面に、書を。</h3><p>ロゴや記念品、空間を飾る一点から、企業研修や講演まで。まずは、お話を聞かせてください。</p><a class="jcta-btn" href="#contact">お問い合わせはこちら</a></div>
   </div>
 </section>
 
@@ -447,7 +447,7 @@ footer{background:var(--bg2);border-top:1px solid var(--line);padding:66px 0 52p
     <div class="svc">
       <div class="svc-media reveal" style="background-image:url('/assets/img_0ad3538acd14.jpg')"></div>
       <div class="reveal">
-        <p class="svc-no">01 — Custom Artwork</p>
+        
         <h3>カスタマイズ作品制作</h3>
         <p class="desc">企業・個人を問わず、ご要望に応じた作品を制作します。利用シーンや予算に合わせて、書風やサイズをご提案。作品イメージとのズレが生まれないよう、丁寧に伴走します。</p>
         <ul>
@@ -462,7 +462,7 @@ footer{background:var(--bg2);border-top:1px solid var(--line);padding:66px 0 52p
     <div class="svc">
       <div class="svc-media reveal" style="background-image:url('/assets/img_9e151b46229d.jpg')"></div>
       <div class="reveal">
-        <p class="svc-no">02 — Workshop &amp; Talk</p>
+        
         <h3>ワークショップ・講演会</h3>
         <p class="desc">「書を通した学び」をテーマに、企業内研修やイベントで開催可能。「書 × 〇〇」のような異色コラボも大歓迎です。講話のみ、パフォーマンス付きなど、想定シーンに合わせて対応します。</p>
         <ul>
@@ -477,7 +477,7 @@ footer{background:var(--bg2);border-top:1px solid var(--line);padding:66px 0 52p
     <div class="svc">
       <div class="svc-media reveal" style="background-image:url('/assets/img_cb18e498e43c.jpg')"></div>
       <div class="reveal">
-        <p class="svc-no">03 — Calligraphy Experience</p>
+        
         <h3>訪日観光客向け<br>書道体験</h3>
         <p class="desc">臥龍会本部にて、訪日外国人向けの書道体験を開催。一般的な体験ではなく「漢字が持つ意味」にフォーカスし、文字学を楽しく学びます。出張での開催も可能です。</p>
         <ul>
@@ -486,7 +486,7 @@ footer{background:var(--bg2);border-top:1px solid var(--line);padding:66px 0 52p
           <li>Viator 掲載 &middot; 海外からのゲストに好評</li>
         </ul>
         <p class="price-hint">目安 &nbsp;<b>15,000円</b>/人 &nbsp;（人数により変動・出張可）</p>
-        <p><a class="svc-cta" href="https://www.viator.com/ja-JP/tours/Tochigi-Prefecture/Master-Led-Ancient-Japanese-Calligraphy-The-Roots-of-Kanji/d50153-5656430P1" target="_blank" rel="noopener noreferrer">Viatorで予約する →</a></p>
+        <p><a class="svc-cta" href="https://www.viator.com/ja-JP/tours/Tochigi-Prefecture/Master-Led-Ancient-Japanese-Calligraphy-The-Roots-of-Kanji/d50153-5656430P1" target="_blank" rel="noopener noreferrer">Viatorで予約する</a></p>
       </div>
     </div>
   </div>
@@ -508,8 +508,8 @@ footer{background:var(--bg2);border-top:1px solid var(--line);padding:66px 0 52p
       <div class="uc"><h3>企業研修・講演</h3><p>社員参加型の書道ワークショップと講演。書道パフォーマンス（揮毫）、全国への出張・派遣も。</p></div>
     </div>
     <h3 class="flow-head reveal">作品制作の流れ</h3>
-    <div class="flow reveal"><div class="fstep"><div class="ficon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5h16v9H10l-4 3v-3H4z"/></svg></div><span class="fn">01</span><h4>お問い合わせ</h4><p>用途・イメージ・ご予算を、フォームやお電話でお知らせください。</p></div><div class="fstep"><div class="ficon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3.5h7l4.5 4.5v12h-11.5z"/><path d="M13 3.5v5h5"/><path d="M9 13h6M9 16h4.5"/></svg></div><span class="fn">02</span><h4>ヒアリング＆ラフ提案</h4><p>意図を整理し、制作前に鉛筆のラフ案をご提示します。</p></div><div class="fstep"><div class="ficon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 4.5 12.5 12"/><path d="M12.5 12c-1.9-.3-3.7.8-4.5 2.7-.6 1.5-1.5 2.4-2.9 2.9 1.4 1.2 3.6 1.1 5.1-.3 1.2-1.1 1.9-2.8 2.3-4.5z"/></svg></div><span class="fn">03</span><h4>制作</h4><p>代表・日賀野 <span class="name-jp">琢</span>が揮毫。文字学的・デザイン的意図を込めて仕上げます。</p></div><div class="fstep"><div class="ficon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4.5" width="16" height="15" rx="1"/><path d="M4.5 15.5 9 11.5l3 2.5 3.5-4 4 4.5"/><circle cx="9" cy="9" r="1.1"/></svg></div><span class="fn">04</span><h4>納品</h4><p>丁寧に梱包してお届け。配送・お支払いはご相談時にご案内します。</p></div></div>
-    <div class="jcta reveal"><h3>まずは、ご相談から。</h3><p>用途もご予算も、固まっていない段階で構いません。ラフなご相談から承ります。</p><a class="jcta-btn" href="#contact">ご相談・お見積り →</a></div>
+    <div class="flow reveal"><div class="fstep"><span class="fn">01</span><h4>お問い合わせ</h4><p>用途・イメージ・ご予算を、フォームやお電話でお知らせください。</p></div><div class="fstep"><span class="fn">02</span><h4>ヒアリング＆ラフ提案</h4><p>意図を整理し、制作前に鉛筆のラフ案をご提示します。</p></div><div class="fstep"><span class="fn">03</span><h4>制作</h4><p>代表・日賀野 <span class="name-jp">琢</span>が揮毫。文字学的・デザイン的意図を込めて仕上げます。</p></div><div class="fstep"><span class="fn">04</span><h4>納品</h4><p>丁寧に梱包してお届け。配送・お支払いはご相談時にご案内します。</p></div></div>
+    <div class="jcta reveal"><h3>まずは、ご相談から。</h3><p>用途もご予算も、固まっていない段階で構いません。ラフなご相談から承ります。</p><a class="jcta-btn" href="#contact">ご相談・お見積り</a></div>
   </div>
 </section>
 
@@ -522,11 +522,11 @@ footer{background:var(--bg2);border-top:1px solid var(--line);padding:66px 0 52p
       <p class="lead">内容により変動します。まずはお気軽にご相談ください。</p>
     </div>
     <div class="price-grid reveal">
-      <div class="pcard"><span class="pno">01</span><h4>カスタマイズ作品制作</h4>
+      <div class="pcard"><h4>カスタマイズ作品制作</h4>
         <div class="amt tabnum">200,000<small>円（税別）〜</small></div><p class="fine">サイズ・書風・仕様により異なります。ヒアリングのうえお見積り。<span class="ask">※要相談</span></p></div>
-      <div class="pcard"><span class="pno">02</span><h4>ワークショップ・講演会</h4>
+      <div class="pcard"><h4>ワークショップ・講演会</h4>
         <div class="amt tabnum">150,000<small>円（税別）〜</small></div><p class="fine">交通費・宿泊費等は別途。内容・規模に応じてご提案します。</p></div>
-      <div class="pcard"><span class="pno">03</span><h4>訪日観光客向け 書道体験</h4>
+      <div class="pcard"><h4>訪日観光客向け 書道体験</h4>
         <div class="amt tabnum">15,000<small>円 / 人</small></div><p class="fine">人数によって変動あり。出張開催も承ります。</p></div>
     </div>
   </div>
@@ -553,10 +553,10 @@ footer{background:var(--bg2);border-top:1px solid var(--line);padding:66px 0 52p
   <div class="wrap">
     <div class="sec-head center reveal"><p class="eyebrow">選ばれる理由</p><h2>安心して、お任せいただけます。</h2></div>
     <div class="reasons reveal">
-      <div class="uc"><span class="rn">01</span><h3>創業1940年・三代の技</h3><p>85年にわたり受け継いできた確かな書を、一点物でお届けします。</p></div>
-      <div class="uc"><span class="rn">02</span><h3>一流の書家が揮毫</h3><p>日展会員ほか各書道会の要職を務める三代目・日賀野 <span class="name-jp">琢</span>が手がけます。</p></div>
-      <div class="uc"><span class="rn">03</span><h3>安心の伴走</h3><p>制作前に鉛筆ラフをご提示し、仕上がりイメージのズレを防ぎます。</p></div>
-      <div class="uc"><span class="rn">04</span><h3>幅広い対応力</h3><p>企業・個人から訪日・海外まで。出張・全国への派遣にも対応します。</p></div>
+      <div class="uc"><h3>創業1940年・三代の技</h3><p>85年にわたり受け継いできた確かな書を、一点物でお届けします。</p></div>
+      <div class="uc"><h3>一流の書家が揮毫</h3><p>日展会員ほか各書道会の要職を務める三代目・日賀野 <span class="name-jp">琢</span>が手がけます。</p></div>
+      <div class="uc"><h3>安心の伴走</h3><p>制作前に鉛筆ラフをご提示し、仕上がりイメージのズレを防ぎます。</p></div>
+      <div class="uc"><h3>幅広い対応力</h3><p>企業・個人から訪日・海外まで。出張・全国への派遣にも対応します。</p></div>
     </div>
   </div>
 </section>

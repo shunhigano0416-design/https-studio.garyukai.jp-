@@ -282,13 +282,13 @@ def cta(lang):
                 '<h3>作品のご依頼も、書道体験も。</h3>'
                 '<p>企業ロゴ・記念品・空間装飾から、企業研修・講演会、訪日の方向けの書道体験まで。'
                 'お見積り・ご相談だけでも歓迎です。</p>'
-                f'<a class="btn" href="{BASE}/#contact">お問い合わせはこちら →</a>'
+                f'<a class="btn" href="{BASE}/#contact">お問い合わせはこちら</a>'
                 '<p class="cta-sub">ご相談・お見積りは無料　・　<a href="tel:0286332005">お電話 028-633-2005</a></p></div>')
     return ('<div class="cta"><span class="cta-eye">Get in touch</span>'
             '<h3>Commission a work — or simply say hello.</h3>'
             '<p>From custom artwork and corporate workshops to calligraphy experiences for visitors to Japan. '
             'Even the smallest inquiry is welcome.</p>'
-            f'<a class="btn" href="{BASE}/en/#contact">Contact us →</a>'
+            f'<a class="btn" href="{BASE}/en/#contact">Contact us</a>'
             '<p class="cta-sub">Inquiries and estimates are free　·　<a href="tel:+81286332005">Call +81-28-633-2005</a></p></div>')
 
 AUTHOR={
@@ -307,7 +307,7 @@ AUTHOR={
      dict(gen="三代", name="日賀野 琢（たく）",
           text="有限会社臥龍会 代表取締役／臥龍会 三代目。古代文字（篆書・隷書）を専門とし、日展会員・読売書法会 常任理事ほかを務める。作家活動に加え、企業の作品制作・揮毫・講演を通じて臥龍会の書を社会へ広げている。"),
    ],
-   lineage_more="系譜の物語をさらに詳しく　臥龍会 八十五年の歩み →",
+   lineage_more="系譜の物語をさらに詳しく　臥龍会 八十五年の歩み",
    readmore="読み物で、日賀野琢の言葉を読む", back="読み物一覧へ戻る"),
  "en":dict(title="Taku Higano: Calligrapher, Third Generation of Garyukai",
    desc="Taku Higano is a Japanese calligrapher and the third-generation head of the Garyukai calligraphy institute. A specialist in seal and clerical script; member of Nitten and standing director of the Yomiuri Shohokai. He continues the Garyukai lineage of Tōka Higano (founder) and Hiroshi Higano.",
@@ -324,7 +324,7 @@ AUTHOR={
      dict(gen="Third generation", name="Taku Higano",
           text="Representative director of Garyukai Co., Ltd. and third-generation head. A specialist in the ancient seal and clerical scripts; member of Nitten and standing director of the Yomiuri Shohokai. Beyond his own art, he brings Garyukai's calligraphy to society through commissions, performances and talks."),
    ],
-   lineage_more="The fuller story — Eighty-Five Years of Garyukai →",
+   lineage_more="The fuller story — Eighty-Five Years of Garyukai",
    readmore="Read Taku Higano's words in the Journal", back="Back to Journal"),
 }
 
@@ -389,7 +389,7 @@ def build_article(a,lang,arts=None):
         body=qa_html(body_md,lang)
     else:
         body='<div class="article">'+md2html(body_md)+'</div>'
-    eyebrow=("JOURNAL · 書家に聞く" if lang=="ja" else "JOURNAL · IN THE MASTER'S WORDS")
+    eyebrow=("読み物" if lang=="ja" else "Journal")
     if lang=="ja":
         by=f'語り手：<a href="{BASE}/about/higano-taku/">日賀野 琢（臥龍会 三代目）</a>'
         back="読み物一覧へ戻る"
@@ -493,7 +493,7 @@ def lp_cards(arts,lang):
     big=items[0]; rest=items[1:6]; overflow=len(items)>6
     hub=f"{BASE}/{'en/' if lang=='en' else ''}journal/"
     def u(a): return f"{BASE}/{'en/' if lang=='en' else ''}journal/{a['slug']}/"
-    more_lbl="続きを読む →" if lang=="ja" else "Read →"
+    more_lbl="続きを読む" if lang=="ja" else "Read"
     t=big["title_"+lang] or big.get("title_ja",""); cat=big.get("category_"+lang,""); ex=big.get("excerpt_"+lang,"")
     iso=str(big.get("date",""))[:10]
     hero=(f'<a class="jhero" href="{u(big)}"><div class="jthumb"><img loading="lazy" decoding="async" src="{eurl(big.get("eyecatch",""))}" alt="{esc(t)}"></div>'
@@ -506,7 +506,7 @@ def lp_cards(arts,lang):
                     f'<time class="jdate" datetime="{riso}">{disp_date(riso)}</time></a>')
     lst=f'<div class="jlist">{"".join(rows)}</div>' if rows else ""
     more=(f'<a class="jmore-all" href="{hub}">'
-          f'{"そのほかの記事はこちら →" if lang=="ja" else "See all articles →"}</a>') if overflow else ""
+          f'{"そのほかの記事はこちら" if lang=="ja" else "See all articles"}</a>') if overflow else ""
     return hero+lst+more
 
 def inject_lp(arts):
