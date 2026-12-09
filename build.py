@@ -49,7 +49,8 @@ img{max-width:100%;display:block}a{color:inherit}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .logo{filter:invert(1) brightness(1.7)}}
 :root[data-theme="dark"] .logo{filter:invert(1) brightness(1.7)}
 .navr{display:flex;gap:22px;font-family:var(--sans);font-size:12px;letter-spacing:.1em}
-.navr a{color:var(--ink2);text-decoration:none}.navr a:hover{color:var(--shu)}
+.navr a{color:var(--ink2);text-decoration:none;white-space:nowrap}.navr a:hover{color:var(--shu)}
+@media(max-width:640px){.nav .wrap{height:auto;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:11px;padding-top:13px;padding-bottom:13px}.navr{flex-wrap:wrap;gap:12px 18px}}
 main{padding:clamp(26px,4vw,44px) 0 clamp(48px,7vw,80px)}
 .eyecatch{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;margin:0 0 24px;display:block}
 .eyebrow{font-family:var(--mincho);font-weight:700;font-size:14px;letter-spacing:.08em;color:var(--shu);display:block}

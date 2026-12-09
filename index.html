@@ -8,9 +8,9 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preload" as="image" href="/assets/img_f047b20968b9.jpg" fetchpriority="high">
+<link rel="preload" as="image" href="/assets/img_5caa3b7da8e1.jpg" fetchpriority="high">
 <link rel="preload" href="/assets/fonts/GaryuMincho-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/GaryuMincho-800.woff2" as="font" type="font/woff2" crossorigin>
-<meta name="theme-color" content="#f3f1ea">
+<meta name="theme-color" content="#f3efe5">
 <meta name="description" content="書道研究 臥龍会（1940年創立）。企業イベントの書道パフォーマンス・揮毫、社員参加型ワークショップ・企業研修、社訓・企業ロゴ・社名・題字・記念品の書道作品制作、空間装飾、訪日外国人向け書道体験まで。全国出張・派遣可。三代目・日賀野 琢（篆書・隷書）。">
 <meta property="og:type" content="website">
 <meta property="og:title" content="臥龍会 — 書のこころ">
@@ -39,9 +39,13 @@
 @font-face{font-family:"GaryuMincho";font-weight:800;font-style:normal;font-display:swap;
   src:url("/assets/fonts/GaryuMincho-800.woff2") format("woff2")}
 :root{
-  --bg:#f4f2ec; --bg2:#eae6db; --surface:#ffffff; --surface2:#f8f5ee;
-  --ink:#14110b; --ink2:#544d40; --faint:#928a7b; --line:#d8cfbf; --line2:#e7e0d1;
-  --shu:#b83521; --shu-deep:#8f2716; --shu-tint:#f4e7e1;
+  --bg:#f3efe5; --bg2:#ece6d6; --surface:#fcfaf4; --surface2:#f6f1e5;
+  --ink:#17140f; --ink2:#4f4a3f; --faint:#8a8373; --line:#dcd4c3; --line2:#e6ddcb;
+  /* 藍（primary）＋金（hairline／装飾） — 脱・朱クリームのAI配色 */
+  --ai:#1a2b4a; --ai2:#223a61;
+  --shu:#1a2b4a; --shu-deep:#223a61; --shu-tint:#e7ecf3;
+  --kin:#7a5f26; --kin2:#9a7a34;
+  --btn-bg:#1a2b4a; --btn-bg-h:#223a61; --btn-fg:#fcfaf4;
   --mincho:"GaryuMincho","Yu Mincho","YuMincho","Hiragino Mincho ProN",serif;
   --sans:"Helvetica Neue","Arial Nova",Arial,"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
   --latin:var(--sans);
@@ -51,15 +55,23 @@
 }
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
-    --bg:#0f0d0a; --bg2:#151109; --surface:#1a1611; --surface2:#201b15;
-    --ink:#efe9dc; --ink2:#b6ad9c; --faint:#877f70; --line:#302a21; --line2:#231e18;
-    --shu:#df6a52; --shu-deep:#c04f38; --shu-tint:#2a1c16;--shadow:0 20px 44px -26px rgba(0,0,0,.72);--shadow-h:0 30px 60px -28px rgba(0,0,0,.88);
+    --bg:#0f1114; --bg2:#14171d; --surface:#171a21; --surface2:#1c2029;
+    --ink:#ece7db; --ink2:#b3ab9a; --faint:#7c7566; --line:#2a2e38; --line2:#20242c;
+    --ai:#8ea6d6; --ai2:#a6bbe4;
+    --shu:#8ea6d6; --shu-deep:#a6bbe4; --shu-tint:#1b2435;
+    --kin:#c6a558; --kin2:#d8bd78;
+    --btn-bg:#2f4a7a; --btn-bg-h:#3a5890; --btn-fg:#f2f4f8;
+    --shadow:0 20px 44px -26px rgba(0,0,0,.72);--shadow-h:0 30px 60px -28px rgba(0,0,0,.88);
   }
 }
 :root[data-theme="dark"]{
-  --bg:#0f0d0a; --bg2:#151109; --surface:#1a1611; --surface2:#201b15;
-  --ink:#efe9dc; --ink2:#b6ad9c; --faint:#877f70; --line:#302a21; --line2:#231e18;
-  --shu:#df6a52; --shu-deep:#c04f38; --shu-tint:#2a1c16;--shadow:0 20px 44px -26px rgba(0,0,0,.72);--shadow-h:0 30px 60px -28px rgba(0,0,0,.88);
+  --bg:#0f1114; --bg2:#14171d; --surface:#171a21; --surface2:#1c2029;
+  --ink:#ece7db; --ink2:#b3ab9a; --faint:#7c7566; --line:#2a2e38; --line2:#20242c;
+  --ai:#8ea6d6; --ai2:#a6bbe4;
+  --shu:#8ea6d6; --shu-deep:#a6bbe4; --shu-tint:#1b2435;
+  --kin:#c6a558; --kin2:#d8bd78;
+  --btn-bg:#2f4a7a; --btn-bg-h:#3a5890; --btn-fg:#f2f4f8;
+  --shadow:0 20px 44px -26px rgba(0,0,0,.72);--shadow-h:0 30px 60px -28px rgba(0,0,0,.88);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;overflow-x:clip}
@@ -77,8 +89,8 @@ p{margin:0}
 a{color:inherit}
 .bleed{width:100vw;margin-left:calc(50% - 50vw)}
 /* KICKER / EYEBROW — quiet mincho label, no rules, no chrome */
-.eyebrow{font-family:var(--mincho);font-weight:700;font-size:15px;letter-spacing:.1em;
-  color:var(--shu);display:block}
+.eyebrow{font-family:var(--mincho);font-weight:700;font-size:14px;letter-spacing:.16em;
+  color:var(--kin);display:block}
 .tabnum{font-variant-numeric:tabular-nums}
 
 /* NAV */
@@ -101,34 +113,30 @@ a{color:inherit}
 .navcta:hover{background:var(--ink);color:var(--bg)}
 @media (max-width:760px){.navlinks{display:none}.brand .wm{display:none}}
 
-/* HERO */
-.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;color:#f7f2e8}
-.hero-img{position:absolute;inset:0;background-size:cover;background-position:52% 46%;
-  transform:scale(1.08);animation:heroZoom 9s ease-out forwards}
-@keyframes heroZoom{to{transform:scale(1)}}
-.hero::after{content:"";position:absolute;inset:0;
-  background:linear-gradient(90deg,rgba(8,10,6,.84) 0%,rgba(8,10,6,.44) 46%,rgba(8,10,6,.04) 82%),
-             linear-gradient(0deg,rgba(8,10,6,.7) 0%,rgba(8,10,6,.04) 50%)}
-.hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:min(12vh,128px);padding-top:130px}
-.hero .eyebrow{color:#e6a88f}
-.hero h1{color:#fdfaf3;font-weight:800;font-size:clamp(54px,10.5vw,140px);line-height:1.08;
-  letter-spacing:.01em;margin:26px 0 0;text-shadow:0 2px 40px rgba(0,0,0,.28)}
-.hero .sub{margin:28px 0 0;max-width:48ch;font-size:clamp(16px,1.8vw,22px);line-height:1.85;
-  color:#f2ebde;text-shadow:0 1px 3px rgba(0,0,0,.6),0 2px 26px rgba(0,0,0,.5)}
-.hero .en{display:block;font-family:var(--sans);font-size:13px;letter-spacing:.12em;text-transform:none;
-  color:#d8c4ae;margin-top:24px}
-.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:44px}
-.btn{font-family:var(--sans);font-size:13px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;padding:16px 32px;transition:.22s;display:inline-block}
-.btn-primary{background:var(--shu);color:#fff}
-.btn-primary:hover{background:var(--shu-deep)}
-.btn-ghost{border:1px solid rgba(255,255,255,.5);color:#fff}
-.btn-ghost:hover{background:rgba(255,255,255,.12)}
-.scrollcue{position:absolute;left:auto;right:var(--gutter);bottom:28px;transform:none;z-index:2;
-  font-family:var(--sans);font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:rgba(255,255,255,.66);
-  display:flex;flex-direction:column;align-items:center;gap:10px}
-.scrollcue span{width:1px;height:40px;background:linear-gradient(rgba(255,255,255,.85),transparent);
-  animation:cue 2s ease-in-out infinite}
-@keyframes cue{0%,100%{opacity:.3;transform:scaleY(.6)}50%{opacity:1;transform:scaleY(1)}}
+/* HERO — 競書誌マストヘッド＋縦組み見出しのエディトリアル構成 */
+.hero{padding-top:calc(var(--nav-h) + clamp(14px,2.4vw,28px));overflow:hidden}
+.mast{padding-top:4px}
+.mast-top{display:flex;align-items:baseline;justify-content:space-between;gap:20px}
+.mast-l{font-family:var(--mincho);font-weight:800;font-size:clamp(19px,2.2vw,27px);letter-spacing:.14em;color:var(--ai)}
+.mast-r{font-family:var(--mincho);font-size:13px;letter-spacing:.06em;color:var(--faint);white-space:nowrap}
+.dbl{margin-top:13px;border-top:2px solid var(--ai);border-bottom:1px solid var(--kin2);height:5px}
+.hero-grid{display:grid;grid-template-columns:auto 1fr;gap:clamp(24px,4vw,64px);padding:clamp(32px,5vw,60px) 0 clamp(16px,2.4vw,32px);align-items:start}
+.headwrap{display:flex;gap:10px}
+.vhead{writing-mode:vertical-rl;font-family:var(--mincho);font-weight:800;font-size:clamp(38px,5.5vw,80px);line-height:1.55;letter-spacing:.08em;color:var(--ai);word-break:keep-all;line-break:strict;margin:0}
+.byline{writing-mode:vertical-rl;font-family:var(--mincho);font-size:14px;letter-spacing:.2em;color:var(--kin);margin:0 2px 0 0}
+.hero-r{display:flex;flex-direction:column;justify-content:flex-end}
+.hero .fig{aspect-ratio:16/10;overflow:hidden;background:var(--ai)}
+.hero .fig img{width:100%;height:100%;object-fit:cover;display:block}
+.hero .dek{margin-top:24px;font-size:clamp(15px,1.5vw,17px);color:var(--ink);line-height:2;max-width:42ch;word-break:auto-phrase}
+.hero-actions{display:flex;gap:28px;flex-wrap:wrap;align-items:center;margin-top:26px}
+.btn{font-family:var(--sans);font-size:13px;letter-spacing:.12em;text-decoration:none;padding:15px 36px;transition:.22s;display:inline-block}
+.btn-primary{background:var(--btn-bg);color:var(--btn-fg)}
+.btn-primary:hover{background:var(--btn-bg-h)}
+.btn-text{font-family:var(--mincho);font-weight:700;color:var(--ink2);font-size:15px;letter-spacing:.04em;text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:4px;transition:color .2s,border-color .2s}
+.btn-text:hover{color:var(--ai);border-color:var(--ai)}
+.btn-ghost{border:1px solid var(--line);color:var(--ink)}
+.btn-ghost:hover{background:var(--surface2)}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr;gap:clamp(18px,4vw,28px)}.headwrap{flex-direction:column;gap:0}.vhead{writing-mode:horizontal-tb;font-size:clamp(30px,8.4vw,46px);line-height:1.5}.byline{writing-mode:horizontal-tb;margin:14px 0 0}.mast-r{display:none}}
 
 /* SECTION SYSTEM — left axis, large display, no centering */
 .sec{padding:var(--sec-y) 0}
@@ -198,7 +206,7 @@ a.tag:hover{color:var(--shu)}
 .svc ul li::before{content:"|";position:absolute;left:0;top:.1em;color:var(--shu);font-weight:700}
 .svc .price-hint{margin-top:28px;font-family:var(--sans);font-size:13px;letter-spacing:.04em;color:var(--faint)}
 .svc .price-hint b{font-family:var(--mincho);font-weight:800;color:var(--ink);font-size:22px;letter-spacing:.01em}
-.svc-cta{display:inline-block;margin-top:18px;font-family:var(--mincho);font-weight:800;font-size:14px;letter-spacing:.04em;color:#fff;background:var(--shu);text-decoration:none;padding:12px 26px;transition:background .2s,transform .2s}
+.svc-cta{display:inline-block;margin-top:18px;font-family:var(--mincho);font-weight:800;font-size:14px;letter-spacing:.04em;color:var(--btn-fg);background:var(--btn-bg);text-decoration:none;padding:12px 26px;transition:background .2s,transform .2s}
 .svc-cta:hover{opacity:.65}
 @media (max-width:860px){.svc,.svc:nth-child(even){grid-template-columns:1fr}.svc:nth-child(even) .svc-media{order:0}}
 
@@ -209,6 +217,16 @@ a.tag:hover{color:var(--shu)}
 .uc p{margin-top:9px;font-size:14.5px;color:var(--ink2);line-height:1.85}
 @media(max-width:860px){.usecase{grid-template-columns:1fr 1fr;gap:16px}}
 @media(max-width:520px){.usecase{grid-template-columns:1fr}}
+/* USE CASES — 3テーマに体系化したグループ */
+.ucgroups{margin-top:var(--block-gap);display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,3vw,48px)}
+.ucg{border-top:2px solid var(--ai);padding-top:20px}
+.ucg-no{font-family:var(--mincho);font-weight:800;color:var(--kin);font-size:15px;letter-spacing:.14em;display:block;margin-bottom:12px}
+.ucg-h{font-family:var(--mincho);font-weight:800;font-size:clamp(20px,2.2vw,26px);color:var(--ai);letter-spacing:.02em;line-height:1.4;margin:0}
+.ucg-d{margin-top:10px;color:var(--ink2);font-size:14.5px;line-height:1.85;word-break:auto-phrase}
+.ucg-list{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-direction:column;gap:11px}
+.ucg-list li{position:relative;padding-left:17px;font-size:14px;color:var(--ink2);line-height:1.8;word-break:auto-phrase}
+.ucg-list li::before{content:"";position:absolute;left:0;top:.8em;width:7px;height:1px;background:var(--kin2)}
+@media(max-width:860px){.ucgroups{grid-template-columns:1fr;gap:0}.ucg{border-top-width:1px;padding:24px 0}.ucg:first-child{border-top-width:2px}}
 
 /* GALLERY — full-bleed mosaic */
 .gallery{background:var(--bg2)}
@@ -260,8 +278,8 @@ a.tag:hover{color:var(--shu)}
 .jcta{margin-top:clamp(36px,5vw,56px);background:var(--bg2);padding:clamp(32px,4.5vw,52px) clamp(24px,4vw,48px);text-align:center;border-radius:3px;box-shadow:var(--shadow)}
 .jcta h3{font-family:var(--mincho);font-weight:800;font-size:clamp(22px,2.8vw,30px);color:var(--ink);line-height:1.5;letter-spacing:.02em}
 .jcta p{margin:14px auto 0;max-width:46ch;color:var(--ink2);font-size:15.5px;line-height:1.95}
-.jcta-btn{display:inline-block;margin-top:24px;background:var(--shu);color:#fff;font-family:var(--mincho);font-weight:800;letter-spacing:.06em;font-size:16px;padding:16px 40px;text-decoration:none;transition:background .2s,transform .2s}
-.jcta-btn:hover{background:var(--shu-deep);transform:translateY(-1px)}
+.jcta-btn{display:inline-block;margin-top:24px;background:var(--btn-bg);color:var(--btn-fg);font-family:var(--mincho);font-weight:800;letter-spacing:.06em;font-size:16px;padding:16px 40px;text-decoration:none;transition:background .2s,transform .2s}
+.jcta-btn:hover{background:var(--btn-bg-h);transform:translateY(-1px)}
 .flow-head{font-family:var(--mincho);font-weight:800;font-size:clamp(20px,2.4vw,26px);color:var(--ink);margin:clamp(40px,6vw,72px) 0 0;text-align:center}
 .flow{margin-top:clamp(26px,3.5vw,40px);display:grid;grid-template-columns:repeat(4,1fr);gap:28px;align-items:stretch}
 .fstep{background:none;border:none;border-radius:0;box-shadow:none;padding:clamp(18px,2.2vw,24px) clamp(14px,1.4vw,18px);text-align:center;position:relative}
@@ -289,10 +307,10 @@ a.tag:hover{color:var(--shu)}
 .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--shu)}
 .field textarea{min-height:140px;resize:vertical;line-height:1.85}
 .cform button{font-family:var(--sans);font-weight:600;font-size:13px;letter-spacing:.16em;text-transform:uppercase;
-  background:var(--shu);color:#fff;border:none;padding:18px;cursor:pointer;transition:.2s;margin-top:8px}
-.cform button:hover{background:var(--shu-deep)}
+  background:var(--btn-bg);color:var(--btn-fg);border:none;padding:18px;cursor:pointer;transition:.2s;margin-top:8px}
+.cform button:hover{background:var(--btn-bg-h)}
 @media (max-width:560px){.cform .row{grid-template-columns:1fr}}
-.cform-done{max-width:560px;margin:56px auto 0;text-align:center}.cform-done .done-mark{width:52px;height:52px;margin:0 auto 24px;background:var(--shu);color:#fff;font-size:26px;display:flex;align-items:center;justify-content:center}
+.cform-done{max-width:560px;margin:56px auto 0;text-align:center}.cform-done .done-mark{width:52px;height:52px;margin:0 auto 24px;background:var(--btn-bg);color:var(--btn-fg);font-size:26px;display:flex;align-items:center;justify-content:center}
 .cform-done .done-title{font-family:var(--mincho);font-weight:800;font-size:clamp(20px,2.5vw,26px);color:var(--ink);letter-spacing:.04em;line-height:1.6}
 .cform-done .done-body{margin-top:18px;color:var(--ink2);font-size:15.5px;line-height:2}
 .cinfo{display:flex;flex-wrap:wrap;justify-content:center;gap:20px 56px;margin:var(--block-gap) 0 0;font-size:15.5px;color:var(--ink2)}
@@ -320,7 +338,7 @@ footer{background:var(--bg2);border-top:1px solid var(--line);padding:66px 0 52p
   #services .sec-head h2{width:auto!important;max-width:100%!important}
 }
 .langsw{font-family:var(--sans);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;color:var(--ink2);transition:color .2s;white-space:nowrap}.langsw:hover{color:var(--shu)}
-@font-face{font-family:"NameJP";src:url("/assets/fonts/NameJP.woff2") format("woff2");font-weight:400 900;font-style:normal;font-display:swap}.name-jp{font-family:inherit;font-weight:inherit}.faq-list{max-width:860px;margin:var(--block-gap) auto 0;display:flex;flex-direction:column;gap:10px}.faq-list details{background:var(--surface2);border:1px solid var(--line2);border-radius:3px;padding:0 clamp(16px,2vw,22px);transition:border-color .2s,box-shadow .2s,background .2s}.faq-list details:hover{border-color:var(--line);box-shadow:var(--shadow)}.faq-list details[open]{background:var(--surface);box-shadow:var(--shadow)}.faq-list summary{list-style:none;cursor:pointer;padding:16px 36px 16px 0;position:relative;font-family:var(--mincho);font-weight:800;font-size:clamp(16px,1.8vw,20px);color:var(--ink);letter-spacing:.02em}.faq-list summary::-webkit-details-marker{display:none}.faq-list summary::after{content:"＋";position:absolute;right:2px;top:50%;transform:translateY(-50%);color:var(--shu);font-family:var(--mincho);font-size:18px;font-weight:400;line-height:1}.faq-list details[open] summary::after{content:"−"}.faq-list details p{margin:0;padding:0 0 18px;color:var(--ink2);font-size:15.5px;line-height:2}.navtoggle{display:none;flex-direction:column;justify-content:center;gap:5px;width:42px;height:42px;background:none;border:none;cursor:pointer;padding:0}.navtoggle span{display:block;width:22px;height:1.5px;background:var(--ink)}.mobilemenu{position:fixed;inset:0;z-index:70;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;opacity:0;pointer-events:none;transition:opacity .3s}.mobilemenu.open{opacity:1;pointer-events:auto}.mobilemenu a{font-family:var(--mincho);font-weight:800;font-size:24px;letter-spacing:.06em;color:var(--ink);text-decoration:none}.mobilemenu .mm-lang{margin-top:8px;font-size:16px;color:var(--shu)}.mobilemenu .mm-close{position:absolute;top:16px;right:24px;font-size:34px;line-height:1;background:none;border:none;color:var(--ink);cursor:pointer}@media (max-width:760px){.navtoggle{display:flex}.navcta,.langsw{display:none}}.svc-cta:hover{background:var(--shu-deep);transform:translateY(-1px)}.tag-note{margin-top:16px;font-size:13px;color:var(--faint);line-height:1.85;max-width:56ch;letter-spacing:.01em}.proc .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(20px,3vw,44px);margin-top:var(--block-gap)}.proc .step{position:relative;padding-top:0}.proc .step .n{font-family:var(--mincho);font-weight:800;font-size:clamp(34px,3.4vw,46px);line-height:1;color:var(--shu);display:block}.proc .step h3{font-size:clamp(18px,1.9vw,22px);margin:14px 0 0;font-weight:800;letter-spacing:.03em}.proc .step p{margin-top:12px;color:var(--ink2);font-size:14.5px;line-height:1.95}@media(max-width:820px){.proc .steps{grid-template-columns:1fr 1fr;gap:32px}}@media(max-width:520px){.proc .steps{grid-template-columns:1fr}}@media (max-width:360px){.hero h1{font-size:34px;line-height:1.14}}
+@font-face{font-family:"NameJP";src:url("/assets/fonts/NameJP.woff2") format("woff2");font-weight:400 900;font-style:normal;font-display:swap}.name-jp{font-family:inherit;font-weight:inherit}.faq-list{max-width:860px;margin:var(--block-gap) auto 0;display:flex;flex-direction:column;gap:10px}.faq-list details{background:var(--surface2);border:1px solid var(--line2);border-radius:3px;padding:0 clamp(16px,2vw,22px);transition:border-color .2s,box-shadow .2s,background .2s}.faq-list details:hover{border-color:var(--line);box-shadow:var(--shadow)}.faq-list details[open]{background:var(--surface);box-shadow:var(--shadow)}.faq-list summary{list-style:none;cursor:pointer;padding:16px 36px 16px 0;position:relative;font-family:var(--mincho);font-weight:800;font-size:clamp(16px,1.8vw,20px);color:var(--ink);letter-spacing:.02em}.faq-list summary::-webkit-details-marker{display:none}.faq-list summary::after{content:"＋";position:absolute;right:2px;top:50%;transform:translateY(-50%);color:var(--shu);font-family:var(--mincho);font-size:18px;font-weight:400;line-height:1}.faq-list details[open] summary::after{content:"−"}.faq-list details p{margin:0;padding:0 0 18px;color:var(--ink2);font-size:15.5px;line-height:2}.navtoggle{display:none;flex-direction:column;justify-content:center;gap:5px;width:42px;height:42px;background:none;border:none;cursor:pointer;padding:0}.navtoggle span{display:block;width:22px;height:1.5px;background:var(--ink)}.mobilemenu{position:fixed;inset:0;z-index:70;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;opacity:0;pointer-events:none;transition:opacity .3s}.mobilemenu.open{opacity:1;pointer-events:auto}.mobilemenu a{font-family:var(--mincho);font-weight:800;font-size:24px;letter-spacing:.06em;color:var(--ink);text-decoration:none}.mobilemenu .mm-lang{margin-top:8px;font-size:16px;color:var(--shu)}.mobilemenu .mm-close{position:absolute;top:16px;right:24px;font-size:34px;line-height:1;background:none;border:none;color:var(--ink);cursor:pointer}@media (max-width:760px){.navtoggle{display:flex}.navcta,.langsw{display:none}}.svc-cta:hover{background:var(--btn-bg-h);transform:translateY(-1px)}.tag-note{margin-top:16px;font-size:13px;color:var(--faint);line-height:1.85;max-width:56ch;letter-spacing:.01em}.proc .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(20px,3vw,44px);margin-top:var(--block-gap)}.proc .step{position:relative;padding-top:0}.proc .step .n{font-family:var(--mincho);font-weight:800;font-size:clamp(34px,3.4vw,46px);line-height:1;color:var(--shu);display:block}.proc .step h3{font-size:clamp(18px,1.9vw,22px);margin:14px 0 0;font-weight:800;letter-spacing:.03em}.proc .step p{margin-top:12px;color:var(--ink2);font-size:14.5px;line-height:1.95}@media(max-width:820px){.proc .steps{grid-template-columns:1fr 1fr;gap:32px}}@media(max-width:520px){.proc .steps{grid-template-columns:1fr}}@media (max-width:360px){.hero h1{font-size:34px;line-height:1.14}}
 /* REASONS — trust band before contact */
 .reasons{margin-top:var(--block-gap);display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(8px,1.4vw,20px) clamp(26px,3vw,44px)}
 .reasons .uc .rn{font-family:var(--mincho);font-weight:800;font-size:13px;color:var(--shu);letter-spacing:.12em;display:block;margin-bottom:10px}
@@ -330,10 +348,36 @@ footer{background:var(--bg2);border-top:1px solid var(--line);padding:66px 0 52p
 .stickycta{position:fixed;left:0;right:0;bottom:0;z-index:55;display:none;gap:1px;background:var(--line);box-shadow:0 -6px 24px -12px rgba(20,17,11,.45);transform:translateY(100%);transition:transform .3s}
 .stickycta a{flex:1;text-align:center;padding:15px 8px;font-family:var(--mincho);font-weight:800;font-size:15px;text-decoration:none;letter-spacing:.05em}
 .stickycta .sc-tel{background:var(--surface);color:var(--ink);flex:0 0 40%}
-.stickycta .sc-main{background:var(--shu);color:#fff}
+.stickycta .sc-main{background:var(--btn-bg);color:var(--btn-fg)}
 .stickycta.show{transform:translateY(0)}
 @media(max-width:760px){.stickycta{display:flex}}
-.ask{font-size:.72em;color:var(--faint);letter-spacing:.02em;font-weight:400;white-space:nowrap}</style>
+.ask{font-size:.72em;color:var(--faint);letter-spacing:.02em;font-weight:400;white-space:nowrap}
+/* LEAD MAGNET — 会社資料ダウンロード（簡易リード獲得） */
+.dl{background:var(--ai)}
+.dl .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,5vw,72px);align-items:center}
+.dl .eyebrow{color:var(--kin2)}
+.dl h2{font-size:clamp(28px,3.6vw,46px);color:#fff;line-height:1.32;letter-spacing:.01em;margin:12px 0 0;font-weight:800;word-break:auto-phrase}
+.dl .lead{margin-top:18px;color:#d7d1c3;font-size:clamp(15px,1.5vw,17px);line-height:2;max-width:40ch;word-break:auto-phrase}
+.dl ul{list-style:none;margin:22px 0 0;padding:0;display:flex;flex-direction:column;gap:11px}
+.dl ul li{position:relative;padding-left:22px;color:#ece6d8;font-size:15px;line-height:1.85;word-break:auto-phrase}
+.dl ul li::before{content:"";position:absolute;left:0;top:.8em;width:11px;height:1px;background:var(--kin2)}
+.dl .badge{display:inline-block;margin-top:26px;font-family:var(--mincho);font-weight:800;font-size:14px;letter-spacing:.08em;color:var(--ai);background:var(--kin2);padding:8px 18px;border-radius:2px}
+.dlform{background:var(--surface);color:var(--ink);padding:clamp(24px,3vw,38px);border-radius:3px;box-shadow:0 30px 60px -28px rgba(0,0,0,.5)}
+.dlform .f{display:flex;flex-direction:column;gap:8px;margin-bottom:16px}
+.dlform label{font-family:var(--sans);font-size:12px;letter-spacing:.04em;color:var(--ink2)}
+.dlform label .opt{color:var(--faint);margin-left:8px;font-size:11px}
+.dlform label .req{color:var(--shu);margin-left:8px;font-size:11px}
+.dlform input{font-family:var(--mincho);font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);padding:13px 15px;width:100%;transition:border-color .2s}
+.dlform input:focus{outline:none;border-color:var(--ai)}
+.dlform button{width:100%;font-family:var(--mincho);font-weight:800;font-size:16px;letter-spacing:.06em;background:var(--btn-bg);color:var(--btn-fg);border:none;padding:16px;cursor:pointer;transition:background .2s;margin-top:4px}
+.dlform button:hover{background:var(--btn-bg-h)}
+.dlform .note{margin-top:13px;font-size:12px;color:var(--faint);line-height:1.75}
+.dldone{text-align:center}
+.dldone .dd-t{font-family:var(--mincho);font-weight:800;font-size:clamp(18px,2vw,22px);color:var(--ink);letter-spacing:.02em}
+.dldone .dd-b{margin-top:12px;color:var(--ink2);font-size:14.5px;line-height:1.95}
+.dldone .dl-dl{display:inline-block;margin-top:20px;background:var(--btn-bg);color:var(--btn-fg);font-family:var(--mincho);font-weight:800;font-size:16px;letter-spacing:.04em;padding:15px 34px;text-decoration:none;transition:background .2s}
+.dldone .dl-dl:hover{background:var(--btn-bg-h)}
+@media(max-width:860px){.dl .wrap{grid-template-columns:1fr;gap:28px}}</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "どんな作品を依頼できますか？", "acceptedAnswer": {"@type": "Answer", "text": "企業ロゴや店舗の看板、記念品、贈答用の書など、ご要望に応じて制作します。利用シーンやご予算に合わせ、書風・サイズをご提案します。"}}, {"@type": "Question", "name": "制作はどのように進みますか？", "acceptedAnswer": {"@type": "Answer", "text": "ヒアリングシートとコーディネーターによる対話で意図を整理し、制作前に鉛筆のラフ案をご提示します。作品イメージとのズレが生まれないよう、丁寧に進めます。"}}, {"@type": "Question", "name": "企業研修やイベントでの開催は可能ですか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。「書を通した学び」をテーマに、講話のみ・揮毫パフォーマンス付きなど、想定シーンに合わせて対応します。「書×〇〇」の異色コラボも歓迎です。"}}, {"@type": "Question", "name": "外国人向けの書道体験はありますか？", "acceptedAnswer": {"@type": "Answer", "text": "あります。臥龍会本部にて、訪日外国人向けに「漢字の持つ意味」にフォーカスした体験を開催しています（Viator掲載）。出張での開催も可能です。"}}, {"@type": "Question", "name": "料金の目安を教えてください。", "acceptedAnswer": {"@type": "Answer", "text": "カスタマイズ作品制作は200,000円（税別）〜（要相談）、ワークショップ・講演会は150,000円（税別）〜、書道体験は15,000円/人が目安です。詳細はお問い合わせください。"}}, {"@type": "Question", "name": "企業イベントで書道パフォーマンスや揮毫を依頼できますか？全国への出張・派遣は可能ですか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。企業イベント・式典・カンファレンスでの書道パフォーマンスや揮毫、社員参加型の書道ワークショップに対応し、全国への出張・派遣が可能です。大型作品・大掛軸の揮毫もご相談ください。"}}, {"@type": "Question", "name": "社訓・企業ロゴ・社名・題字などの書道制作（オーダーメイド）はできますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。社訓や企業ロゴ、社名・商品名・店名の題字、記念品・表彰状、オフィスや店舗の空間装飾まで、オーダーメイドで制作します。古代文字（篆書・隷書）を専門とする三代目・日賀野琢が手がけます。"}}, {"@type": "Question", "name": "相談だけでも大丈夫ですか？", "acceptedAnswer": {"@type": "Answer", "text": "もちろんです。まずはお気軽に、お問い合わせフォームまたはお電話でご連絡ください。"}}]}</script>
 <script>if(location.hash&&/(invite_token|recovery_token|confirmation_token)=/.test(location.hash)){var s=document.createElement("script");s.src="https://identity.netlify.com/v1/netlify-identity-widget.js";s.onload=function(){window.netlifyIdentity.on("login",function(){location.href="/admin/";});};document.head.appendChild(s);}</script>
 </head>
@@ -345,30 +389,41 @@ footer{background:var(--bg2);border-top:1px solid var(--line);padding:66px 0 52p
     <a class="brand" href="#top"><img loading="lazy" decoding="async" src="/assets/img_f6c0f2ddaf33.png" alt="臥龍会"></a>
     <div class="navlinks">
       <a href="#about">概要</a><a href="#philosophy">理念</a><a href="#ceo">代表</a>
-      <a href="#services">サービス</a><a href="#price">料金</a><a href="/journal/">読み物</a><a href="#faq">FAQ</a>
+      <a href="#services">サービス</a><a href="#price">料金</a><a href="#download">資料請求</a><a href="/journal/">読み物</a><a href="#faq">FAQ</a>
     </div>
     <a class="langsw" href="/en/" hreflang="en">EN</a>
     <a class="navcta" href="#contact">お問い合わせ</a>
     <button class="navtoggle" id="navToggle" aria-label="メニュー" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
 </nav>
-<div class="mobilemenu" id="mobileMenu"><a href="#about">概要</a><a href="#philosophy">理念</a><a href="#ceo">代表</a><a href="#services">サービス</a><a href="#price">料金</a><a href="#faq">FAQ</a><a href="/journal/">読み物</a><a class="mm-cta" href="#contact">お問い合わせ</a><a class="mm-lang" href="/en/" hreflang="en">English</a></div>
+<div class="mobilemenu" id="mobileMenu"><a href="#about">概要</a><a href="#philosophy">理念</a><a href="#ceo">代表</a><a href="#services">サービス</a><a href="#price">料金</a><a href="#download">資料請求</a><a href="#faq">FAQ</a><a href="/journal/">読み物</a><a class="mm-cta" href="#contact">お問い合わせ</a><a class="mm-lang" href="/en/" hreflang="en">English</a></div>
 
 
 
 <header class="hero" id="top">
-  <div class="hero-img" style="background-image:url('/assets/img_f047b20968b9.jpg')"></div>
   <div class="wrap">
-    <p class="eyebrow">書道研究 臥龍会</p>
-    <h1>一本の線に、<br>想いをのせて。</h1>
-    <p class="sub"><span class="nb">一つの点に、</span><span class="nb">心をこめて。</span><span class="nb">80余年、</span><span class="nb">文字を通して</span><span class="nb">個性と向き合ってきた</span><span class="nb">書道会です。</span></p>
-    <span class="en">The Art of Japanese Calligraphy</span>
-    <div class="hero-actions">
-      <a class="btn btn-primary" href="#contact">ご相談・お見積り</a>
-      <a class="btn btn-ghost" href="#services">サービスを見る</a>
+    <div class="mast">
+      <div class="mast-top">
+        <div class="mast-l">書道研究　臥龍会</div>
+        <div class="mast-r">月刊競書誌『臥龍』　通巻千八百五十号</div>
+      </div>
+      <div class="dbl"></div>
+    </div>
+    <div class="hero-grid">
+      <div class="headwrap">
+        <h1 class="vhead">一本の線に、<br>想いをのせて。</h1>
+        <p class="byline">臥龍会 三代目・日賀野 <span class="name-jp">琢</span></p>
+      </div>
+      <div class="hero-r">
+        <div class="fig"><img src="/assets/img_5caa3b7da8e1.jpg" alt="臥龍会の看板「臥龍會」" fetchpriority="high" decoding="async"></div>
+        <p class="dek">上手い下手という物差しではなく、文字を通した自己表現を大切にする。その一画に、書き手の心と個性がのる。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">ご相談・お見積り</a>
+          <a class="btn-text" href="#services">サービスを見る</a>
+        </div>
+      </div>
     </div>
   </div>
-  <div class="scrollcue">Scroll<span></span></div>
 </header>
 
 <section class="sec about" id="about">
@@ -385,7 +440,7 @@ footer{background:var(--bg2);border-top:1px solid var(--line);padding:66px 0 52p
       <div class="stat"><div class="num">130<small>+</small></div><div class="cap">全国の支部｜BRANCHES</div></div>
       <div class="stat"><div class="num">2,000<small>名</small></div><div class="cap">会員数｜MEMBERS</div></div>
     </div>
-    <div class="figart reveal" style="background-image:url('/assets/img_5caa3b7da8e1.jpg')"></div>
+    <div class="figart reveal" style="background-image:url('/assets/img_f047b20968b9.jpg')"></div>
   </div>
 </section>
 
@@ -499,13 +554,34 @@ footer{background:var(--bg2);border-top:1px solid var(--line);padding:66px 0 52p
       <h2 class="oneline">書を、経営の場面へ。</h2>
       <p class="lead"><span class="nb">臥龍会が、</span><span class="nb">古代文字の専門性と伴走型の制作で、</span><span class="nb">ブランド・空間・記念の場に</span><span class="nb">一点物の書をお届けします。</span></p>
     </div>
-    <div class="usecase reveal">
-      <div class="uc"><h3>社訓・企業ロゴ・題字</h3><p>社訓・ブランド名・商品名・店名を、書で。唯一無二の"顔"をつくります。</p></div>
-      <div class="uc"><h3>空間装飾</h3><p>オフィス・店舗・ホテルのエントランスや会議室を一枚の書で設える。</p></div>
-      <div class="uc"><h3>周年・式典</h3><p>記念揮毫やメッセージ額で、節目の場に格と物語を添えます。</p></div>
-      <div class="uc"><h3>表彰・記念品</h3><p>表彰状・感謝状、贈答の品まで。手書きならではの重みを。</p></div>
-      <div class="uc"><h3>海外VIPへの贈答</h3><p>お名前や願いを漢字に込めて。訪日・海外顧客への特別な一品に。</p></div>
-      <div class="uc"><h3>企業研修・講演</h3><p>社員参加型の書道ワークショップと講演。書道パフォーマンス（揮毫）、全国への出張・派遣も。</p></div>
+    <div class="ucgroups reveal">
+      <div class="ucg">
+        <span class="ucg-no">一</span>
+        <h3 class="ucg-h">ブランドを、象る。</h3>
+        <p class="ucg-d">社名や理念を、唯一無二の"顔"に。</p>
+        <ul class="ucg-list">
+          <li>社訓・企業ロゴ・社名・商品名・店名の題字</li>
+          <li>表彰状・感謝状・記念品</li>
+        </ul>
+      </div>
+      <div class="ucg">
+        <span class="ucg-no">二</span>
+        <h3 class="ucg-h">場を、しつらえる。</h3>
+        <p class="ucg-d">空間と節目に、一点物の書を添えて。</p>
+        <ul class="ucg-list">
+          <li>オフィス・店舗・ホテルの空間装飾</li>
+          <li>周年・式典の記念揮毫／メッセージ額</li>
+        </ul>
+      </div>
+      <div class="ucg">
+        <span class="ucg-no">三</span>
+        <h3 class="ucg-h">人を、もてなす。</h3>
+        <p class="ucg-d">体験と贈りもので、記憶に残す。</p>
+        <ul class="ucg-list">
+          <li>海外VIP・顧客への贈答（お名前や願いを漢字で）</li>
+          <li>社員参加型ワークショップ・講演・書道パフォーマンス（全国出張可）</li>
+        </ul>
+      </div>
     </div>
     <h3 class="flow-head reveal">作品制作の流れ</h3>
     <div class="flow reveal"><div class="fstep"><span class="fn">01</span><h4>お問い合わせ</h4><p>用途・イメージ・ご予算を、フォームやお電話でお知らせください。</p></div><div class="fstep"><span class="fn">02</span><h4>ヒアリング＆ラフ提案</h4><p>意図を整理し、制作前に鉛筆のラフ案をご提示します。</p></div><div class="fstep"><span class="fn">03</span><h4>制作</h4><p>代表・日賀野 <span class="name-jp">琢</span>が揮毫。文字学的・デザイン的意図を込めて仕上げます。</p></div><div class="fstep"><span class="fn">04</span><h4>納品</h4><p>丁寧に梱包してお届け。配送・お支払いはご相談時にご案内します。</p></div></div>
@@ -551,12 +627,46 @@ footer{background:var(--bg2);border-top:1px solid var(--line);padding:66px 0 52p
 
 <section class="sec reasons-sec" id="reasons">
   <div class="wrap">
-    <div class="sec-head center reveal"><p class="eyebrow">選ばれる理由</p><h2>安心して、お任せいただけます。</h2></div>
+    <div class="sec-head center reveal"><p class="eyebrow">選ばれる理由</p><h2 style="font-size:clamp(28px,4.4vw,56px);line-height:1.34;word-break:keep-all;overflow-wrap:normal">安心して、<br>お任せいただけます。</h2></div>
     <div class="reasons reveal">
       <div class="uc"><h3>創業1940年・三代の技</h3><p>85年にわたり受け継いできた確かな書を、一点物でお届けします。</p></div>
       <div class="uc"><h3>一流の書家が揮毫</h3><p>日展会員ほか各書道会の要職を務める三代目・日賀野 <span class="name-jp">琢</span>が手がけます。</p></div>
       <div class="uc"><h3>安心の伴走</h3><p>制作前に鉛筆ラフをご提示し、仕上がりイメージのズレを防ぎます。</p></div>
       <div class="uc"><h3>幅広い対応力</h3><p>企業・個人から訪日・海外まで。出張・全国への派遣にも対応します。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec dl" id="download">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">資料ダウンロード</p>
+      <h2>まずは資料で、<br>臥龍会を知る。</h2>
+      <p class="lead">法人向けサービスの一覧と活用事例、料金の目安、ご依頼から納品までの流れをまとめた会社案内をお送りします。お問い合わせの前の情報収集に、どうぞ。</p>
+      <ul>
+        <li>法人向けサービス一覧と、業種別の活用事例</li>
+        <li>料金の目安と、ご依頼から納品までの流れ</li>
+        <li>三代目・日賀野 <span class="name-jp">琢</span> のプロフィールと実績</li>
+      </ul>
+      <span class="badge">かんたん30秒・登録無料</span>
+    </div>
+    <div class="reveal">
+      <form class="dlform" id="dlForm" name="document-request" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="document-request">
+        <p hidden><label>この欄は記入しないでください：<input name="bot-field"></label></p>
+        <div class="f"><label for="d-company">会社名<span class="opt">任意</span></label>
+          <input id="d-company" type="text" name="company" autocomplete="organization"></div>
+        <div class="f"><label for="d-name">お名前<span class="req">必須</span></label>
+          <input id="d-name" type="text" name="name" autocomplete="name" required></div>
+        <div class="f"><label for="d-email">メールアドレス<span class="req">必須</span></label>
+          <input id="d-email" type="email" name="email" autocomplete="email" required></div>
+        <button type="submit">資料を請求する（約30秒）</button>
+        <p class="note">ご記入いただいた情報は、資料のお届けとご連絡のみに利用します。しつこい営業はいたしません。</p>
+      </form>
+      <div class="dlform dldone" id="dlDone" hidden>
+        <p class="dd-t">ありがとうございます。</p>
+        <p class="dd-b">ご記入いただいたメールアドレス宛に、担当者より会社案内（PDF）をお送りします。<br>今しばらくお待ちくださいませ。</p>
+      </div>
     </div>
   </div>
 </section>
@@ -649,6 +759,24 @@ footer{background:var(--bg2);border-top:1px solid var(--line);padding:66px 0 52p
       })
       .catch(function(){
         if(btn){btn.disabled=false;btn.textContent='送信する';}
+        alert('送信に失敗しました。お手数ですが garyukai@sky.ucatv.ne.jp まで直接ご連絡ください。');
+      });
+  });
+})();
+(function(){
+  var f=document.getElementById('dlForm');if(!f)return;
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var btn=f.querySelector('button[type=submit]');if(btn){btn.disabled=true;btn.textContent='送信中…';}
+    var body=new URLSearchParams(new FormData(f)).toString();
+    fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body})
+      .then(function(r){
+        if(!r.ok)throw new Error('bad status');
+        f.style.display='none';var d=document.getElementById('dlDone');d.hidden=false;d.classList.add('in');
+        d.scrollIntoView({behavior:'smooth',block:'center'});
+      })
+      .catch(function(){
+        if(btn){btn.disabled=false;btn.textContent='資料を請求する（約30秒）';}
         alert('送信に失敗しました。お手数ですが garyukai@sky.ucatv.ne.jp まで直接ご連絡ください。');
       });
   });
