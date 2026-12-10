@@ -50,7 +50,7 @@
   --sans:"Helvetica Neue","Arial Nova",Arial,"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
   --latin:var(--sans);
   --nav-h:70px; --maxw:1280px; --gutter:40px;
-  --sec-y:clamp(56px,6.5vw,92px); --block-gap:clamp(28px,3.4vw,44px); --head-gap:16px;
+  --sec-y:clamp(44px,5vw,72px); --block-gap:clamp(22px,2.6vw,34px); --head-gap:14px;
   --shadow:0 1px 2px rgba(20,17,11,.03),0 18px 40px -26px rgba(20,17,11,.18); --shadow-h:0 3px 8px rgba(20,17,11,.05),0 30px 60px -28px rgba(20,17,11,.28);
 }
 @media (prefers-color-scheme:dark){
@@ -122,7 +122,7 @@ a{color:inherit}
 .dbl{margin-top:13px;border-top:2px solid var(--ai);border-bottom:1px solid var(--kin2);height:5px}
 .hero-grid{display:grid;grid-template-columns:auto 1fr;gap:clamp(24px,4vw,64px);padding:clamp(32px,5vw,60px) 0 clamp(16px,2.4vw,32px);align-items:start}
 .headwrap{display:flex;gap:10px}
-.vhead{writing-mode:vertical-rl;font-family:var(--mincho);font-weight:800;font-size:clamp(38px,5.5vw,80px);line-height:1.55;letter-spacing:.08em;color:var(--ai);word-break:keep-all;line-break:strict;margin:0}
+.vhead{writing-mode:vertical-rl;font-family:var(--mincho);font-weight:800;font-size:clamp(34px,4.4vw,60px);line-height:1.42;letter-spacing:.07em;color:var(--ai);word-break:keep-all;line-break:strict;margin:0}
 .byline{writing-mode:vertical-rl;font-family:var(--mincho);font-size:14px;letter-spacing:.2em;color:var(--kin);margin:0 2px 0 0}
 .hero-r{display:flex;flex-direction:column;justify-content:flex-end}
 .hero .fig{aspect-ratio:16/10;overflow:hidden;background:var(--ai)}
@@ -136,14 +136,14 @@ a{color:inherit}
 .btn-text:hover{color:var(--ai);border-color:var(--ai)}
 .btn-ghost{border:1px solid var(--line);color:var(--ink)}
 .btn-ghost:hover{background:var(--surface2)}
-@media(max-width:860px){.hero-grid{grid-template-columns:1fr;gap:clamp(18px,4vw,28px)}.headwrap{flex-direction:column;gap:0}.vhead{writing-mode:horizontal-tb;font-size:clamp(30px,8.4vw,46px);line-height:1.5}.byline{writing-mode:horizontal-tb;margin:14px 0 0}.mast-r{display:none}}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr;gap:clamp(18px,4vw,28px)}.headwrap{flex-direction:column;gap:0}.vhead{writing-mode:horizontal-tb;font-size:clamp(28px,7.4vw,40px);line-height:1.4}.byline{writing-mode:horizontal-tb;margin:14px 0 0}.mast-r{display:none}}
 
 /* SECTION SYSTEM — left axis, large display, no centering */
 .sec{padding:var(--sec-y) 0}
 .sec-head{max-width:82ch}
 .sec-head.center{margin:0;text-align:left}
-.sec-head h2{font-size:clamp(40px,6.2vw,84px);margin:var(--head-gap) 0 0;line-height:1.16;letter-spacing:0}
-.sec-head .lead{margin:18px 0 0;font-size:clamp(16px,1.5vw,20px);color:var(--ink2);line-height:1.9;max-width:62ch}
+.sec-head h2{font-size:clamp(27px,3.2vw,40px);margin:var(--head-gap) 0 0;line-height:1.3;letter-spacing:.01em}
+.sec-head .lead{margin:14px 0 0;font-size:clamp(15px,1.3vw,17px);color:var(--ink2);line-height:1.85;max-width:62ch}
 .divider{display:none}
 .oneline{white-space:nowrap;max-width:none}
 @media(max-width:680px){.oneline{white-space:normal;max-width:100%;text-wrap:balance}}
@@ -156,10 +156,10 @@ a{color:inherit}
 
 /* ABOUT — open stats (no boxes), full-bleed banner */
 .about{background:var(--bg2)}
-.about-lead{max-width:70ch;font-size:clamp(16px,1.6vw,19px);line-height:1.95;color:var(--ink2)}
+.about-lead{max-width:70ch;font-size:clamp(15px,1.3vw,17px);line-height:1.85;color:var(--ink2)}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0 clamp(20px,3vw,44px);margin-top:var(--block-gap)}
 .stat{background:none;padding:0}
-.stat .num{font-family:var(--mincho);font-weight:800;font-size:clamp(38px,4.2vw,58px);line-height:1;color:var(--ink);letter-spacing:0}
+.stat .num{font-family:var(--mincho);font-weight:800;font-size:clamp(30px,3vw,42px);line-height:1;color:var(--ink);letter-spacing:0}
 .stat .num small{font-size:.38em;margin-left:5px;color:var(--shu);font-weight:700}
 .stat .cap{margin-top:12px;font-family:var(--mincho);font-size:13px;letter-spacing:.04em;color:var(--faint)}
 .figart{overflow:hidden;aspect-ratio:16/6;background-size:cover;background-position:center 42%;margin-top:var(--block-gap)}
@@ -167,10 +167,10 @@ a{color:inherit}
 
 /* PHILOSOPHY — left, asymmetric statement */
 .philo{overflow:hidden}
-.philo .quote{font-family:var(--mincho);font-weight:800;font-size:clamp(40px,7.2vw,96px);line-height:1.4;
+.philo .quote{font-family:var(--mincho);font-weight:800;font-size:clamp(28px,4.4vw,56px);line-height:1.45;
   letter-spacing:.03em;max-width:none;margin:0;color:var(--ink)}
 .philo .quote em{font-style:normal;color:var(--shu)}
-.philo .body{max-width:760px;margin:var(--block-gap) 0 0;color:var(--ink2);font-size:clamp(16px,1.6vw,19px);line-height:2.05;text-wrap:normal;line-break:strict}
+.philo .body{max-width:760px;margin:var(--block-gap) 0 0;color:var(--ink2);font-size:clamp(15px,1.3vw,17px);line-height:1.95;text-wrap:normal;line-break:strict}
 .philo .stroke{margin:var(--block-gap) 0 0;max-width:560px;width:100%}
 .philo-imgs{margin:var(--block-gap) 0 0;display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .philo-imgs img{width:100%;height:clamp(280px,32vw,460px);object-fit:cover;display:block}
@@ -181,7 +181,7 @@ a{color:inherit}
 .ceo{background:var(--bg2)}
 .ceo-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(34px,5vw,84px);align-items:center}
 .ceo-photo{overflow:hidden;aspect-ratio:4/5;background-size:cover;background-position:center top}
-.ceo h3{font-size:clamp(32px,4.2vw,54px);margin-top:18px;font-weight:800}
+.ceo h3{font-size:clamp(25px,2.8vw,36px);margin-top:16px;font-weight:800}
 .ceo .role{font-family:var(--sans);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);margin-top:16px}
 .ceo .en-name{font-family:var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--ink2);font-size:14px;margin-top:8px}
 .ceo p.bio{margin-top:28px;color:var(--ink2);font-size:16.5px;line-height:2.15;max-width:52ch}
@@ -199,7 +199,7 @@ a.tag:hover{color:var(--shu)}
 .svc:nth-child(even) .svc-media{order:2}
 .svc-media{overflow:hidden;aspect-ratio:16/11;background-size:cover;background-position:center}
 .svc-no{font-family:var(--mincho);font-weight:700;font-size:14px;letter-spacing:.05em;color:var(--shu)}
-.svc h3{font-size:clamp(27px,3vw,40px);margin:18px 0 0;font-weight:800;line-break:strict;word-break:normal}
+.svc h3{font-size:clamp(22px,2.3vw,29px);margin:16px 0 0;font-weight:800;line-break:strict;word-break:normal}
 .svc .desc{margin-top:24px;color:var(--ink2);font-size:16.5px;line-height:2.1;max-width:44ch}
 .svc ul{list-style:none;margin:22px 0 0;padding:0;display:flex;flex-direction:column;gap:9px}
 .svc ul li{position:relative;padding:0 0 0 20px;font-size:15px;color:var(--ink2);line-height:1.9}
@@ -245,7 +245,7 @@ a.tag:hover{color:var(--shu)}
 .pcard:hover{transform:translateY(-3px);box-shadow:var(--shadow-h)}
 .pcard .pno{font-family:var(--mincho);font-weight:700;font-size:14px;letter-spacing:.06em;color:var(--shu)}
 .pcard h4{font-size:20px;margin:10px 0 0;letter-spacing:.02em;font-weight:800}
-.pcard .amt{font-family:var(--mincho);font-weight:800;font-size:clamp(34px,3.8vw,48px);margin:18px 0 0;color:var(--ink);letter-spacing:0}
+.pcard .amt{font-family:var(--mincho);font-weight:800;font-size:clamp(28px,3vw,38px);margin:16px 0 0;color:var(--ink);letter-spacing:0}
 .pcard .amt small{font-size:.34em;color:var(--ink2);letter-spacing:.03em;margin-left:6px;font-weight:700}
 .pcard .fine{margin-top:14px;font-size:14.5px;color:var(--faint);line-height:1.9}
 @media (max-width:860px){.price-grid{grid-template-columns:1fr;gap:16px}}
@@ -261,7 +261,7 @@ a.tag:hover{color:var(--shu)}
 .jhero:hover .jthumb img{transform:scale(1.04)}
 .jhero .jbody{display:flex;flex-direction:column}
 .jcat{font-family:var(--mincho);font-weight:700;font-size:12.5px;letter-spacing:.06em;color:var(--shu)}
-.jhero h3{font-family:var(--mincho);font-weight:800;font-size:clamp(27px,3vw,42px);line-height:1.28;letter-spacing:.01em;margin:12px 0 0;color:var(--ink);text-wrap:balance}
+.jhero h3{font-family:var(--mincho);font-weight:800;font-size:clamp(21px,2.3vw,29px);line-height:1.34;letter-spacing:.01em;margin:12px 0 0;color:var(--ink);text-wrap:balance}
 .jhero p{margin:14px 0 0;font-size:16px;line-height:1.9;color:var(--ink2)}
 .jdate{font-family:var(--sans);font-size:12px;letter-spacing:.06em;color:var(--faint)}
 .jhero .jdate{margin-top:16px}
@@ -295,7 +295,7 @@ a.tag:hover{color:var(--shu)}
 
 /* CONTACT — left aligned */
 .contact{text-align:center}
-.contact h2{font-size:clamp(32px,5vw,64px);letter-spacing:.01em;line-height:1.18;font-weight:800}
+.contact h2{font-size:clamp(27px,3.2vw,40px);letter-spacing:.01em;line-height:1.28;font-weight:800}
 .contact .lead{max-width:56ch;margin:var(--head-gap) auto 0;color:var(--ink2);font-size:clamp(16px,1.6vw,19px);line-height:1.9}
 .cform{max-width:660px;margin:var(--block-gap) auto 0;text-align:left;display:grid;gap:20px}
 .cform .row{display:grid;grid-template-columns:1fr 1fr;gap:20px}
@@ -331,8 +331,8 @@ footer{background:var(--bg2);border-top:1px solid var(--line);padding:66px 0 52p
 @media (max-width:560px){
   .wrap{padding:0 22px}
   .hero h1{font-size:clamp(40px,12vw,64px);letter-spacing:.005em}
-  .philo .quote{font-size:clamp(24px,6.9vw,40px);line-height:1.5;letter-spacing:.01em;max-width:100%}
-  .contact h2{font-size:clamp(28px,7.2vw,40px)}
+  .philo .quote{font-size:clamp(22px,6vw,34px);line-height:1.5;letter-spacing:.01em;max-width:100%}
+  .contact h2{font-size:clamp(23px,6vw,32px)}
   .sec-head h2,.philo .quote{overflow-wrap:anywhere}
   .about h2,.gallery h2{white-space:normal!important;width:auto!important;max-width:100%!important}
   #services .sec-head h2{width:auto!important;max-width:100%!important}
@@ -356,7 +356,7 @@ footer{background:var(--bg2);border-top:1px solid var(--line);padding:66px 0 52p
 .dl{background:var(--ai)}
 .dl .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,5vw,72px);align-items:center}
 .dl .eyebrow{color:var(--kin2)}
-.dl h2{font-size:clamp(28px,3.6vw,46px);color:#fff;line-height:1.32;letter-spacing:.01em;margin:12px 0 0;font-weight:800;word-break:auto-phrase}
+.dl h2{font-size:clamp(24px,2.8vw,34px);color:#fff;line-height:1.36;letter-spacing:.01em;margin:12px 0 0;font-weight:800;word-break:auto-phrase}
 .dl .lead{margin-top:18px;color:#d7d1c3;font-size:clamp(15px,1.5vw,17px);line-height:2;max-width:40ch;word-break:auto-phrase}
 .dl ul{list-style:none;margin:22px 0 0;padding:0;display:flex;flex-direction:column;gap:11px}
 .dl ul li{position:relative;padding-left:22px;color:#ece6d8;font-size:15px;line-height:1.85;word-break:auto-phrase}
@@ -377,7 +377,23 @@ footer{background:var(--bg2);border-top:1px solid var(--line);padding:66px 0 52p
 .dldone .dd-b{margin-top:12px;color:var(--ink2);font-size:14.5px;line-height:1.95}
 .dldone .dl-dl{display:inline-block;margin-top:20px;background:var(--btn-bg);color:var(--btn-fg);font-family:var(--mincho);font-weight:800;font-size:16px;letter-spacing:.04em;padding:15px 34px;text-decoration:none;transition:background .2s}
 .dldone .dl-dl:hover{background:var(--btn-bg-h)}
-@media(max-width:860px){.dl .wrap{grid-template-columns:1fr;gap:28px}}</style>
+@media(max-width:860px){.dl .wrap{grid-template-columns:1fr;gap:28px}}
+/* NEWSLETTER — low-friction lead capture */
+.nlsec{padding:clamp(14px,2vw,32px) 0}
+.nlband{background:var(--ai);border-radius:4px;box-shadow:var(--shadow);padding:clamp(30px,4vw,52px) clamp(24px,4vw,56px);display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(26px,4vw,56px);align-items:center}
+.nlband .eyebrow{color:var(--kin2)}
+.nlband h2{font-family:var(--mincho);font-weight:800;font-size:clamp(22px,2.6vw,33px);line-height:1.4;margin:9px 0 0;color:#fff;letter-spacing:.01em}
+.nl-lead{margin-top:13px;color:#d7d1c3;font-size:clamp(14px,1.25vw,16px);line-height:1.9;max-width:46ch}
+.nl-row{display:flex;gap:10px}
+.nl-row input{flex:1;min-width:0;background:var(--surface);border:1px solid transparent;border-radius:3px;padding:15px 16px;font-size:15px;color:var(--ink);font-family:var(--sans)}
+.nl-row input:focus{outline:2px solid var(--kin2);outline-offset:1px}
+.nl-row button{flex:0 0 auto;background:var(--kin2);color:#17140f;font-family:var(--mincho);font-weight:800;letter-spacing:.06em;font-size:15px;padding:15px 30px;border:none;border-radius:3px;cursor:pointer;transition:background .2s,transform .2s}
+.nl-row button:hover{background:var(--kin);transform:translateY(-1px)}
+.nl-note{margin-top:12px;color:#aba593;font-size:12.5px;line-height:1.7}
+.nldone{text-align:center}
+.nldone .dd-t{font-family:var(--mincho);font-weight:800;font-size:clamp(18px,2vw,22px);color:#fff}
+.nldone .dd-b{margin-top:10px;color:#d7d1c3;font-size:14.5px;line-height:1.9}
+@media(max-width:760px){.nlband{grid-template-columns:1fr;gap:20px}.nl-row{flex-direction:column}.nl-row button{width:100%}}</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "どんな作品を依頼できますか？", "acceptedAnswer": {"@type": "Answer", "text": "企業ロゴや店舗の看板、記念品、贈答用の書など、ご要望に応じて制作します。利用シーンやご予算に合わせ、書風・サイズをご提案します。"}}, {"@type": "Question", "name": "制作はどのように進みますか？", "acceptedAnswer": {"@type": "Answer", "text": "ヒアリングシートとコーディネーターによる対話で意図を整理し、制作前に鉛筆のラフ案をご提示します。作品イメージとのズレが生まれないよう、丁寧に進めます。"}}, {"@type": "Question", "name": "企業研修やイベントでの開催は可能ですか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。「書を通した学び」をテーマに、講話のみ・揮毫パフォーマンス付きなど、想定シーンに合わせて対応します。「書×〇〇」の異色コラボも歓迎です。"}}, {"@type": "Question", "name": "外国人向けの書道体験はありますか？", "acceptedAnswer": {"@type": "Answer", "text": "あります。臥龍会本部にて、訪日外国人向けに「漢字の持つ意味」にフォーカスした体験を開催しています（Viator掲載）。出張での開催も可能です。"}}, {"@type": "Question", "name": "料金の目安を教えてください。", "acceptedAnswer": {"@type": "Answer", "text": "カスタマイズ作品制作は200,000円（税別）〜（要相談）、ワークショップ・講演会は150,000円（税別）〜、書道体験は15,000円/人が目安です。詳細はお問い合わせください。"}}, {"@type": "Question", "name": "企業イベントで書道パフォーマンスや揮毫を依頼できますか？全国への出張・派遣は可能ですか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。企業イベント・式典・カンファレンスでの書道パフォーマンスや揮毫、社員参加型の書道ワークショップに対応し、全国への出張・派遣が可能です。大型作品・大掛軸の揮毫もご相談ください。"}}, {"@type": "Question", "name": "社訓・企業ロゴ・社名・題字などの書道制作（オーダーメイド）はできますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。社訓や企業ロゴ、社名・商品名・店名の題字、記念品・表彰状、オフィスや店舗の空間装飾まで、オーダーメイドで制作します。古代文字（篆書・隷書）を専門とする三代目・日賀野琢が手がけます。"}}, {"@type": "Question", "name": "相談だけでも大丈夫ですか？", "acceptedAnswer": {"@type": "Answer", "text": "もちろんです。まずはお気軽に、お問い合わせフォームまたはお電話でご連絡ください。"}}]}</script>
 <script>if(location.hash&&/(invite_token|recovery_token|confirmation_token)=/.test(location.hash)){var s=document.createElement("script");s.src="https://identity.netlify.com/v1/netlify-identity-widget.js";s.onload=function(){window.netlifyIdentity.on("login",function(){location.href="/admin/";});};document.head.appendChild(s);}</script>
 </head>
@@ -412,7 +428,6 @@ footer{background:var(--bg2);border-top:1px solid var(--line);padding:66px 0 52p
     <div class="hero-grid">
       <div class="headwrap">
         <h1 class="vhead">一本の線に、<br>想いをのせて。</h1>
-        <p class="byline">臥龍会 三代目・日賀野 <span class="name-jp">琢</span></p>
       </div>
       <div class="hero-r">
         <div class="fig"><img src="/assets/img_5caa3b7da8e1.jpg" alt="臥龍会の看板「臥龍會」" fetchpriority="high" decoding="async"></div>
@@ -430,7 +445,7 @@ footer{background:var(--bg2);border-top:1px solid var(--line);padding:66px 0 52p
   <div class="wrap">
     <div class="reveal">
       <p class="eyebrow">臥龍会とは</p>
-      <h2 style="font-size:clamp(26px,4vw,48px);white-space:nowrap">80余年、書と歩んできた。</h2>
+      <h2 style="font-size:clamp(23px,3vw,36px);white-space:nowrap">80余年、書と歩んできた。</h2>
       <p class="lead about-lead" style="margin-top:24px"><span class="nb">1940 年、</span><span class="nb">書道教育の普及と研究を</span><span class="nb">目的に設立。</span><span class="nb">月刊競書誌「臥龍」は</span><span class="nb">通巻 1,850 号を超え、</span><span class="nb">全国の同種書道誌の</span><span class="nb">最古参として</span><span class="nb">発行を続けています。</span><span class="nb">国内約 130 箇所の支部で</span><span class="nb">教室が開講し、</span><span class="nb">約 2,000 名の会員が、</span><span class="nb">今日も書と向き合っています。</span></p>
       <p style="margin-top:22px"><a href="/journal/garyukai-85-years/" style="font-family:var(--mincho);font-weight:800;font-size:16px;color:var(--shu);text-decoration:none;letter-spacing:.04em">臥龍会 八十五年の歩みを読む</a></p>
     </div>
@@ -488,6 +503,33 @@ footer{background:var(--bg2);border-top:1px solid var(--line);padding:66px 0 52p
     </div>
     <div class="jgrid reveal"><!--JCARDS--><a class="jhero" href="https://studio.garyukai.jp/journal/shodo-unesco-registered/"><div class="jthumb"><img loading="lazy" decoding="async" src="https://studio.garyukai.jp/assets/img_shodo-unesco-life.jpg" alt="書道、ユネスコ無形文化遺産に正式登録　暮らしに根づく手書き文化を世界へ"></div><div class="jbody"><span class="jcat">お知らせ</span><h3>書道、ユネスコ無形文化遺産に正式登録　暮らしに根づく手書き文化を世界へ</h3><p>2026年12月1日、日本の「書道」がユネスコ無形文化遺産に正式登録されました。書き初めや年賀状、熨斗袋など、暮らしに根づく手書き文化が世界に認められた意義と、書を世界へ広げる臥龍会 三代目・日賀野 <span class="name-jp">琢</span>の想いをお伝えします。</p><time class="jdate" datetime="2026-12-01">2026.12.01</time><span class="jmore">続きを読む</span></div></a><div class="jlist"><a class="jrow" href="https://studio.garyukai.jp/journal/taku-higano-interview/"><span class="jrow-t">書家・日賀野 <span class="name-jp">琢</span>に聞く　「良い字」、古代文字、そして書で生きること</span><time class="jdate" datetime="2026-11-28">2026.11.28</time></a><a class="jrow" href="https://studio.garyukai.jp/journal/garyukai-85-years/"><span class="jrow-t">臥龍会 八十五年の歩み　墨とともに歩んだ家族と仲間の物語</span><time class="jdate" datetime="2026-10-25">2026.10.25</time></a><a class="jrow" href="https://studio.garyukai.jp/journal/what-is-shodo/"><span class="jrow-t">書道とは何か？　習字・カリグラフィーとの違い</span><time class="jdate" datetime="2026-10-14">2026.10.14</time></a><a class="jrow" href="https://studio.garyukai.jp/journal/kanji-origins/"><span class="jrow-t">象形文字とは？　漢字のはじまりと成り立ちのはなし</span><time class="jdate" datetime="2026-10-14">2026.10.14</time></a><a class="jrow" href="https://studio.garyukai.jp/journal/five-scripts/"><span class="jrow-t">漢字の五つの書体（五体）入門　篆書・隷書・楷書・行書・草書</span><time class="jdate" datetime="2026-10-14">2026.10.14</time></a></div><a class="jmore-all" href="https://studio.garyukai.jp/journal/">そのほかの記事はこちら</a><!--/JCARDS--></div>
     <div class="jcta reveal"><h3>御社の場面に、書を。</h3><p>ロゴや記念品、空間を飾る一点から、企業研修や講演まで。まずは、お話を聞かせてください。</p><a class="jcta-btn" href="#contact">お問い合わせはこちら</a></div>
+  </div>
+</section>
+
+<section class="nlsec" id="newsletter">
+  <div class="wrap">
+    <div class="nlband reveal">
+      <div class="nl-copy">
+        <p class="eyebrow">メールマガジン</p>
+        <h2>書の便りを、ときどきお届け。</h2>
+        <p class="nl-lead">新着の読み物や、法人向けサービスのご案内を、月に一度ほどメールでお送りします。ご登録はメールアドレスのみ。配信解除はいつでも可能です。</p>
+      </div>
+      <div>
+        <form class="nlform" id="nlForm" name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="newsletter">
+          <p hidden><label>この欄は記入しないでください：<input name="bot-field"></label></p>
+          <div class="nl-row">
+            <input id="n-email" type="email" name="email" autocomplete="email" required placeholder="your@email.com" aria-label="メールアドレス">
+            <button type="submit">登録する</button>
+          </div>
+          <p class="nl-note">ご登録は購読のご案内にのみ利用し、第三者には提供しません。</p>
+        </form>
+        <div class="nldone" id="nlDone" hidden>
+          <p class="dd-t">ご登録ありがとうございます。</p>
+          <p class="dd-b">書の便りをお届けします。どうぞお楽しみに。</p>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -627,7 +669,7 @@ footer{background:var(--bg2);border-top:1px solid var(--line);padding:66px 0 52p
 
 <section class="sec reasons-sec" id="reasons">
   <div class="wrap">
-    <div class="sec-head center reveal"><p class="eyebrow">選ばれる理由</p><h2 style="font-size:clamp(28px,4.4vw,56px);line-height:1.34;word-break:keep-all;overflow-wrap:normal">安心して、<br>お任せいただけます。</h2></div>
+    <div class="sec-head center reveal"><p class="eyebrow">選ばれる理由</p><h2 style="font-size:clamp(25px,3.2vw,40px);line-height:1.36;word-break:keep-all;overflow-wrap:normal">安心して、<br>お任せいただけます。</h2></div>
     <div class="reasons reveal">
       <div class="uc"><h3>創業1940年・三代の技</h3><p>85年にわたり受け継いできた確かな書を、一点物でお届けします。</p></div>
       <div class="uc"><h3>一流の書家が揮毫</h3><p>日展会員ほか各書道会の要職を務める三代目・日賀野 <span class="name-jp">琢</span>が手がけます。</p></div>
@@ -778,6 +820,23 @@ footer{background:var(--bg2);border-top:1px solid var(--line);padding:66px 0 52p
       .catch(function(){
         if(btn){btn.disabled=false;btn.textContent='資料を請求する（約30秒）';}
         alert('送信に失敗しました。お手数ですが garyukai@sky.ucatv.ne.jp まで直接ご連絡ください。');
+      });
+  });
+})();
+(function(){
+  var f=document.getElementById('nlForm');if(!f)return;
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var btn=f.querySelector('button[type=submit]');if(btn){btn.disabled=true;btn.textContent='登録中…';}
+    var body=new URLSearchParams(new FormData(f)).toString();
+    fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body})
+      .then(function(r){
+        if(!r.ok)throw new Error('bad status');
+        f.style.display='none';var d=document.getElementById('nlDone');d.hidden=false;d.classList.add('in');
+      })
+      .catch(function(){
+        if(btn){btn.disabled=false;btn.textContent='登録する';}
+        alert('登録に失敗しました。お手数ですが garyukai@sky.ucatv.ne.jp まで直接ご連絡ください。');
       });
   });
 })();

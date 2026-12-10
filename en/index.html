@@ -8,7 +8,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preload" as="image" href="/assets/img_f047b20968b9.jpg" fetchpriority="high">
+<link rel="preload" as="image" href="/assets/img_5caa3b7da8e1.jpg" fetchpriority="high">
 <link rel="preload" href="/assets/fonts/EBG.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/Cormorant.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="theme-color" content="#f3f1ea">
 <meta name="description" content="Garyukai (est. 1940): corporate Japanese calligraphy — live performance &amp; brush writing (kigō) at events, hands-on workshops &amp; corporate training, bespoke company mottos, logos, names, titles and commemorative pieces, interior calligraphy, and shodo experiences for visitors. Nationwide dispatch. Third-generation master Taku Higano (seal &amp; clerical script).">
@@ -39,27 +39,39 @@
 @font-face{font-family:"GaryuMincho";font-weight:800;font-style:normal;font-display:swap;
   src:url("/assets/fonts/GaryuMincho-800.woff2") format("woff2")}
 :root{
-  --bg:#f4f2ec; --bg2:#eae6db; --surface:#ffffff; --surface2:#f8f5ee;
-  --ink:#14110b; --ink2:#544d40; --faint:#928a7b; --line:#d8cfbf; --line2:#e7e0d1;
-  --shu:#b83521; --shu-deep:#8f2716; --shu-tint:#f4e7e1;
+  --bg:#f3efe5; --bg2:#ece6d6; --surface:#fcfaf4; --surface2:#f6f1e5;
+  --ink:#17140f; --ink2:#4f4a3f; --faint:#8a8373; --line:#dcd4c3; --line2:#e6ddcb;
+  /* 藍（primary）＋金 — ported from JA 脱AI palette */
+  --ai:#1a2b4a; --ai2:#223a61;
+  --shu:#1a2b4a; --shu-deep:#223a61; --shu-tint:#e7ecf3;
+  --kin:#7a5f26; --kin2:#9a7a34;
+  --btn-bg:#1a2b4a; --btn-bg-h:#223a61; --btn-fg:#fcfaf4;
   --mincho:"GaryuMincho","Yu Mincho","YuMincho","Hiragino Mincho ProN",serif;
   --sans:"Helvetica Neue","Arial Nova",Arial,"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
   --latin:var(--sans);
   --nav-h:70px; --maxw:1280px; --gutter:40px;
-  --sec-y:clamp(56px,6.5vw,92px); --block-gap:clamp(28px,3.4vw,44px); --head-gap:16px;
+  --sec-y:clamp(44px,5vw,72px); --block-gap:clamp(22px,2.6vw,34px); --head-gap:14px;
   --shadow:0 1px 2px rgba(20,17,11,.03),0 18px 40px -26px rgba(20,17,11,.18); --shadow-h:0 3px 8px rgba(20,17,11,.05),0 30px 60px -28px rgba(20,17,11,.28);
 }
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
-    --bg:#0f0d0a; --bg2:#151109; --surface:#1a1611; --surface2:#201b15;
-    --ink:#efe9dc; --ink2:#b6ad9c; --faint:#877f70; --line:#302a21; --line2:#231e18;
-    --shu:#df6a52; --shu-deep:#c04f38; --shu-tint:#2a1c16;--shadow:0 20px 44px -26px rgba(0,0,0,.72);--shadow-h:0 30px 60px -28px rgba(0,0,0,.88);
+    --bg:#0f1114; --bg2:#14171d; --surface:#171a21; --surface2:#1c2029;
+    --ink:#ece7db; --ink2:#b3ab9a; --faint:#7c7566; --line:#2a2e38; --line2:#20242c;
+    --ai:#8ea6d6; --ai2:#a6bbe4;
+    --shu:#8ea6d6; --shu-deep:#a6bbe4; --shu-tint:#1b2435;
+    --kin:#c6a558; --kin2:#d8bd78;
+    --btn-bg:#2f4a7a; --btn-bg-h:#3a5890; --btn-fg:#f2f4f8;
+    --shadow:0 20px 44px -26px rgba(0,0,0,.72);--shadow-h:0 30px 60px -28px rgba(0,0,0,.88);
   }
 }
 :root[data-theme="dark"]{
-  --bg:#0f0d0a; --bg2:#151109; --surface:#1a1611; --surface2:#201b15;
-  --ink:#efe9dc; --ink2:#b6ad9c; --faint:#877f70; --line:#302a21; --line2:#231e18;
-  --shu:#df6a52; --shu-deep:#c04f38; --shu-tint:#2a1c16;--shadow:0 20px 44px -26px rgba(0,0,0,.72);--shadow-h:0 30px 60px -28px rgba(0,0,0,.88);
+  --bg:#0f1114; --bg2:#14171d; --surface:#171a21; --surface2:#1c2029;
+  --ink:#ece7db; --ink2:#b3ab9a; --faint:#7c7566; --line:#2a2e38; --line2:#20242c;
+  --ai:#8ea6d6; --ai2:#a6bbe4;
+  --shu:#8ea6d6; --shu-deep:#a6bbe4; --shu-tint:#1b2435;
+  --kin:#c6a558; --kin2:#d8bd78;
+  --btn-bg:#2f4a7a; --btn-bg-h:#3a5890; --btn-fg:#f2f4f8;
+  --shadow:0 20px 44px -26px rgba(0,0,0,.72);--shadow-h:0 30px 60px -28px rgba(0,0,0,.88);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;overflow-x:clip}
@@ -77,8 +89,8 @@ p{margin:0}
 a{color:inherit}
 .bleed{width:100vw;margin-left:calc(50% - 50vw)}
 /* KICKER / EYEBROW — quiet mincho label, no rules, no chrome */
-.eyebrow{font-family:var(--mincho);font-weight:700;font-size:15px;letter-spacing:.1em;
-  color:var(--shu);display:block}
+.eyebrow{font-family:var(--mincho);font-weight:700;font-size:14px;letter-spacing:.16em;
+  color:var(--kin);display:block}
 .tabnum{font-variant-numeric:tabular-nums}
 
 /* NAV */
@@ -101,34 +113,30 @@ a{color:inherit}
 .navcta:hover{background:var(--ink);color:var(--bg)}
 @media (max-width:760px){.navlinks{display:none}.brand .wm{display:none}}
 
-/* HERO */
-.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;color:#f7f2e8}
-.hero-img{position:absolute;inset:0;background-size:cover;background-position:52% 46%;
-  transform:scale(1.08);animation:heroZoom 9s ease-out forwards}
-@keyframes heroZoom{to{transform:scale(1)}}
-.hero::after{content:"";position:absolute;inset:0;
-  background:linear-gradient(90deg,rgba(8,10,6,.84) 0%,rgba(8,10,6,.44) 46%,rgba(8,10,6,.04) 82%),
-             linear-gradient(0deg,rgba(8,10,6,.7) 0%,rgba(8,10,6,.04) 50%)}
-.hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:min(12vh,128px);padding-top:130px}
-.hero .eyebrow{color:#e6a88f}
-.hero h1{color:#fdfaf3;font-weight:800;font-size:clamp(54px,10.5vw,140px);line-height:1.08;
-  letter-spacing:.01em;margin:26px 0 0;text-shadow:0 2px 40px rgba(0,0,0,.28)}
-.hero .sub{margin:28px 0 0;max-width:48ch;font-size:clamp(16px,1.8vw,22px);line-height:1.85;
-  color:#f2ebde;text-shadow:0 1px 3px rgba(0,0,0,.6),0 2px 26px rgba(0,0,0,.5)}
-.hero .en{display:block;font-family:var(--sans);font-size:13px;letter-spacing:.12em;text-transform:none;
-  color:#d8c4ae;margin-top:24px}
-.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:44px}
-.btn{font-family:var(--sans);font-size:13px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;padding:16px 32px;transition:.22s;display:inline-block}
-.btn-primary{background:var(--shu);color:#fff}
-.btn-primary:hover{background:var(--shu-deep)}
-.btn-ghost{border:1px solid rgba(255,255,255,.5);color:#fff}
-.btn-ghost:hover{background:rgba(255,255,255,.12)}
-.scrollcue{position:absolute;left:auto;right:var(--gutter);bottom:28px;transform:none;z-index:2;
-  font-family:var(--sans);font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:rgba(255,255,255,.66);
-  display:flex;flex-direction:column;align-items:center;gap:10px}
-.scrollcue span{width:1px;height:40px;background:linear-gradient(rgba(255,255,255,.85),transparent);
-  animation:cue 2s ease-in-out infinite}
-@keyframes cue{0%,100%{opacity:.3;transform:scaleY(.6)}50%{opacity:1;transform:scaleY(1)}}
+/* HERO — editorial masthead ported from JA (horizontal English headline) */
+.hero{padding-top:calc(var(--nav-h) + clamp(14px,2.4vw,28px));overflow:hidden}
+.mast{padding-top:4px}
+.mast-top{display:flex;align-items:baseline;justify-content:space-between;gap:20px}
+.mast-l{font-family:var(--mincho);font-weight:700;font-size:clamp(16px,1.9vw,23px);letter-spacing:.24em;text-transform:uppercase;color:var(--ai)}
+.mast-r{font-family:var(--mincho);font-size:13px;letter-spacing:.08em;color:var(--faint);white-space:nowrap}
+.dbl{margin-top:13px;border-top:2px solid var(--ai);border-bottom:1px solid var(--kin2);height:5px}
+.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(28px,4vw,64px);padding:clamp(32px,5vw,60px) 0 clamp(16px,2.4vw,32px);align-items:center}
+.hero-l{display:flex;flex-direction:column}
+.hero-l .eyebrow{color:var(--kin)}
+.hero h1{color:var(--ai);margin:12px 0 0;text-shadow:none}
+.hero .dek{margin-top:22px;font-size:clamp(15px,1.4vw,17px);color:var(--ink2);line-height:1.9;max-width:46ch}
+.hero-r{display:flex;flex-direction:column;justify-content:flex-end}
+.hero .fig{aspect-ratio:16/11;overflow:hidden;background:var(--ai);border-radius:2px}
+.hero .fig img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-actions{display:flex;gap:28px;flex-wrap:wrap;align-items:center;margin-top:30px}
+.btn{font-family:var(--sans);font-size:13px;letter-spacing:.12em;text-decoration:none;padding:15px 34px;transition:.22s;display:inline-block}
+.btn-primary{background:var(--btn-bg);color:var(--btn-fg)}
+.btn-primary:hover{background:var(--btn-bg-h)}
+.btn-text{font-family:var(--mincho);font-weight:600;color:var(--ink2);font-size:15px;letter-spacing:.06em;text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:4px;transition:color .2s,border-color .2s}
+.btn-text:hover{color:var(--ai);border-color:var(--ai)}
+.btn-ghost{border:1px solid var(--line);color:var(--ink)}
+.btn-ghost:hover{background:var(--surface2)}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr;gap:clamp(20px,4vw,30px)}.mast-r{display:none}}
 
 /* SECTION SYSTEM — left axis, large display, no centering */
 .sec{padding:var(--sec-y) 0}
@@ -149,7 +157,7 @@ a{color:inherit}
 .about-lead{max-width:70ch;font-size:clamp(16px,1.6vw,19px);line-height:1.95;color:var(--ink2)}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0 clamp(20px,3vw,44px);margin-top:var(--block-gap)}
 .stat{background:none;padding:0}
-.stat .num{font-family:var(--mincho);font-weight:800;font-size:clamp(38px,4.2vw,58px);line-height:1;color:var(--ink);letter-spacing:0}
+.stat .num{font-family:var(--mincho);font-weight:800;font-size:clamp(30px,3vw,42px);line-height:1;color:var(--ink);letter-spacing:0}
 .stat .num small{font-size:.38em;margin-left:5px;color:var(--shu);font-weight:700}
 .stat .cap{margin-top:12px;font-family:var(--mincho);font-size:13px;letter-spacing:.04em;color:var(--faint)}
 .figart{overflow:hidden;aspect-ratio:16/6;background-size:cover;background-position:center 42%;margin-top:var(--block-gap)}
@@ -171,7 +179,7 @@ a{color:inherit}
 .ceo{background:var(--bg2)}
 .ceo-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(34px,5vw,84px);align-items:center}
 .ceo-photo{overflow:hidden;aspect-ratio:4/5;background-size:cover;background-position:center top}
-.ceo h3{font-size:clamp(32px,4.2vw,54px);margin-top:18px;font-weight:800}
+.ceo h3{font-size:clamp(25px,2.8vw,36px);margin-top:16px;font-weight:800}
 .ceo .role{font-family:var(--sans);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);margin-top:16px}
 .ceo .en-name{font-family:var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--ink2);font-size:14px;margin-top:8px}
 .ceo p.bio{margin-top:28px;color:var(--ink2);font-size:16.5px;line-height:2.15;max-width:52ch}
@@ -189,7 +197,7 @@ a.tag:hover{color:var(--shu)}
 .svc:nth-child(even) .svc-media{order:2}
 .svc-media{overflow:hidden;aspect-ratio:16/11;background-size:cover;background-position:center}
 .svc-no{font-family:var(--mincho);font-weight:700;font-size:14px;letter-spacing:.05em;color:var(--shu)}
-.svc h3{font-size:clamp(27px,3vw,40px);margin:18px 0 0;font-weight:800;line-break:strict;word-break:normal}
+.svc h3{font-size:clamp(22px,2.3vw,29px);margin:16px 0 0;font-weight:800;line-break:strict;word-break:normal}
 .svc .desc{margin-top:24px;color:var(--ink2);font-size:16.5px;line-height:2.1;max-width:44ch}
 .svc ul{list-style:none;margin:22px 0 0;padding:0;display:flex;flex-direction:column;gap:9px}
 .svc ul li{position:relative;padding:0 0 0 20px;font-size:15px;color:var(--ink2);line-height:1.9}
@@ -225,7 +233,7 @@ a.tag:hover{color:var(--shu)}
 .pcard:hover{transform:translateY(-3px);box-shadow:var(--shadow-h)}
 .pcard .pno{font-family:var(--mincho);font-weight:700;font-size:14px;letter-spacing:.06em;color:var(--shu)}
 .pcard h4{font-size:20px;margin:10px 0 0;letter-spacing:.02em;font-weight:800}
-.pcard .amt{font-family:var(--mincho);font-weight:800;font-size:clamp(34px,3.8vw,48px);margin:18px 0 0;color:var(--ink);letter-spacing:0}
+.pcard .amt{font-family:var(--mincho);font-weight:800;font-size:clamp(28px,3vw,38px);margin:16px 0 0;color:var(--ink);letter-spacing:0}
 .pcard .amt small{font-size:.34em;color:var(--ink2);letter-spacing:.03em;margin-left:6px;font-weight:700}
 .pcard .fine{margin-top:14px;font-size:14.5px;color:var(--faint);line-height:1.9}
 @media (max-width:860px){.price-grid{grid-template-columns:1fr;gap:16px}}
@@ -241,7 +249,7 @@ a.tag:hover{color:var(--shu)}
 .jhero:hover .jthumb img{transform:scale(1.04)}
 .jhero .jbody{display:flex;flex-direction:column}
 .jcat{font-family:var(--mincho);font-weight:700;font-size:12.5px;letter-spacing:.06em;color:var(--shu)}
-.jhero h3{font-family:var(--mincho);font-weight:800;font-size:clamp(27px,3vw,42px);line-height:1.28;letter-spacing:.01em;margin:12px 0 0;color:var(--ink);text-wrap:balance}
+.jhero h3{font-family:var(--mincho);font-weight:800;font-size:clamp(21px,2.3vw,29px);line-height:1.34;letter-spacing:.01em;margin:12px 0 0;color:var(--ink);text-wrap:balance}
 .jhero p{margin:14px 0 0;font-size:16px;line-height:1.9;color:var(--ink2)}
 .jdate{font-family:var(--sans);font-size:12px;letter-spacing:.06em;color:var(--faint)}
 .jhero .jdate{margin-top:16px}
@@ -331,8 +339,24 @@ footer{background:var(--bg2);border-top:1px solid var(--line);padding:66px 0 52p
 .stickycta .sc-main{background:var(--shu);color:#fff}
 .stickycta.show{transform:translateY(0)}
 @media(max-width:760px){.stickycta{display:flex}}
-.ask{font-size:.72em;color:var(--faint);letter-spacing:.02em;font-weight:400;white-space:nowrap}</style>
-<style id="en-type">@font-face{font-family:"Cormorant";src:url("/assets/fonts/Cormorant.woff2") format("woff2");font-weight:300 700;font-style:normal;font-display:swap}@font-face{font-family:"EBG";src:url("/assets/fonts/EBG.woff2") format("woff2");font-weight:400 800;font-style:normal;font-display:swap}:root{--mincho:"Cormorant","EBG",Georgia,serif;--latin:"Cormorant","EBG",Georgia,serif;--gothic:"EBG","Cormorant",Georgia,serif}body{font-family:"EBG","Cormorant",Georgia,serif;font-feature-settings:"onum" 1,"pnum" 1;letter-spacing:0;line-height:1.75}h1,h2,h3,h4,.hero h1,.stat .num,.pcard .amt,.svc .price-hint b,.cform button,.cform-done .done-title,.philo .quote{font-family:"Cormorant","EBG",Georgia,serif}.hero h1{letter-spacing:.004em;line-height:1.04;font-weight:600}.sec-head h2,.about h2,.contact h2,.ceo h3,.svc h3,.pcard h4,.philo .quote{letter-spacing:.006em;font-weight:600}.philo .quote{line-height:1.34}.eyebrow,.svc-no,.pcard .pno,.cinfo .k,.stat .cap{font-weight:600}.hero .en,.ceo .en-name{font-family:"EBG",serif;font-style:italic}.philo .quote{max-width:26ch;font-size:clamp(32px,5vw,60px);line-height:1.32}.hero h1{font-size:clamp(46px,8.4vw,104px)}.sec-head h2{font-size:clamp(34px,5.2vw,70px)}.contact h2{font-size:clamp(30px,4.4vw,54px)}.about-lead{max-width:64ch}.hero .sub{max-width:52ch}.jcard:first-child h3{font-size:clamp(26px,3vw,40px)}</style>
+.ask{font-size:.72em;color:var(--faint);letter-spacing:.02em;font-weight:400;white-space:nowrap}
+/* NEWSLETTER — low-friction lead capture */
+.nlsec{padding:clamp(14px,2vw,32px) 0}
+.nlband{background:var(--ai);border-radius:4px;box-shadow:var(--shadow);padding:clamp(30px,4vw,52px) clamp(24px,4vw,56px);display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(26px,4vw,56px);align-items:center}
+.nlband .eyebrow{color:var(--kin2)}
+.nlband h2{font-family:var(--mincho);font-weight:600;font-size:clamp(22px,2.6vw,34px);line-height:1.3;margin:9px 0 0;color:#fff;letter-spacing:.006em}
+.nl-lead{margin-top:13px;color:#d7d1c3;font-size:clamp(14px,1.25vw,16px);line-height:1.8;max-width:48ch}
+.nl-row{display:flex;gap:10px}
+.nl-row input{flex:1;min-width:0;background:var(--surface);border:1px solid transparent;border-radius:3px;padding:15px 16px;font-size:15px;color:var(--ink);font-family:var(--sans)}
+.nl-row input:focus{outline:2px solid var(--kin2);outline-offset:1px}
+.nl-row button{flex:0 0 auto;background:var(--kin2);color:#17140f;font-family:var(--mincho);font-weight:700;letter-spacing:.04em;font-size:15px;padding:15px 30px;border:none;border-radius:3px;cursor:pointer;transition:background .2s,transform .2s}
+.nl-row button:hover{background:var(--kin);transform:translateY(-1px)}
+.nl-note{margin-top:12px;color:#aba593;font-size:12.5px;line-height:1.6}
+.nldone{text-align:center}
+.nldone .dd-t{font-family:var(--mincho);font-weight:600;font-size:clamp(18px,2vw,22px);color:#fff}
+.nldone .dd-b{margin-top:10px;color:#d7d1c3;font-size:14.5px;line-height:1.8}
+@media(max-width:760px){.nlband{grid-template-columns:1fr;gap:20px}.nl-row{flex-direction:column}.nl-row button{width:100%}}</style>
+<style id="en-type">@font-face{font-family:"Cormorant";src:url("/assets/fonts/Cormorant.woff2") format("woff2");font-weight:300 700;font-style:normal;font-display:swap}@font-face{font-family:"EBG";src:url("/assets/fonts/EBG.woff2") format("woff2");font-weight:400 800;font-style:normal;font-display:swap}:root{--mincho:"Cormorant","EBG",Georgia,serif;--latin:"Cormorant","EBG",Georgia,serif;--gothic:"EBG","Cormorant",Georgia,serif}body{font-family:"EBG","Cormorant",Georgia,serif;font-feature-settings:"onum" 1,"pnum" 1;letter-spacing:0;line-height:1.75}h1,h2,h3,h4,.hero h1,.stat .num,.pcard .amt,.svc .price-hint b,.cform button,.cform-done .done-title,.philo .quote{font-family:"Cormorant","EBG",Georgia,serif}.hero h1{letter-spacing:.004em;line-height:1.04;font-weight:600}.sec-head h2,.about h2,.contact h2,.ceo h3,.svc h3,.pcard h4,.philo .quote{letter-spacing:.006em;font-weight:600}.philo .quote{line-height:1.34}.eyebrow,.svc-no,.pcard .pno,.cinfo .k,.stat .cap{font-weight:600}.hero .en,.ceo .en-name{font-family:"EBG",serif;font-style:italic}.philo .quote{max-width:30ch;font-size:clamp(26px,4vw,48px);line-height:1.34}.hero h1{font-size:clamp(34px,4.4vw,60px)}.sec-head h2{font-size:clamp(26px,3.2vw,40px)}.contact h2{font-size:clamp(24px,3vw,38px)}.about-lead{max-width:64ch}.hero .sub{max-width:52ch}.jcard:first-child h3{font-size:clamp(22px,2.4vw,30px)}</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What kind of works can I commission?", "acceptedAnswer": {"@type": "Answer", "text": "From company logos and shop signage to commemorative pieces and gifts, we create works to your request — proposing the style and scale to suit your setting and budget."}}, {"@type": "Question", "name": "How does the creation process work?", "acceptedAnswer": {"@type": "Answer", "text": "We clarify your intent through a hearing sheet and a dedicated coordinator, then present a pencil draft before the work is brushed, so the result matches your vision."}}, {"@type": "Question", "name": "Can you host corporate training or events?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Under the theme of learning through calligraphy, we offer talks alone or with a live brush performance, tailored to your occasion. Cross-industry collaborations are welcome."}}, {"@type": "Question", "name": "Do you offer calligraphy experiences for visitors?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. At our headquarters we host experiences for international guests, focused on the meaning within each kanji (featured on Viator). On-location sessions are also available."}}, {"@type": "Question", "name": "What are your fees?", "acceptedAnswer": {"@type": "Answer", "text": "Custom artwork is from ¥200,000 excl. tax, by consultation; workshops and talks from ¥150,000 (excl. tax); the calligraphy experience ¥15,000 per person. Please contact us for details."}}, {"@type": "Question", "name": "Can you perform calligraphy or live brush writing (kigo) at a corporate event? Do you travel nationwide?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We provide calligraphy performances and live brush writing (kigo) at corporate events, ceremonies and conferences, along with hands-on workshops, with nationwide dispatch. Large-format works and giant hanging scrolls are also possible."}}, {"@type": "Question", "name": "Can you create bespoke works such as company mottos, logos, names and titles?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. From company mottos, logos, brand, product and shop-name titles and commemorative pieces to awards and interior calligraphy, we create bespoke works, brushed by third-generation head Taku Higano, a specialist in the ancient seal and clerical scripts."}}, {"@type": "Question", "name": "May I just make an inquiry first?", "acceptedAnswer": {"@type": "Answer", "text": "Of course. Please feel free to reach out through the contact form or by phone."}}]}</script>
 <script>if(location.hash&&/(invite_token|recovery_token|confirmation_token)=/.test(location.hash)){var s=document.createElement("script");s.src="https://identity.netlify.com/v1/netlify-identity-widget.js";s.onload=function(){window.netlifyIdentity.on("login",function(){location.href="/admin/";});};document.head.appendChild(s);}</script>
 </head>
@@ -356,18 +380,29 @@ footer{background:var(--bg2);border-top:1px solid var(--line);padding:66px 0 52p
 
 
 <header class="hero" id="top">
-  <div class="hero-img" style="background-image:url('/assets/img_f047b20968b9.jpg')"></div>
   <div class="wrap">
-    <p class="eyebrow">Garyukai</p>
-    <h1>In every line,<br>an intention.</h1>
-    <p class="sub">And in every dot, the heart. For over eighty years, we have explored individuality through the written character.</p>
-    <span class="en">The Art of Japanese Calligraphy</span>
-    <div class="hero-actions">
-      <a class="btn btn-primary" href="#contact">Request a Quote</a>
-      <a class="btn btn-ghost" href="#services">Explore Services</a>
+    <div class="mast">
+      <div class="mast-top">
+        <div class="mast-l">Garyukai</div>
+        <div class="mast-r">Shodo Research Society · Established 1940</div>
+      </div>
+      <div class="dbl"></div>
+    </div>
+    <div class="hero-grid">
+      <div class="hero-l">
+        <p class="eyebrow">The Art of Japanese Calligraphy</p>
+        <h1>In every line,<br>an intention.</h1>
+        <p class="dek">And in every dot, the heart. For over eighty years, Garyukai has explored individuality through the written character.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">Request a Quote</a>
+          <a class="btn-text" href="#services">Explore Services</a>
+        </div>
+      </div>
+      <div class="hero-r">
+        <div class="fig"><img src="/assets/img_5caa3b7da8e1.jpg" alt="Garyukai signboard “臥龍會”" fetchpriority="high" decoding="async"></div>
+      </div>
     </div>
   </div>
-  <div class="scrollcue">Scroll<span></span></div>
 </header>
 
 <section class="sec about" id="about">
@@ -434,6 +469,33 @@ footer{background:var(--bg2);border-top:1px solid var(--line);padding:66px 0 52p
     </div>
     <div class="jgrid reveal"><!--JCARDS--><a class="jhero" href="https://studio.garyukai.jp/en/journal/shodo-unesco-registered/"><div class="jthumb"><img loading="lazy" decoding="async" src="https://studio.garyukai.jp/assets/img_shodo-unesco-life.jpg" alt="Shodo Inscribed as a UNESCO Intangible Cultural Heritage: Japan’s Everyday Handwriting Culture, Carried to the World"></div><div class="jbody"><span class="jcat">News</span><h3>Shodo Inscribed as a UNESCO Intangible Cultural Heritage: Japan’s Everyday Handwriting Culture, Carried to the World</h3><p>On 1 December 2026, Japanese calligraphy (shodo) was officially inscribed as a UNESCO Intangible Cultural Heritage. The meaning of recognising handwriting woven into everyday life, and the vision of Taku Higano of Garyukai for carrying calligraphy to the world.</p><time class="jdate" datetime="2026-12-01">2026.12.01</time><span class="jmore">Read</span></div></a><div class="jlist"><a class="jrow" href="https://studio.garyukai.jp/en/journal/taku-higano-interview/"><span class="jrow-t">Taku Higano in Conversation: On a “Good” Hand, the Ancient Scripts, and Living by the Brush</span><time class="jdate" datetime="2026-11-28">2026.11.28</time></a><a class="jrow" href="https://studio.garyukai.jp/en/journal/garyukai-85-years/"><span class="jrow-t">Eighty-Five Years of Garyukai: A Family and Its Circle, Carried by Ink</span><time class="jdate" datetime="2026-10-25">2026.10.25</time></a><a class="jrow" href="https://studio.garyukai.jp/en/journal/what-is-shodo/"><span class="jrow-t">What Is Shodo? How It Differs from Penmanship and Calligraphy</span><time class="jdate" datetime="2026-10-14">2026.10.14</time></a><a class="jrow" href="https://studio.garyukai.jp/en/journal/kanji-origins/"><span class="jrow-t">Where Kanji Come From: The World of Pictographs</span><time class="jdate" datetime="2026-10-14">2026.10.14</time></a><a class="jrow" href="https://studio.garyukai.jp/en/journal/five-scripts/"><span class="jrow-t">The Five Scripts: Seal, Clerical, Standard, Semi-cursive, Cursive</span><time class="jdate" datetime="2026-10-14">2026.10.14</time></a></div><a class="jmore-all" href="https://studio.garyukai.jp/en/journal/">See all articles</a><!--/JCARDS--></div>
     <div class="jcta reveal"><h3>Bring calligraphy to your setting.</h3><p>From a logo or a commemorative piece to corporate workshops and talks. Tell us what you have in mind.</p><a class="jcta-btn" href="#contact">Get in touch</a></div>
+  </div>
+</section>
+
+<section class="nlsec" id="newsletter">
+  <div class="wrap">
+    <div class="nlband reveal">
+      <div class="nl-copy">
+        <p class="eyebrow">Newsletter</p>
+        <h2>Letters on the written word.</h2>
+        <p class="nl-lead">New writing from our journal and occasional notes on our work for companies, about once a month. Just your email — unsubscribe any time.</p>
+      </div>
+      <div>
+        <form class="nlform" id="nlForm" name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="newsletter">
+          <p hidden><label>Do not fill this in: <input name="bot-field"></label></p>
+          <div class="nl-row">
+            <input id="n-email" type="email" name="email" autocomplete="email" required placeholder="your@email.com" aria-label="Email address">
+            <button type="submit">Subscribe</button>
+          </div>
+          <p class="nl-note">We use your address only to send the newsletter, and never share it.</p>
+        </form>
+        <div class="nldone" id="nlDone" hidden>
+          <p class="dd-t">Thank you for subscribing.</p>
+          <p class="dd-b">We look forward to sharing our letters with you.</p>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -653,6 +715,16 @@ footer{background:var(--bg2);border-top:1px solid var(--line);padding:66px 0 52p
         alert('Sorry, something went wrong. Please email us directly at garyukai@sky.ucatv.ne.jp.');
       });
   });
+})();
+(function(){
+  var fn=document.getElementById('nlForm');if(fn){fn.addEventListener('submit',function(e){
+    e.preventDefault();
+    var btn=fn.querySelector('button[type=submit]');if(btn){btn.disabled=true;btn.textContent='Subscribing…';}
+    var body=new URLSearchParams(new FormData(fn)).toString();
+    fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body})
+      .then(function(r){if(!r.ok)throw new Error('bad status');fn.style.display='none';var d=document.getElementById('nlDone');d.hidden=false;d.classList.add('in');})
+      .catch(function(){if(btn){btn.disabled=false;btn.textContent='Subscribe';}alert('Sorry, the subscription could not be sent. Please email garyukai@sky.ucatv.ne.jp directly.');});
+  });}
 })();
 (function(){
   var bar=document.getElementById('stickyCta');if(!bar)return;
