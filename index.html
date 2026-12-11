@@ -46,10 +46,11 @@
   --shu:#1a2b4a; --shu-deep:#223a61; --shu-tint:#e7ecf3;
   --kin:#7a5f26; --kin2:#9a7a34;
   --btn-bg:#1a2b4a; --btn-bg-h:#223a61; --btn-fg:#fcfaf4;
+  --panel:#1a2b4a; --panel-fg:#ffffff; --panel-sub:#d7d1c3; --panel-faint:#aba593;
   --mincho:"GaryuMincho","Yu Mincho","YuMincho","Hiragino Mincho ProN",serif;
   --sans:"Helvetica Neue","Arial Nova",Arial,"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
   --latin:var(--sans);
-  --nav-h:70px; --maxw:1280px; --gutter:40px;
+  --nav-h:70px; --maxw:1120px; --gutter:40px;
   --sec-y:clamp(44px,5vw,72px); --block-gap:clamp(22px,2.6vw,34px); --head-gap:14px;
   --shadow:0 1px 2px rgba(20,17,11,.03),0 18px 40px -26px rgba(20,17,11,.18); --shadow-h:0 3px 8px rgba(20,17,11,.05),0 30px 60px -28px rgba(20,17,11,.28);
 }
@@ -61,6 +62,7 @@
     --shu:#8ea6d6; --shu-deep:#a6bbe4; --shu-tint:#1b2435;
     --kin:#c6a558; --kin2:#d8bd78;
     --btn-bg:#2f4a7a; --btn-bg-h:#3a5890; --btn-fg:#f2f4f8;
+    --panel:#1b2540; --panel-fg:#f2f4f8; --panel-sub:#c3bdac; --panel-faint:#8f8a79;
     --shadow:0 20px 44px -26px rgba(0,0,0,.72);--shadow-h:0 30px 60px -28px rgba(0,0,0,.88);
   }
 }
@@ -71,6 +73,7 @@
   --shu:#8ea6d6; --shu-deep:#a6bbe4; --shu-tint:#1b2435;
   --kin:#c6a558; --kin2:#d8bd78;
   --btn-bg:#2f4a7a; --btn-bg-h:#3a5890; --btn-fg:#f2f4f8;
+  --panel:#1b2540; --panel-fg:#f2f4f8; --panel-sub:#c3bdac; --panel-faint:#8f8a79;
   --shadow:0 20px 44px -26px rgba(0,0,0,.72);--shadow-h:0 30px 60px -28px rgba(0,0,0,.88);
 }
 *{box-sizing:border-box}
@@ -355,15 +358,15 @@ footer{background:var(--bg2);border-top:1px solid var(--line);padding:66px 0 52p
 @media(max-width:760px){.stickycta{display:flex}}
 .ask{font-size:.72em;color:var(--faint);letter-spacing:.02em;font-weight:400;white-space:nowrap}
 /* LEAD MAGNET — 会社資料ダウンロード（簡易リード獲得） */
-.dl{background:var(--ai)}
+.dl{background:var(--panel)}
 .dl .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,5vw,72px);align-items:center}
 .dl .eyebrow{color:var(--kin2)}
-.dl h2{font-size:clamp(24px,2.8vw,34px);color:#fff;line-height:1.36;letter-spacing:.01em;margin:12px 0 0;font-weight:800;word-break:auto-phrase}
-.dl .lead{margin-top:18px;color:#d7d1c3;font-size:clamp(15px,1.5vw,17px);line-height:2;max-width:40ch;word-break:auto-phrase}
+.dl h2{font-size:clamp(24px,2.8vw,34px);color:var(--panel-fg);line-height:1.36;letter-spacing:.01em;margin:12px 0 0;font-weight:800;word-break:auto-phrase}
+.dl .lead{margin-top:18px;color:var(--panel-sub);font-size:clamp(15px,1.5vw,17px);line-height:2;max-width:40ch;word-break:auto-phrase}
 .dl ul{list-style:none;margin:22px 0 0;padding:0;display:flex;flex-direction:column;gap:11px}
-.dl ul li{position:relative;padding-left:22px;color:#ece6d8;font-size:15px;line-height:1.85;word-break:auto-phrase}
+.dl ul li{position:relative;padding-left:22px;color:var(--panel-sub);font-size:15px;line-height:1.85;word-break:auto-phrase}
 .dl ul li::before{content:"";position:absolute;left:0;top:.8em;width:11px;height:1px;background:var(--kin2)}
-.dl .badge{display:inline-block;margin-top:26px;font-family:var(--mincho);font-weight:800;font-size:14px;letter-spacing:.08em;color:var(--ai);background:var(--kin2);padding:8px 18px;border-radius:2px}
+.dl .badge{display:inline-block;margin-top:26px;font-family:var(--mincho);font-weight:800;font-size:14px;letter-spacing:.08em;color:#1a2b4a;background:var(--kin2);padding:8px 18px;border-radius:2px}
 .dlform{background:var(--surface);color:var(--ink);padding:clamp(24px,3vw,38px);border-radius:3px;box-shadow:0 30px 60px -28px rgba(0,0,0,.5)}
 .dlform .f{display:flex;flex-direction:column;gap:8px;margin-bottom:16px}
 .dlform label{font-family:var(--sans);font-size:12px;letter-spacing:.04em;color:var(--ink2)}
@@ -382,19 +385,19 @@ footer{background:var(--bg2);border-top:1px solid var(--line);padding:66px 0 52p
 @media(max-width:860px){.dl .wrap{grid-template-columns:1fr;gap:28px}}
 /* NEWSLETTER — low-friction lead capture */
 .nlsec{padding:clamp(14px,2vw,32px) 0}
-.nlband{background:var(--ai);border-radius:4px;box-shadow:var(--shadow);padding:clamp(30px,4vw,52px) clamp(24px,4vw,56px);display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(26px,4vw,56px);align-items:center}
+.nlband{background:var(--panel);border-radius:4px;box-shadow:var(--shadow);padding:clamp(30px,4vw,52px) clamp(24px,4vw,56px);display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(26px,4vw,56px);align-items:center}
 .nlband .eyebrow{color:var(--kin2)}
-.nlband h2{font-family:var(--mincho);font-weight:800;font-size:clamp(22px,2.6vw,33px);line-height:1.4;margin:9px 0 0;color:#fff;letter-spacing:.01em}
-.nl-lead{margin-top:13px;color:#d7d1c3;font-size:clamp(14px,1.25vw,16px);line-height:1.9;max-width:46ch}
+.nlband h2{font-family:var(--mincho);font-weight:800;font-size:clamp(22px,2.6vw,33px);line-height:1.4;margin:9px 0 0;color:var(--panel-fg);letter-spacing:.01em}
+.nl-lead{margin-top:13px;color:var(--panel-sub);font-size:clamp(14px,1.25vw,16px);line-height:1.9;max-width:46ch}
 .nl-row{display:flex;gap:10px}
 .nl-row input{flex:1;min-width:0;background:var(--surface);border:1px solid transparent;border-radius:3px;padding:15px 16px;font-size:15px;color:var(--ink);font-family:var(--sans)}
 .nl-row input:focus{outline:2px solid var(--kin2);outline-offset:1px}
 .nl-row button{flex:0 0 auto;background:var(--kin2);color:#17140f;font-family:var(--mincho);font-weight:800;letter-spacing:.06em;font-size:15px;padding:15px 30px;border:none;border-radius:3px;cursor:pointer;transition:background .2s,transform .2s}
 .nl-row button:hover{background:var(--kin);transform:translateY(-1px)}
-.nl-note{margin-top:12px;color:#aba593;font-size:12.5px;line-height:1.7}
+.nl-note{margin-top:12px;color:var(--panel-faint);font-size:12.5px;line-height:1.7}
 .nldone{text-align:center}
-.nldone .dd-t{font-family:var(--mincho);font-weight:800;font-size:clamp(18px,2vw,22px);color:#fff}
-.nldone .dd-b{margin-top:10px;color:#d7d1c3;font-size:14.5px;line-height:1.9}
+.nldone .dd-t{font-family:var(--mincho);font-weight:800;font-size:clamp(18px,2vw,22px);color:var(--panel-fg)}
+.nldone .dd-b{margin-top:10px;color:var(--panel-sub);font-size:14.5px;line-height:1.9}
 @media(max-width:760px){.nlband{grid-template-columns:1fr;gap:20px}.nl-row{flex-direction:column}.nl-row button{width:100%}}</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "どんな作品を依頼できますか？", "acceptedAnswer": {"@type": "Answer", "text": "企業ロゴや店舗の看板、記念品、贈答用の書など、ご要望に応じて制作します。利用シーンやご予算に合わせ、書風・サイズをご提案します。"}}, {"@type": "Question", "name": "制作はどのように進みますか？", "acceptedAnswer": {"@type": "Answer", "text": "ヒアリングシートとコーディネーターによる対話で意図を整理し、制作前に鉛筆のラフ案をご提示します。作品イメージとのズレが生まれないよう、丁寧に進めます。"}}, {"@type": "Question", "name": "企業研修やイベントでの開催は可能ですか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。「書を通した学び」をテーマに、講話のみ・揮毫パフォーマンス付きなど、想定シーンに合わせて対応します。「書×〇〇」の異色コラボも歓迎です。"}}, {"@type": "Question", "name": "外国人向けの書道体験はありますか？", "acceptedAnswer": {"@type": "Answer", "text": "あります。臥龍会本部にて、訪日外国人向けに「漢字の持つ意味」にフォーカスした体験を開催しています（Viator掲載）。出張での開催も可能です。"}}, {"@type": "Question", "name": "料金の目安を教えてください。", "acceptedAnswer": {"@type": "Answer", "text": "カスタマイズ作品制作は200,000円（税別）〜（要相談）、ワークショップ・講演会は150,000円（税別）〜、書道体験は15,000円/人が目安です。詳細はお問い合わせください。"}}, {"@type": "Question", "name": "企業イベントで書道パフォーマンスや揮毫を依頼できますか？全国への出張・派遣は可能ですか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。企業イベント・式典・カンファレンスでの書道パフォーマンスや揮毫、社員参加型の書道ワークショップに対応し、全国への出張・派遣が可能です。大型作品・大掛軸の揮毫もご相談ください。"}}, {"@type": "Question", "name": "社訓・企業ロゴ・社名・題字などの書道制作（オーダーメイド）はできますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。社訓や企業ロゴ、社名・商品名・店名の題字、記念品・表彰状、オフィスや店舗の空間装飾まで、オーダーメイドで制作します。古代文字（篆書・隷書）を専門とする三代目・日賀野琢が手がけます。"}}, {"@type": "Question", "name": "相談だけでも大丈夫ですか？", "acceptedAnswer": {"@type": "Answer", "text": "もちろんです。まずはお気軽に、お問い合わせフォームまたはお電話でご連絡ください。"}}]}</script>
 <script>if(location.hash&&/(invite_token|recovery_token|confirmation_token)=/.test(location.hash)){var s=document.createElement("script");s.src="https://identity.netlify.com/v1/netlify-identity-widget.js";s.onload=function(){window.netlifyIdentity.on("login",function(){location.href="/admin/";});};document.head.appendChild(s);}</script>

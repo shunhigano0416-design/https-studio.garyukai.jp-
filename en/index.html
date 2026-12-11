@@ -46,10 +46,11 @@
   --shu:#1a2b4a; --shu-deep:#223a61; --shu-tint:#e7ecf3;
   --kin:#7a5f26; --kin2:#9a7a34;
   --btn-bg:#1a2b4a; --btn-bg-h:#223a61; --btn-fg:#fcfaf4;
+  --panel:#1a2b4a; --panel-fg:#ffffff; --panel-sub:#d7d1c3; --panel-faint:#aba593;
   --mincho:"GaryuMincho","Yu Mincho","YuMincho","Hiragino Mincho ProN",serif;
   --sans:"Helvetica Neue","Arial Nova",Arial,"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
   --latin:var(--sans);
-  --nav-h:70px; --maxw:1280px; --gutter:40px;
+  --nav-h:70px; --maxw:1120px; --gutter:40px;
   --sec-y:clamp(44px,5vw,72px); --block-gap:clamp(22px,2.6vw,34px); --head-gap:14px;
   --shadow:0 1px 2px rgba(20,17,11,.03),0 18px 40px -26px rgba(20,17,11,.18); --shadow-h:0 3px 8px rgba(20,17,11,.05),0 30px 60px -28px rgba(20,17,11,.28);
 }
@@ -61,6 +62,7 @@
     --shu:#8ea6d6; --shu-deep:#a6bbe4; --shu-tint:#1b2435;
     --kin:#c6a558; --kin2:#d8bd78;
     --btn-bg:#2f4a7a; --btn-bg-h:#3a5890; --btn-fg:#f2f4f8;
+    --panel:#1b2540; --panel-fg:#f2f4f8; --panel-sub:#c3bdac; --panel-faint:#8f8a79;
     --shadow:0 20px 44px -26px rgba(0,0,0,.72);--shadow-h:0 30px 60px -28px rgba(0,0,0,.88);
   }
 }
@@ -71,6 +73,7 @@
   --shu:#8ea6d6; --shu-deep:#a6bbe4; --shu-tint:#1b2435;
   --kin:#c6a558; --kin2:#d8bd78;
   --btn-bg:#2f4a7a; --btn-bg-h:#3a5890; --btn-fg:#f2f4f8;
+  --panel:#1b2540; --panel-fg:#f2f4f8; --panel-sub:#c3bdac; --panel-faint:#8f8a79;
   --shadow:0 20px 44px -26px rgba(0,0,0,.72);--shadow-h:0 30px 60px -28px rgba(0,0,0,.88);
 }
 *{box-sizing:border-box}
@@ -105,8 +108,8 @@ a{color:inherit}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .brand img,:root:not([data-theme="light"]) .foot .brand img{filter:invert(1) brightness(1.7)}}
 :root[data-theme="dark"] .brand img,:root[data-theme="dark"] .foot .brand img{filter:invert(1) brightness(1.7)}
 .brand .wm{font-family:var(--mincho);font-weight:800;font-size:19px;letter-spacing:.16em}
-.navlinks{display:flex;align-items:center;gap:34px;font-family:var(--sans);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase}
-.navlinks a{text-decoration:none;color:var(--ink2);transition:color .2s}
+.navlinks{display:flex;align-items:center;gap:23px;font-family:var(--sans);font-size:12.5px;letter-spacing:.12em;text-transform:uppercase}
+.navlinks a{text-decoration:none;color:var(--ink2);transition:color .2s;white-space:nowrap}
 .navlinks a:hover{color:var(--ink)}
 .navcta{font-family:var(--sans);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;border:1px solid var(--ink);padding:10px 20px;
   color:var(--ink);text-decoration:none;transition:.2s}
@@ -344,19 +347,19 @@ footer{background:var(--bg2);border-top:1px solid var(--line);padding:66px 0 52p
 .ask{font-size:.72em;color:var(--faint);letter-spacing:.02em;font-weight:400;white-space:nowrap}
 /* NEWSLETTER — low-friction lead capture */
 .nlsec{padding:clamp(14px,2vw,32px) 0}
-.nlband{background:var(--ai);border-radius:4px;box-shadow:var(--shadow);padding:clamp(30px,4vw,52px) clamp(24px,4vw,56px);display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(26px,4vw,56px);align-items:center}
+.nlband{background:var(--panel);border-radius:4px;box-shadow:var(--shadow);padding:clamp(30px,4vw,52px) clamp(24px,4vw,56px);display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(26px,4vw,56px);align-items:center}
 .nlband .eyebrow{color:var(--kin2)}
-.nlband h2{font-family:var(--mincho);font-weight:600;font-size:clamp(22px,2.6vw,34px);line-height:1.3;margin:9px 0 0;color:#fff;letter-spacing:.006em}
-.nl-lead{margin-top:13px;color:#d7d1c3;font-size:clamp(14px,1.25vw,16px);line-height:1.8;max-width:48ch}
+.nlband h2{font-family:var(--mincho);font-weight:600;font-size:clamp(22px,2.6vw,34px);line-height:1.3;margin:9px 0 0;color:var(--panel-fg);letter-spacing:.006em}
+.nl-lead{margin-top:13px;color:var(--panel-sub);font-size:clamp(14px,1.25vw,16px);line-height:1.8;max-width:48ch}
 .nl-row{display:flex;gap:10px}
 .nl-row input{flex:1;min-width:0;background:var(--surface);border:1px solid transparent;border-radius:3px;padding:15px 16px;font-size:15px;color:var(--ink);font-family:var(--sans)}
 .nl-row input:focus{outline:2px solid var(--kin2);outline-offset:1px}
 .nl-row button{flex:0 0 auto;background:var(--kin2);color:#17140f;font-family:var(--mincho);font-weight:700;letter-spacing:.04em;font-size:15px;padding:15px 30px;border:none;border-radius:3px;cursor:pointer;transition:background .2s,transform .2s}
 .nl-row button:hover{background:var(--kin);transform:translateY(-1px)}
-.nl-note{margin-top:12px;color:#aba593;font-size:12.5px;line-height:1.6}
+.nl-note{margin-top:12px;color:var(--panel-faint);font-size:12.5px;line-height:1.6}
 .nldone{text-align:center}
-.nldone .dd-t{font-family:var(--mincho);font-weight:600;font-size:clamp(18px,2vw,22px);color:#fff}
-.nldone .dd-b{margin-top:10px;color:#d7d1c3;font-size:14.5px;line-height:1.8}
+.nldone .dd-t{font-family:var(--mincho);font-weight:600;font-size:clamp(18px,2vw,22px);color:var(--panel-fg)}
+.nldone .dd-b{margin-top:10px;color:var(--panel-sub);font-size:14.5px;line-height:1.8}
 @media(max-width:760px){.nlband{grid-template-columns:1fr;gap:20px}.nl-row{flex-direction:column}.nl-row button{width:100%}}</style>
 <style id="en-type">@font-face{font-family:"Cormorant";src:url("/assets/fonts/Cormorant.woff2") format("woff2");font-weight:300 700;font-style:normal;font-display:swap}@font-face{font-family:"EBG";src:url("/assets/fonts/EBG.woff2") format("woff2");font-weight:400 800;font-style:normal;font-display:swap}:root{--mincho:"Cormorant","EBG",Georgia,serif;--latin:"Cormorant","EBG",Georgia,serif;--gothic:"EBG","Cormorant",Georgia,serif}body{font-family:"EBG","Cormorant",Georgia,serif;font-feature-settings:"onum" 1,"pnum" 1;letter-spacing:0;line-height:1.75}h1,h2,h3,h4,.hero h1,.stat .num,.pcard .amt,.svc .price-hint b,.cform button,.cform-done .done-title,.philo .quote{font-family:"Cormorant","EBG",Georgia,serif}.hero h1{letter-spacing:.004em;line-height:1.04;font-weight:600}.sec-head h2,.about h2,.contact h2,.ceo h3,.svc h3,.pcard h4,.philo .quote{letter-spacing:.006em;font-weight:600}.philo .quote{line-height:1.34}.eyebrow,.svc-no,.pcard .pno,.cinfo .k,.stat .cap{font-weight:600}.hero .en,.ceo .en-name{font-family:"EBG",serif;font-style:italic}.philo .quote{max-width:30ch;font-size:clamp(26px,4vw,48px);line-height:1.34}.hero h1{font-size:clamp(34px,4.4vw,60px)}.sec-head h2{font-size:clamp(26px,3.2vw,40px)}.contact h2{font-size:clamp(24px,3vw,38px)}.about-lead{max-width:64ch}.hero .sub{max-width:52ch}.jcard:first-child h3{font-size:clamp(22px,2.4vw,30px)}</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What kind of works can I commission?", "acceptedAnswer": {"@type": "Answer", "text": "From company logos and shop signage to commemorative pieces and gifts, we create works to your request — proposing the style and scale to suit your setting and budget."}}, {"@type": "Question", "name": "How does the creation process work?", "acceptedAnswer": {"@type": "Answer", "text": "We clarify your intent through a hearing sheet and a dedicated coordinator, then present a pencil draft before the work is brushed, so the result matches your vision."}}, {"@type": "Question", "name": "Can you host corporate training or events?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Under the theme of learning through calligraphy, we offer talks alone or with a live brush performance, tailored to your occasion. Cross-industry collaborations are welcome."}}, {"@type": "Question", "name": "Do you offer calligraphy experiences for visitors?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. At our headquarters we host experiences for international guests, focused on the meaning within each kanji (featured on Viator). On-location sessions are also available."}}, {"@type": "Question", "name": "What are your fees?", "acceptedAnswer": {"@type": "Answer", "text": "Custom artwork is from ¥200,000 excl. tax, by consultation; workshops and talks from ¥150,000 (excl. tax); the calligraphy experience ¥15,000 per person. Please contact us for details."}}, {"@type": "Question", "name": "Can you perform calligraphy or live brush writing (kigo) at a corporate event? Do you travel nationwide?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We provide calligraphy performances and live brush writing (kigo) at corporate events, ceremonies and conferences, along with hands-on workshops, with nationwide dispatch. Large-format works and giant hanging scrolls are also possible."}}, {"@type": "Question", "name": "Can you create bespoke works such as company mottos, logos, names and titles?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. From company mottos, logos, brand, product and shop-name titles and commemorative pieces to awards and interior calligraphy, we create bespoke works, brushed by third-generation head Taku Higano, a specialist in the ancient seal and clerical scripts."}}, {"@type": "Question", "name": "May I just make an inquiry first?", "acceptedAnswer": {"@type": "Answer", "text": "Of course. Please feel free to reach out through the contact form or by phone."}}]}</script>
