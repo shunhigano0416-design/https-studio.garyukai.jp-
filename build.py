@@ -34,16 +34,21 @@ FONT_FACE = ('@font-face{font-family:"NameJP";src:url("/assets/fonts/NameJP.woff
              '.name-jp{font-family:inherit}')
 
 CSS_BODY = r'''
-:root{--paper:#f4f2ec;--paper2:#eae6db;--surface:#fffdf8;--surface2:#f8f5ee;--ink:#14110b;--ink2:#574f42;--faint:#8f8676;--line:#d8cfbf;--line2:#ebe4d6;--shu:#b83521;--shu-deep:#8f2716;--shu-tint:#f4e7e2;--mincho:__MIN__;--gothic:__GO__;--sans:"Helvetica Neue",Arial,__GO__;--shadow:0 1px 2px rgba(20,17,11,.03),0 18px 40px -26px rgba(20,17,11,.18);--shadow-h:0 3px 8px rgba(20,17,11,.05),0 30px 60px -28px rgba(20,17,11,.28)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#100e0a;--paper2:#15110c;--surface:#191510;--surface2:#201b15;--ink:#efe8db;--ink2:#b7ae9d;--faint:#8a8172;--line:#2b261f;--line2:#231e18;--shu:#e0715a;--shu-deep:#c1543f;--shu-tint:#291c17;--shadow:0 20px 44px -26px rgba(0,0,0,.72);--shadow-h:0 30px 60px -28px rgba(0,0,0,.88)}}
-:root[data-theme="dark"]{--paper:#100e0a;--paper2:#15110c;--surface:#191510;--surface2:#201b15;--ink:#efe8db;--ink2:#b7ae9d;--faint:#8a8172;--line:#2b261f;--line2:#231e18;--shu:#e0715a;--shu-deep:#c1543f;--shu-tint:#291c17;--shadow:0 20px 44px -26px rgba(0,0,0,.72);--shadow-h:0 30px 60px -28px rgba(0,0,0,.88)}
+:root{--paper:#f3efe5;--paper2:#ece6d6;--surface:#fcfaf4;--surface2:#f6f1e5;--ink:#17140f;--ink2:#4f4a3f;--faint:#8a8373;--line:#dcd4c3;--line2:#e6ddcb;--shu:#1a2b4a;--shu-deep:#223a61;--shu-tint:#e7ecf3;--kin:#7a5f26;--kin2:#9a7a34;--mincho:__MIN__;--gothic:__GO__;--sans:"Helvetica Neue",Arial,__GO__;--shadow:0 1px 2px rgba(20,17,11,.03),0 18px 40px -26px rgba(20,17,11,.18);--shadow-h:0 3px 8px rgba(20,17,11,.05),0 30px 60px -28px rgba(20,17,11,.28)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#0f1114;--paper2:#14171d;--surface:#171a21;--surface2:#1c2029;--ink:#ece7db;--ink2:#b3ab9a;--faint:#7c7566;--line:#2a2e38;--line2:#20242c;--shu:#8ea6d6;--shu-deep:#a6bbe4;--shu-tint:#1b2435;--kin:#c6a558;--kin2:#d8bd78;--shadow:0 20px 44px -26px rgba(0,0,0,.72);--shadow-h:0 30px 60px -28px rgba(0,0,0,.88)}}
+:root[data-theme="dark"]{--paper:#0f1114;--paper2:#14171d;--surface:#171a21;--surface2:#1c2029;--ink:#ece7db;--ink2:#b3ab9a;--faint:#7c7566;--line:#2a2e38;--line2:#20242c;--shu:#8ea6d6;--shu-deep:#a6bbe4;--shu-tint:#1b2435;--kin:#c6a558;--kin2:#d8bd78;--shadow:0 20px 44px -26px rgba(0,0,0,.72);--shadow-h:0 30px 60px -28px rgba(0,0,0,.88)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--gothic);line-height:1.95;font-feature-settings:"palt" 1;-webkit-font-smoothing:antialiased;line-break:strict;word-break:auto-phrase}
 img{max-width:100%;display:block}a{color:inherit}
 .nb{display:inline-block}
 .wrap{max-width:760px;margin:0 auto;padding:0 24px}
+.wrapwide{max-width:1120px}
+.wrapwide .lead{max-width:60ch}
+.wrapwide .cards{grid-template-columns:repeat(3,1fr)}
+@media(max-width:900px){.wrapwide .cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.wrapwide .cards{grid-template-columns:1fr}}
 .nav{border-bottom:1px solid var(--line)}
-.nav .wrap{max-width:1100px;display:flex;align-items:center;justify-content:space-between;height:62px}
+.nav .wrap{max-width:1120px;display:flex;align-items:center;justify-content:space-between;height:62px}
 .brand{display:flex;align-items:center;text-decoration:none}
 .logo{height:26px;width:auto;display:block}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .logo{filter:invert(1) brightness(1.7)}}
@@ -53,7 +58,7 @@ img{max-width:100%;display:block}a{color:inherit}
 @media(max-width:640px){.nav .wrap{height:auto;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:11px;padding-top:13px;padding-bottom:13px}.navr{flex-wrap:wrap;gap:12px 18px}}
 main{padding:clamp(26px,4vw,44px) 0 clamp(48px,7vw,80px)}
 .eyecatch{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;margin:0 0 24px;display:block}
-.eyebrow{font-family:var(--mincho);font-weight:700;font-size:14px;letter-spacing:.08em;color:var(--shu);display:block}
+.eyebrow{font-family:var(--mincho);font-weight:700;font-size:14px;letter-spacing:.08em;color:var(--kin2);display:block}
 h1{font-family:var(--mincho);font-weight:800;font-size:clamp(28px,4.6vw,44px);line-height:1.3;letter-spacing:.01em;margin:10px 0 0;text-wrap:pretty}
 .byline{margin:18px 0 0;font-size:13.5px;color:var(--faint)}
 .byline a{color:var(--ink2);text-decoration:underline;text-decoration-color:var(--line);text-decoration-thickness:1px;text-underline-offset:.35em}
@@ -75,7 +80,7 @@ h1{font-family:var(--mincho);font-weight:800;font-size:clamp(28px,4.6vw,44px);li
 .article img{width:100%;margin:1.4em 0}
 .article strong{font-weight:800}.article em{font-style:italic}
 .keyanswer{margin:24px 0 0;background:var(--surface2);border:1px solid var(--line2);border-left:3px solid var(--shu);border-radius:3px;padding:clamp(16px,2.2vw,22px) clamp(18px,2.4vw,26px)}
-.keyanswer .ka-lbl{font-family:var(--mincho);font-weight:800;font-size:12px;letter-spacing:.14em;color:var(--shu);display:block;margin-bottom:7px}
+.keyanswer .ka-lbl{font-family:var(--mincho);font-weight:800;font-size:12px;letter-spacing:.14em;color:var(--kin2);display:block;margin-bottom:7px}
 .keyanswer p{margin:0;font-size:clamp(15.5px,1.7vw,17.5px);line-height:1.9;color:var(--ink)}
 .afaq{margin-top:clamp(36px,5vw,52px)}
 .afaq-h{font-family:var(--mincho);font-weight:800;font-size:clamp(20px,2.5vw,26px);color:var(--ink);margin:0 0 4px;letter-spacing:.01em}
@@ -87,7 +92,7 @@ h1{font-family:var(--mincho);font-weight:800;font-size:clamp(28px,4.6vw,44px);li
 .afaq-a::before{content:"A.";color:var(--shu);font-weight:800;margin-right:.45em}
 .divider{height:0;border:none;margin:clamp(26px,4vw,40px) 0}
 .cta{margin-top:clamp(40px,6vw,64px);background:var(--surface);border:1px solid var(--line);border-radius:4px;box-shadow:var(--shadow);padding:clamp(32px,4.6vw,48px);text-align:center}
-.cta .cta-eye{display:inline-block;font-family:var(--mincho);font-weight:800;font-size:12.5px;letter-spacing:.2em;color:var(--shu);margin-bottom:12px}
+.cta .cta-eye{display:inline-block;font-family:var(--mincho);font-weight:800;font-size:12.5px;letter-spacing:.2em;color:var(--kin2);margin-bottom:12px}
 .cta h3{font-family:var(--mincho);font-weight:800;font-size:clamp(22px,2.9vw,30px);margin:0;color:var(--ink);line-height:1.5;letter-spacing:.02em}
 .cta p{margin:14px auto 0;max-width:46ch;color:var(--ink2);font-size:15.5px;line-height:1.95}
 .cta .btn{display:inline-block;margin-top:26px;background:var(--shu);color:#fff;text-decoration:none;font-family:var(--mincho);font-weight:800;letter-spacing:.06em;font-size:16px;padding:16px 42px;border-radius:2px;transition:background .2s,transform .2s,box-shadow .2s;box-shadow:0 10px 24px -14px var(--shu)}
@@ -101,13 +106,13 @@ h1{font-family:var(--mincho);font-weight:800;font-size:clamp(28px,4.6vw,44px);li
 .card .thumb{border-bottom:1px solid var(--line2)}
 .card .thumb{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
 .card .body{padding:clamp(18px,2vw,22px)}
-.card .k{font-family:var(--mincho);font-weight:700;font-size:12px;letter-spacing:.06em;color:var(--shu)}
+.card .k{font-family:var(--mincho);font-weight:700;font-size:12px;letter-spacing:.06em;color:var(--kin2)}
 .card h3{font-family:var(--mincho);font-weight:800;font-size:19px;margin:7px 0 0;color:var(--ink);line-height:1.4}
 .card p{margin:8px 0 0;font-size:14px;color:var(--ink2);line-height:1.8}
 .lineage{margin-top:clamp(16px,2.2vw,24px)}
 .lineage .gen{padding:clamp(18px,2.2vw,24px) 0;border-top:1px solid var(--line)}
 .lineage .gen:last-child{border-bottom:1px solid var(--line)}
-.lineage .gno{font-family:var(--mincho);font-weight:700;font-size:12.5px;letter-spacing:.12em;color:var(--shu)}
+.lineage .gno{font-family:var(--mincho);font-weight:700;font-size:12.5px;letter-spacing:.12em;color:var(--kin2)}
 .lineage .gen h3{font-family:var(--mincho);font-weight:800;font-size:clamp(19px,2.2vw,23px);margin:6px 0 0;color:var(--ink);line-height:1.4}
 .lineage .gen p{margin:9px 0 0;font-size:15px;line-height:1.95;color:var(--ink2)}
 .lineage-more{margin:26px 0 0}
@@ -151,7 +156,7 @@ def nav(lang):
     return (f'<nav class="nav"><div class="wrap"><a class="brand" href="{home}">'
             f'<img class="logo" src="{LOGO}" alt="臥龍会"></a><div class="navr">{links}</div></div></nav>')
 
-def head(lang,title,desc,canonical,alt_ja,alt_en,ld_list,og_type="article",image=None,extra=""):
+def head(lang,title,desc,canonical,alt_ja,alt_en,ld_list,og_type="article",image=None,extra="",wrapcls="wrap"):
     ld="\n".join('<script type="application/ld+json">'+json.dumps(x,ensure_ascii=False)+'</script>' for x in ld_list)
     img=image or OGP
     feed_title="臥龍会 読み物" if lang=="ja" else "Garyukai Journal"
@@ -175,7 +180,7 @@ def head(lang,title,desc,canonical,alt_ja,alt_en,ld_list,og_type="article",image
             f'<link rel="icon" type="image/png" sizes="32x32" href="{BASE}/favicon-32.png">'
             f'<link rel="apple-touch-icon" href="{BASE}/apple-touch-icon.png"><meta name="theme-color" content="#f3f1ea">\n'
             f'<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
-            f'{css(lang)}\n{ld}\n</head><body>{nav(lang)}<main><div class="wrap">')
+            f'{css(lang)}\n{ld}\n</head><body>{nav(lang)}<main><div class="{wrapcls}">')
 FOOT='</div></main><footer><div class="wrap"><p>書道研究 臥龍会 · GARYUKAI · studio.garyukai.jp</p></div></footer></body></html>'
 
 # ---------- structured data ----------
@@ -451,7 +456,7 @@ def build_hub(arts,lang):
         ORG]
     ordered=sorted(arts,key=lambda a:(str(a.get("date","")), -a.get("order",999)), reverse=True)
     cards="".join(card(a,lang) for a in ordered)
-    h=head(lang,title,desc,url,alt_ja,alt_en,ld,og_type="website")
+    h=head(lang,title,desc,url,alt_ja,alt_en,ld,og_type="website",wrapcls="wrap wrapwide")
     page=(h+f'<p class="eyebrow">{esc(eyebrow)}</p><h1>{esc(h1)}</h1><p class="lead">{esc(lead)}</p>'
           f'<div class="cards">{cards}</div>{cta(lang)}'+FOOT)
     write(("journal/index.html") if lang=="ja" else ("en/journal/index.html"), page)
