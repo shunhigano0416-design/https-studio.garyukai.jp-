@@ -52,7 +52,7 @@
   --latin:var(--sans);
   --nav-h:70px; --maxw:1120px; --gutter:40px;
   --sec-y:clamp(44px,5vw,72px); --block-gap:clamp(22px,2.6vw,34px); --head-gap:14px;
-  --shadow:0 1px 2px rgba(20,17,11,.03),0 18px 40px -26px rgba(20,17,11,.18); --shadow-h:0 3px 8px rgba(20,17,11,.05),0 30px 60px -28px rgba(20,17,11,.28);
+  --shadow:0 1px 2px rgba(20,17,11,.02),0 10px 24px -22px rgba(20,17,11,.09); --shadow-h:0 3px 8px rgba(20,17,11,.05),0 30px 60px -28px rgba(20,17,11,.28);
 }
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
@@ -84,7 +84,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--mincho);
   line-break:strict;word-break:auto-phrase}
 img{display:block;max-width:100%}
 .wrap{max-width:var(--maxw);margin:0 auto;padding:0 var(--gutter)}
-h1,h2,h3,h4{font-family:var(--mincho);font-weight:800;margin:0;text-wrap:pretty;
+h1,h2,h3,h4{font-family:var(--mincho);font-weight:700;margin:0;text-wrap:pretty;
   letter-spacing:.01em;line-height:1.2;line-break:strict;word-break:auto-phrase}
 /* Japanese phrase unit — never breaks mid-word; wrap 文節 so lines fall naturally */
 .nb{display:inline-block}
@@ -127,14 +127,14 @@ a{color:inherit}
 .dbl{margin-top:13px;border-top:2px solid var(--ai);border-bottom:1px solid var(--kin2);height:5px}
 .hero-grid{display:grid;grid-template-columns:auto 1fr;gap:clamp(24px,4vw,64px);padding:clamp(32px,5vw,60px) 0 clamp(16px,2.4vw,32px);align-items:start}
 .headwrap{display:flex;gap:10px}
-.vhead{writing-mode:vertical-rl;font-family:var(--mincho);font-weight:800;font-size:clamp(34px,4.4vw,60px);line-height:1.42;letter-spacing:.07em;color:var(--ai);word-break:keep-all;line-break:strict;margin:0}
+.vhead{writing-mode:vertical-rl;font-family:var(--mincho);font-weight:400;font-size:clamp(34px,4.4vw,60px);line-height:1.42;letter-spacing:.07em;color:var(--ai);word-break:keep-all;line-break:strict;margin:0}
 .byline{writing-mode:vertical-rl;font-family:var(--mincho);font-size:14px;letter-spacing:.2em;color:var(--kin);margin:0 2px 0 0}
 .hero-r{display:flex;flex-direction:column;justify-content:flex-end}
 .hero .fig{aspect-ratio:16/10;overflow:hidden;background:var(--ai)}
 .hero .fig img{width:100%;height:100%;object-fit:cover;display:block}
 .hero .dek{margin-top:24px;font-size:clamp(15px,1.5vw,17px);color:var(--ink);line-height:2;max-width:42ch;word-break:auto-phrase}
 .hero-actions{display:flex;gap:28px;flex-wrap:wrap;align-items:center;margin-top:26px}
-.btn{font-family:var(--sans);font-size:13px;letter-spacing:.12em;text-decoration:none;padding:15px 36px;transition:.22s;display:inline-block}
+.btn{font-family:var(--sans);font-size:13px;letter-spacing:.04em;text-decoration:none;padding:15px 36px;transition:.22s;display:inline-block}
 .btn-primary{background:var(--btn-bg);color:var(--btn-fg)}
 .btn-primary:hover{background:var(--btn-bg-h)}
 .btn-text{font-family:var(--mincho);font-weight:700;color:var(--ink2);font-size:15px;letter-spacing:.04em;text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:4px;transition:color .2s,border-color .2s}
@@ -147,7 +147,7 @@ a{color:inherit}
 .sec{padding:var(--sec-y) 0}
 .sec-head{max-width:82ch}
 .sec-head.center{margin:0;text-align:left}
-.sec-head h2{font-size:clamp(27px,3.2vw,40px);margin:var(--head-gap) 0 0;line-height:1.3;letter-spacing:.01em}
+.sec-head h2{font-size:clamp(27px,3.2vw,40px);margin:var(--head-gap) 0 0;line-height:1.3;letter-spacing:.01em;font-weight:400}
 .sec-head .lead{margin:14px 0 0;font-size:clamp(15px,1.3vw,17px);color:var(--ink2);line-height:1.85;max-width:62ch}
 .divider{display:none}
 .oneline{white-space:nowrap;max-width:none}
@@ -164,7 +164,7 @@ a{color:inherit}
 .about-lead{max-width:70ch;font-size:clamp(15px,1.3vw,17px);line-height:1.85;color:var(--ink2)}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0 clamp(20px,3vw,44px);margin-top:var(--block-gap)}
 .stat{background:none;padding:0}
-.stat .num{font-family:var(--mincho);font-weight:800;font-size:clamp(30px,3vw,42px);line-height:1;color:var(--ink);letter-spacing:0}
+.stat .num{font-family:var(--mincho);font-weight:400;font-size:clamp(30px,3vw,42px);line-height:1;color:var(--ink);letter-spacing:0}
 .stat .num small{font-size:.38em;margin-left:5px;color:var(--shu);font-weight:700}
 .stat .cap{margin-top:12px;font-family:var(--mincho);font-size:13px;letter-spacing:.04em;color:var(--faint)}
 .figart{overflow:hidden;aspect-ratio:16/6;background-size:cover;background-position:center 42%;margin-top:var(--block-gap)}
@@ -190,7 +190,7 @@ a{color:inherit}
 .ceo .role{font-family:var(--sans);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);margin-top:16px}
 .ceo .en-name{font-family:var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--ink2);font-size:14px;margin-top:8px}
 .ceo p.bio{margin-top:28px;color:var(--ink2);font-size:16.5px;line-height:2.15;max-width:52ch}
-.tags{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:24px;background:var(--surface2);border:1px solid var(--line2);border-radius:3px;padding:clamp(15px,1.8vw,19px) clamp(18px,2vw,24px)}.ceo-more{display:block;margin-top:18px;background:var(--surface2);border:1px solid var(--line2);border-radius:3px;box-shadow:var(--shadow);padding:clamp(20px,2.4vw,26px);text-decoration:none;transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s}.ceo-more:hover{transform:translateY(-3px);box-shadow:var(--shadow-h)}.ceo-more .cm-t{display:block;font-family:var(--mincho);font-weight:800;font-size:clamp(18px,2vw,21px);color:var(--ink);letter-spacing:.02em;line-height:1.5}.ceo-more .cm-d{display:block;margin-top:10px;color:var(--ink2);font-size:14.5px;line-height:1.9}.ceo-more .cm-btn{display:inline-block;margin-top:16px;font-family:var(--mincho);font-weight:800;letter-spacing:.04em;color:var(--shu);font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:24px;background:var(--surface2);border:1px solid var(--line2);border-radius:3px;padding:clamp(15px,1.8vw,19px) clamp(18px,2vw,24px)}.ceo-more{display:block;margin-top:18px;background:var(--surface2);border:1px solid var(--line2);border-radius:3px;box-shadow:var(--shadow);padding:clamp(20px,2.4vw,26px);text-decoration:none;transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s}.ceo-more:hover{border-color:var(--line)}.ceo-more .cm-t{display:block;font-family:var(--mincho);font-weight:800;font-size:clamp(18px,2vw,21px);color:var(--ink);letter-spacing:.02em;line-height:1.5}.ceo-more .cm-d{display:block;margin-top:10px;color:var(--ink2);font-size:14.5px;line-height:1.9}.ceo-more .cm-btn{display:inline-block;margin-top:16px;font-family:var(--mincho);font-weight:800;letter-spacing:.04em;color:var(--shu);font-size:15px}
 .tag{font-family:var(--mincho);font-size:14px;letter-spacing:.02em;color:var(--ink2);position:relative;text-decoration:none;transition:color .2s}
 a.tag:hover{color:var(--shu)}
 .tag:not(:last-child)::after{content:"／";position:absolute;right:-19px;color:var(--line)}
@@ -247,10 +247,10 @@ a.tag:hover{color:var(--shu)}
 /* PRICE — open hairline spec columns */
 .price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,2.6vw,30px);margin-top:var(--block-gap)}
 .pcard{background:var(--surface);border:1px solid var(--line2);border-radius:3px;box-shadow:var(--shadow);padding:clamp(24px,2.6vw,32px);display:flex;flex-direction:column;transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s}
-.pcard:hover{transform:translateY(-3px);box-shadow:var(--shadow-h)}
+.pcard:hover{border-color:var(--line)}
 .pcard .pno{font-family:var(--mincho);font-weight:700;font-size:14px;letter-spacing:.06em;color:var(--shu)}
 .pcard h4{font-size:20px;margin:10px 0 0;letter-spacing:.02em;font-weight:800}
-.pcard .amt{font-family:var(--mincho);font-weight:800;font-size:clamp(28px,3vw,38px);margin:16px 0 0;color:var(--ink);letter-spacing:0}
+.pcard .amt{font-family:var(--mincho);font-weight:400;font-size:clamp(28px,3vw,38px);margin:16px 0 0;color:var(--ink);letter-spacing:0}
 .pcard .amt small{font-size:.34em;color:var(--ink2);letter-spacing:.03em;margin-left:6px;font-weight:700}
 .pcard .fine{margin-top:14px;font-size:14.5px;color:var(--faint);line-height:1.9}
 @media (max-width:860px){.price-grid{grid-template-columns:1fr;gap:16px}}
@@ -259,7 +259,7 @@ a.tag:hover{color:var(--shu)}
 /* JOURNAL (LP) — hero + title list */
 .jgrid{margin-top:var(--block-gap)}
 .jhero{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(24px,3vw,40px);align-items:center;text-decoration:none;background:var(--surface);border:1px solid var(--line2);border-radius:3px;box-shadow:var(--shadow);padding:clamp(20px,2.4vw,28px);transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
-.jhero:hover{transform:translateY(-3px);box-shadow:var(--shadow-h)}
+.jhero:hover{border-color:var(--line)}
 .jhero .jthumb{border-radius:2px}
 .jhero .jthumb{aspect-ratio:16/9;overflow:hidden}
 .jhero .jthumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
@@ -268,7 +268,7 @@ a.tag:hover{color:var(--shu)}
 .jcat{font-family:var(--mincho);font-weight:700;font-size:12.5px;letter-spacing:.06em;color:var(--kin2)}
 .jcards2{margin-top:clamp(16px,2vw,22px);display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2vw,24px)}
 .jcard{display:flex;flex-direction:column;text-decoration:none;background:var(--surface);border:1px solid var(--line2);border-radius:3px;box-shadow:var(--shadow);overflow:hidden;transition:transform .32s cubic-bezier(.2,.7,.2,1),box-shadow .32s}
-.jcard:hover{transform:translateY(-3px);box-shadow:var(--shadow-h)}
+.jcard:hover{border-color:var(--line)}
 .jcard .jthumb{aspect-ratio:4/3;overflow:hidden}
 .jcard .jthumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
 .jcard:hover .jthumb img{transform:scale(1.04)}
@@ -284,7 +284,7 @@ a.tag:hover{color:var(--shu)}
 .jhero:hover .jmore{opacity:.65}
 .jlist{margin-top:clamp(18px,2.4vw,24px);display:flex;flex-direction:column;gap:12px}
 .jrow{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:18px 22px;text-decoration:none;background:var(--surface);border:1px solid var(--line2);border-radius:3px;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s}
-.jrow:hover{transform:translateY(-2px);box-shadow:var(--shadow-h)}
+.jrow:hover{border-color:var(--line)}
 .jrow-t{font-family:var(--mincho);font-weight:700;font-size:clamp(16px,1.9vw,19px);line-height:1.5;color:var(--ink);text-wrap:balance;transition:color .2s}
 .jrow:hover .jrow-t{color:var(--shu)}
 .jrow .jdate{flex:none}
@@ -310,7 +310,7 @@ a.tag:hover{color:var(--shu)}
 
 /* CONTACT — left aligned */
 .contact{text-align:center}
-.contact h2{font-size:clamp(27px,3.2vw,40px);letter-spacing:.01em;line-height:1.28;font-weight:800}
+.contact h2{font-size:clamp(27px,3.2vw,40px);letter-spacing:.01em;line-height:1.28;font-weight:400}
 .contact .lead{max-width:56ch;margin:var(--head-gap) auto 0;color:var(--ink2);font-size:clamp(16px,1.6vw,19px);line-height:1.9}
 .cform{max-width:660px;margin:var(--block-gap) auto 0;text-align:left;display:grid;gap:20px}
 .cform .row{display:grid;grid-template-columns:1fr 1fr;gap:20px}
@@ -345,7 +345,7 @@ footer{background:var(--bg2);border-top:1px solid var(--line);padding:66px 0 52p
 
 @media (max-width:560px){
   .wrap{padding:0 22px}
-  .hero h1{font-size:clamp(40px,12vw,64px);letter-spacing:.005em}
+  .hero h1{font-size:clamp(40px,12vw,64px);letter-spacing:.005em;font-weight:400}
   .philo .quote{font-size:clamp(22px,6vw,34px);line-height:1.5;letter-spacing:.01em;max-width:100%}
   .contact h2{font-size:clamp(23px,6vw,32px)}
   .sec-head h2,.philo .quote{overflow-wrap:anywhere}
@@ -383,7 +383,7 @@ body.menu-open{overflow:hidden}@media (max-width:980px){.navtoggle{display:flex}
 .dl{background:var(--panel)}
 .dl .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,5vw,72px);align-items:center}
 .dl .eyebrow{color:var(--kin2)}
-.dl h2{font-size:clamp(24px,2.8vw,34px);color:var(--panel-fg);line-height:1.36;letter-spacing:.01em;margin:12px 0 0;font-weight:800;word-break:auto-phrase}
+.dl h2{font-size:clamp(24px,2.8vw,34px);color:var(--panel-fg);line-height:1.36;letter-spacing:.01em;margin:12px 0 0;font-weight:400;word-break:auto-phrase}
 .dl .lead{margin-top:18px;color:var(--panel-sub);font-size:clamp(15px,1.5vw,17px);line-height:2;max-width:40ch;word-break:auto-phrase}
 .dl ul{list-style:none;margin:22px 0 0;padding:0;display:flex;flex-direction:column;gap:11px}
 .dl ul li{position:relative;padding-left:22px;color:var(--panel-sub);font-size:15px;line-height:1.85;word-break:auto-phrase}
@@ -409,7 +409,7 @@ body.menu-open{overflow:hidden}@media (max-width:980px){.navtoggle{display:flex}
 .nlsec{padding:clamp(14px,2vw,32px) 0}
 .nlband{background:var(--panel);border-radius:4px;box-shadow:var(--shadow);padding:clamp(30px,4vw,52px) clamp(24px,4vw,56px);display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(26px,4vw,56px);align-items:center}
 .nlband .eyebrow{color:var(--kin2)}
-.nlband h2{font-family:var(--mincho);font-weight:800;font-size:clamp(22px,2.6vw,33px);line-height:1.4;margin:9px 0 0;color:var(--panel-fg);letter-spacing:.01em}
+.nlband h2{font-family:var(--mincho);font-weight:400;font-size:clamp(22px,2.6vw,33px);line-height:1.4;margin:9px 0 0;color:var(--panel-fg);letter-spacing:.01em}
 .nl-lead{margin-top:13px;color:var(--panel-sub);font-size:clamp(14px,1.25vw,16px);line-height:1.9;max-width:46ch}
 .nl-row{display:flex;gap:10px}
 .nl-row input{flex:1;min-width:0;background:var(--surface);border:1px solid transparent;border-radius:3px;padding:15px 16px;font-size:15px;color:var(--ink);font-family:var(--sans)}
@@ -420,7 +420,24 @@ body.menu-open{overflow:hidden}@media (max-width:980px){.navtoggle{display:flex}
 .nldone{text-align:center}
 .nldone .dd-t{font-family:var(--mincho);font-weight:800;font-size:clamp(18px,2vw,22px);color:var(--panel-fg)}
 .nldone .dd-b{margin-top:10px;color:var(--panel-sub);font-size:14.5px;line-height:1.9}
-@media(max-width:760px){.nlband{grid-template-columns:1fr;gap:20px}.nl-row{flex-direction:column}.nl-row button{width:100%}}</style>
+@media(max-width:760px){.nlband{grid-template-columns:1fr;gap:20px}.nl-row{flex-direction:column}.nl-row button{width:100%}}
+.ucindex{margin-top:clamp(36px,4vw,52px);border-top:1px solid var(--line)}
+.ucx{display:grid;grid-template-columns:96px 1fr;gap:clamp(20px,2.4vw,30px);align-items:start;padding:clamp(26px,3vw,36px) 0;border-bottom:1px solid var(--line)}
+.ucx-no{font-family:var(--mincho);font-weight:400;font-size:clamp(34px,3.6vw,46px);line-height:1;color:var(--kin2);letter-spacing:.02em;font-feature-settings:"tnum"}
+.ucx-h{font-family:var(--mincho);font-weight:700;font-size:clamp(20px,2vw,26px);line-height:1.4;letter-spacing:.01em;margin:0;color:var(--ink)}
+.ucx-d{margin:8px 0 0;font-size:clamp(14px,1.2vw,15px);color:var(--ink2);line-height:1.8}
+.ucx-spec{margin:12px 0 0;font-size:clamp(13px,1.1vw,14px);color:var(--faint);line-height:1.85}
+.flow2{margin-top:clamp(64px,8vw,96px)}
+.flow2-head{font-family:var(--mincho);font-weight:400;font-size:clamp(23px,2.6vw,31px);letter-spacing:.02em;margin:0 0 6px;color:var(--ink)}
+.flow2-sub{margin:0 0 clamp(20px,2.4vw,28px);font-size:14px;color:var(--faint)}
+.vflow{border-top:1px solid var(--ai)}
+.vstep{display:grid;grid-template-columns:72px 1fr;gap:clamp(20px,2.6vw,30px);align-items:start;padding:clamp(24px,2.8vw,32px) 0;border-bottom:1px solid var(--line)}
+.vstep .vn{font-family:var(--mincho);font-weight:400;font-size:clamp(26px,2.8vw,32px);line-height:1.05;color:var(--kin2);font-feature-settings:"tnum"}
+.vstep .vn-l{display:block;font-family:var(--sans);font-size:10px;letter-spacing:.18em;color:var(--faint);margin-top:6px;font-weight:700}
+.vstep-body h4{font-family:var(--mincho);font-weight:700;font-size:clamp(18px,1.8vw,22px);line-height:1.4;letter-spacing:.01em;margin:0;color:var(--ink)}
+.vstep-body p{margin:11px 0 0;font-size:clamp(14px,1.2vw,15px);color:var(--ink2);line-height:1.95;max-width:62ch}
+.vnote{color:var(--faint)}
+@media(max-width:640px){.ucx{grid-template-columns:48px 1fr;gap:16px}.ucx-no{font-size:30px}.vstep{grid-template-columns:48px 1fr;gap:16px}}</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "どんな作品を依頼できますか？", "acceptedAnswer": {"@type": "Answer", "text": "企業ロゴや店舗の看板、記念品、贈答用の書など、ご要望に応じて制作します。利用シーンやご予算に合わせ、書風・サイズをご提案します。"}}, {"@type": "Question", "name": "制作はどのように進みますか？", "acceptedAnswer": {"@type": "Answer", "text": "ヒアリングシートとコーディネーターによる対話で意図を整理し、制作前に鉛筆のラフ案をご提示します。作品イメージとのズレが生まれないよう、丁寧に進めます。"}}, {"@type": "Question", "name": "企業研修やイベントでの開催は可能ですか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。「書を通した学び」をテーマに、講話のみ・揮毫パフォーマンス付きなど、想定シーンに合わせて対応します。「書×〇〇」の異色コラボも歓迎です。"}}, {"@type": "Question", "name": "外国人向けの書道体験はありますか？", "acceptedAnswer": {"@type": "Answer", "text": "あります。臥龍会本部にて、訪日外国人向けに「漢字の持つ意味」にフォーカスした体験を開催しています（Viator掲載）。出張での開催も可能です。"}}, {"@type": "Question", "name": "料金の目安を教えてください。", "acceptedAnswer": {"@type": "Answer", "text": "カスタマイズ作品制作は200,000円（税別）〜（要相談）、ワークショップ・講演会は150,000円（税別）〜、書道体験は15,000円/人が目安です。詳細はお問い合わせください。"}}, {"@type": "Question", "name": "企業イベントで書道パフォーマンスや揮毫を依頼できますか？全国への出張・派遣は可能ですか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。企業イベント・式典・カンファレンスでの書道パフォーマンスや揮毫、社員参加型の書道ワークショップに対応し、全国への出張・派遣が可能です。大型作品・大掛軸の揮毫もご相談ください。"}}, {"@type": "Question", "name": "社訓・企業ロゴ・社名・題字などの書道制作（オーダーメイド）はできますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。社訓や企業ロゴ、社名・商品名・店名の題字、記念品・表彰状、オフィスや店舗の空間装飾まで、オーダーメイドで制作します。古代文字（篆書・隷書）を専門とする三代目・日賀野琢が手がけます。"}}, {"@type": "Question", "name": "相談だけでも大丈夫ですか？", "acceptedAnswer": {"@type": "Answer", "text": "もちろんです。まずはお気軽に、お問い合わせフォームまたはお電話でご連絡ください。"}}]}</script>
 <script>if(location.hash&&/(invite_token|recovery_token|confirmation_token)=/.test(location.hash)){var s=document.createElement("script");s.src="https://identity.netlify.com/v1/netlify-identity-widget.js";s.onload=function(){window.netlifyIdentity.on("login",function(){location.href="/admin/";});};document.head.appendChild(s);}</script>
 </head>
@@ -520,7 +537,7 @@ body.menu-open{overflow:hidden}@media (max-width:980px){.navtoggle{display:flex}
     <div class="ceo-grid">
       <div class="ceo-photo reveal" style="background-image:url('/assets/img_904b72b379bc.jpg')"></div>
       <div class="reveal">
-        <p class="eyebrow">代表取締役</p>
+        
         <h3>日賀野 <span class="name-jp">琢</span></h3>
         <p class="en-name">Taku Higano</p>
         <p class="role">有限会社臥龍会 代表取締役 / 臥龍会 三代目</p>
@@ -637,37 +654,42 @@ body.menu-open{overflow:hidden}@media (max-width:980px){.navtoggle{display:flex}
       <h2 class="oneline">書を、経営の場面へ。</h2>
       <p class="lead"><span class="nb">臥龍会が、</span><span class="nb">古代文字の専門性と伴走型の制作で、</span><span class="nb">ブランド・空間・記念の場に</span><span class="nb">一点物の書をお届けします。</span></p>
     </div>
-    <div class="ucgroups reveal">
-      <div class="ucg">
-        <span class="ucg-no">一</span>
-        <h3 class="ucg-h">ブランドを、象る。</h3>
-        <p class="ucg-d">社名や理念を、唯一無二の"顔"に。</p>
-        <ul class="ucg-list">
-          <li>社訓・企業ロゴ・社名・商品名・店名の題字</li>
-          <li>表彰状・感謝状・記念品</li>
-        </ul>
+    <div class="ucindex reveal">
+      <div class="ucx">
+        <div class="ucx-no">01</div>
+        <div class="ucx-body">
+          <h3 class="ucx-h">ブランドを、象る。</h3>
+          <p class="ucx-d">社名や理念を、唯一無二の"顔"に。</p>
+          <p class="ucx-spec">社訓・企業ロゴ・社名・商品名・店名の題字／表彰状・感謝状・記念品</p>
+        </div>
       </div>
-      <div class="ucg">
-        <span class="ucg-no">二</span>
-        <h3 class="ucg-h">場を、しつらえる。</h3>
-        <p class="ucg-d">空間と節目に、一点物の書を添えて。</p>
-        <ul class="ucg-list">
-          <li>オフィス・店舗・ホテルの空間装飾</li>
-          <li>周年・式典の記念揮毫／メッセージ額</li>
-        </ul>
+      <div class="ucx">
+        <div class="ucx-no">02</div>
+        <div class="ucx-body">
+          <h3 class="ucx-h">場を、しつらえる。</h3>
+          <p class="ucx-d">空間と節目に、一点物の書を添えて。</p>
+          <p class="ucx-spec">オフィス・店舗・ホテルの空間装飾／周年・式典の記念揮毫・メッセージ額</p>
+        </div>
       </div>
-      <div class="ucg">
-        <span class="ucg-no">三</span>
-        <h3 class="ucg-h">人を、もてなす。</h3>
-        <p class="ucg-d">体験と贈りもので、記憶に残す。</p>
-        <ul class="ucg-list">
-          <li>海外VIP・顧客への贈答（お名前や願いを漢字で）</li>
-          <li>社員参加型ワークショップ・講演・書道パフォーマンス（全国出張可）</li>
-        </ul>
+      <div class="ucx">
+        <div class="ucx-no">03</div>
+        <div class="ucx-body">
+          <h3 class="ucx-h">人を、もてなす。</h3>
+          <p class="ucx-d">体験と贈りもので、記憶に残す。</p>
+          <p class="ucx-spec">海外VIP・顧客への贈答（お名前や願いを漢字で）／社員参加型ワークショップ・講演・書道パフォーマンス（全国出張可）</p>
+        </div>
       </div>
     </div>
-    <h3 class="flow-head reveal">作品制作の流れ</h3>
-    <div class="flow reveal"><div class="fstep"><span class="fn">01</span><h4>お問い合わせ</h4><p>用途・イメージ・ご予算を、フォームやお電話でお知らせください。</p></div><div class="fstep"><span class="fn">02</span><h4>ヒアリング＆ラフ提案</h4><p>意図を整理し、制作前に鉛筆のラフ案をご提示します。</p></div><div class="fstep"><span class="fn">03</span><h4>制作</h4><p>代表・日賀野 <span class="name-jp">琢</span>が揮毫。文字学的・デザイン的意図を込めて仕上げます。</p></div><div class="fstep"><span class="fn">04</span><h4>納品</h4><p>丁寧に梱包してお届け。配送・お支払いはご相談時にご案内します。</p></div></div>
+    <div class="flow2 reveal">
+      <h3 class="flow2-head">作品制作の流れ</h3>
+      <p class="flow2-sub">お問い合わせから納品まで、代表が一貫して伴走します。</p>
+      <div class="vflow">
+        <div class="vstep"><div class="vn">01<span class="vn-l">STEP</span></div><div class="vstep-body"><h4>お問い合わせ</h4><p>用途・イメージ・ご予算・ご希望の納期を、フォームまたはお電話でお知らせください。まずはご相談だけでも承ります。</p></div></div>
+        <div class="vstep"><div class="vn">02<span class="vn-l">STEP</span></div><div class="vstep-body"><h4>ヒアリング＆ラフ提案</h4><p>言葉に込めた想いや用途を整理し、制作前に鉛筆のラフ案をご提示します。<span class="vnote">ラフ提案は2回程度（内容により要相談）。字形や構成の方向性をすり合わせます。</span></p></div></div>
+        <div class="vstep"><div class="vn">03<span class="vn-l">STEP</span></div><div class="vstep-body"><h4>制作</h4><p>代表・日賀野 <span class="name-jp">琢</span>が揮毫。文字学的・デザイン的な意図を込めて一点物に仕上げます。<span class="vnote">制作期間の目安は1ヶ月〜（内容・サイズにより変動します）。</span></p></div></div>
+        <div class="vstep"><div class="vn">04<span class="vn-l">STEP</span></div><div class="vstep-body"><h4>納品</h4><p>仕上がりを確認のうえ、丁寧に梱包してお届けします。配送方法・お支払いは、ご相談時にご案内します。</p></div></div>
+      </div>
+    </div>
     <div class="jcta reveal"><h3>まずは、ご相談から。</h3><p>用途もご予算も、固まっていない段階で構いません。ラフなご相談から承ります。</p><a class="jcta-btn" href="#contact">ご相談・お見積り</a></div>
   </div>
 </section>
@@ -710,7 +732,7 @@ body.menu-open{overflow:hidden}@media (max-width:980px){.navtoggle{display:flex}
 
 <section class="sec reasons-sec" id="reasons">
   <div class="wrap">
-    <div class="sec-head center reveal"><p class="eyebrow">選ばれる理由</p><h2 style="font-size:clamp(25px,3.2vw,40px);line-height:1.36;word-break:keep-all;overflow-wrap:normal">安心して、<br>お任せいただけます。</h2></div>
+    <div class="sec-head center reveal"><h2 style="font-size:clamp(25px,3.2vw,40px);line-height:1.36;word-break:keep-all;overflow-wrap:normal">安心して、<br>お任せいただけます。</h2></div>
     <div class="reasons reveal">
       <div class="uc"><h3>創業1940年・三代の技</h3><p>85年にわたり受け継いできた確かな書を、一点物でお届けします。</p></div>
       <div class="uc"><h3>一流の書家が揮毫</h3><p>日展会員ほか各書道会の要職を務める三代目・日賀野 <span class="name-jp">琢</span>が手がけます。</p></div>
@@ -723,7 +745,7 @@ body.menu-open{overflow:hidden}@media (max-width:980px){.navtoggle{display:flex}
 <section class="sec dl" id="download">
   <div class="wrap">
     <div class="reveal">
-      <p class="eyebrow">資料ダウンロード</p>
+      
       <h2>まずは資料で、<br>臥龍会を知る。</h2>
       <p class="lead">法人向けサービスの一覧と活用事例、料金の目安、ご依頼から納品までの流れをまとめた会社案内をお送りします。お問い合わせの前の情報収集に、どうぞ。</p>
       <ul>
