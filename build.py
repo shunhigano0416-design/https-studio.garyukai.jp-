@@ -496,7 +496,7 @@ def lp_cards(arts,lang):
     # newest first (date desc, then order asc within same date)
     items=sorted(arts,key=lambda a:(str(a.get("date","")), -a.get("order",999)), reverse=True)
     if not items: return ""
-    big=items[0]; rest=items[1:6]; overflow=len(items)>6
+    big=items[0]; two=items[1:3]
     hub=f"{BASE}/{'en/' if lang=='en' else ''}journal/"
     def u(a): return f"{BASE}/{'en/' if lang=='en' else ''}journal/{a['slug']}/"
     more_lbl="続きを読む" if lang=="ja" else "Read"
@@ -505,15 +505,17 @@ def lp_cards(arts,lang):
     hero=(f'<a class="jhero" href="{u(big)}"><div class="jthumb"><img loading="lazy" decoding="async" src="{eurl(big.get("eyecatch",""))}" alt="{esc(t)}"></div>'
           f'<div class="jbody"><span class="jcat">{esc(cat)}</span><h3>{esc(t)}</h3><p>{esc(ex)}</p>'
           f'<time class="jdate" datetime="{iso}">{disp_date(iso)}</time><span class="jmore">{more_lbl}</span></div></a>')
-    rows=[]
-    for a in rest:
-        rt=a["title_"+lang] or a.get("title_ja",""); riso=str(a.get("date",""))[:10]
-        rows.append(f'<a class="jrow" href="{u(a)}"><span class="jrow-t">{esc(rt)}</span>'
-                    f'<time class="jdate" datetime="{riso}">{disp_date(riso)}</time></a>')
-    lst=f'<div class="jlist">{"".join(rows)}</div>' if rows else ""
+    cards=[]
+    for a in two:
+        ct=a["title_"+lang] or a.get("title_ja",""); ccat=a.get("category_"+lang,""); ciso=str(a.get("date",""))[:10]
+        cards.append(f'<a class="jcard" href="{u(a)}"><div class="jthumb"><img loading="lazy" decoding="async" src="{eurl(a.get("eyecatch",""))}" alt="{esc(ct)}"></div>'
+                     f'<div class="jbody"><div class="jhead"><span class="jcat">{esc(ccat)}</span>'
+                     f'<time class="jdate" datetime="{ciso}">{disp_date(ciso)}</time></div>'
+                     f'<h3>{esc(ct)}</h3></div></a>')
+    grid=f'<div class="jcards2">{"".join(cards)}</div>' if cards else ""
     more=(f'<a class="jmore-all" href="{hub}">'
-          f'{"そのほかの記事はこちら" if lang=="ja" else "See all articles"}</a>') if overflow else ""
-    return hero+lst+more
+          f'{"他の読み物へ →" if lang=="ja" else "View all articles →"}</a>')
+    return hero+grid+more
 
 def inject_lp(arts):
     for lang,path in (("ja","index.html"),("en","en/index.html")):
