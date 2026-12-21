@@ -57,7 +57,7 @@
   --mincho:"GaryuMincho","Yu Mincho","YuMincho","Hiragino Mincho ProN",serif;
   --sans:"Helvetica Neue","Arial Nova",Arial,"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
   --latin:var(--sans);
-  --nav-h:70px; --maxw:1120px; --gutter:40px;
+  --nav-h:70px; --maxw:980px; --gutter:40px;
   --sec-y:clamp(44px,5vw,72px); --block-gap:clamp(22px,2.6vw,34px); --head-gap:14px;
   --shadow:0 1px 2px rgba(20,17,11,.02),0 10px 24px -22px rgba(20,17,11,.09); --shadow-h:0 3px 8px rgba(20,17,11,.05),0 30px 60px -28px rgba(20,17,11,.28);
 }
@@ -525,45 +525,6 @@ body.menu-open{overflow:hidden}@media (max-width:1080px){.navtoggle{display:flex
   </div>
 </section>
 
-<section class="sec journal" id="journal">
-  <div class="wrap">
-    <div class="sec-head center reveal">
-      <p class="eyebrow">Journal</p>
-      <h2>In the Master&rsquo;s Words</h2>
-      <p class="lead">The depth of Japanese calligraphy, in the words of<br>Taku Higano, third-generation head of Garyukai.</p>
-    </div>
-    <div class="jgrid reveal"><!--JCARDS--><a class="jhero" href="https://studio.garyukai.jp/en/journal/shodo-unesco-registered/"><div class="jthumb"><img loading="lazy" decoding="async" src="https://studio.garyukai.jp/assets/img_shodo-unesco-life.jpg" alt="Shodo Inscribed as a UNESCO Intangible Cultural Heritage: Japan’s Everyday Handwriting Culture, Carried to the World"></div><div class="jbody"><span class="jcat">News</span><h3>Shodo Inscribed as a UNESCO Intangible Cultural Heritage: Japan’s Everyday Handwriting Culture, Carried to the World</h3><p>On 1 December 2026, Japanese calligraphy (shodo) was officially inscribed as a UNESCO Intangible Cultural Heritage. The meaning of recognising handwriting woven into everyday life, and the vision of Taku Higano of Garyukai for carrying calligraphy to the world.</p><time class="jdate" datetime="2026-12-01">2026.12.01</time><span class="jmore">Read</span></div></a><div class="jcards2"><a class="jcard" href="https://studio.garyukai.jp/en/journal/taku-higano-interview/"><div class="jthumb"><img loading="lazy" decoding="async" src="https://studio.garyukai.jp/assets/img_b7f922aafcbb.jpg" alt="Taku Higano in Conversation: On a “Good” Hand, the Ancient Scripts, and Living by the Brush"></div><div class="jbody"><div class="jhead"><span class="jcat">Interview</span><time class="jdate" datetime="2026-11-28">2026.11.28</time></div><h3>Taku Higano in Conversation: On a “Good” Hand, the Ancient Scripts, and Living by the Brush</h3></div></a><a class="jcard" href="https://studio.garyukai.jp/en/journal/garyukai-85-years/"><div class="jthumb"><img loading="lazy" decoding="async" src="https://studio.garyukai.jp/assets/img_f047b20968b9.jpg" alt="Eighty-Five Years of Garyukai: A Family and Its Circle, Carried by Ink"></div><div class="jbody"><div class="jhead"><span class="jcat">Our History</span><time class="jdate" datetime="2026-10-25">2026.10.25</time></div><h3>Eighty-Five Years of Garyukai: A Family and Its Circle, Carried by Ink</h3></div></a></div><a class="jmore-all" href="https://studio.garyukai.jp/en/journal/">View all articles →</a><!--/JCARDS--></div>
-    <div class="jcta reveal"><h3>Bring calligraphy to your setting.</h3><p>From a logo or a commemorative piece to corporate workshops and talks. Tell us what you have in mind.</p><a class="jcta-btn" href="#contact">Get in touch</a></div>
-  </div>
-</section>
-
-<section class="nlsec" id="newsletter">
-  <div class="wrap">
-    <div class="nlband reveal">
-      <div class="nl-copy">
-        <p class="eyebrow">Newsletter</p>
-        <h2>Letters on the written word.</h2>
-        <p class="nl-lead">New writing from our journal and occasional notes on our work for companies, about once a month. Just your email — unsubscribe any time.</p>
-      </div>
-      <div>
-        <form class="nlform" id="nlForm" name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field">
-          <input type="hidden" name="form-name" value="newsletter">
-          <p hidden><label>Do not fill this in: <input name="bot-field"></label></p>
-          <div class="nl-row">
-            <input id="n-email" type="email" name="email" autocomplete="email" required placeholder="your@email.com" aria-label="Email address">
-            <button type="submit">Subscribe</button>
-          </div>
-          <p class="nl-note">We use your address only to send the newsletter, and never share it.</p>
-        </form>
-        <div class="nldone" id="nlDone" hidden>
-          <p class="dd-t">Thank you for subscribing.</p>
-          <p class="dd-b">We look forward to sharing our letters with you.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section class="sec" id="services">
   <div class="wrap">
     <div class="sec-head center reveal" style="max-width:none">
@@ -620,6 +581,63 @@ body.menu-open{overflow:hidden}@media (max-width:1080px){.navtoggle{display:flex
   </div>
 </section>
 
+<style>
+.workscase .sec-head{text-align:center}
+.workscase .sec-head .lead{margin-left:auto;margin-right:auto;max-width:58ch}
+.workscase .wc-works{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2vw,26px);max-width:900px;margin:clamp(28px,4vw,42px) auto 0}
+.workscase .wc-works figure{margin:0}
+.workscase .wc-works img{width:100%;height:auto;aspect-ratio:13/20;object-fit:cover;background:var(--surface);border:1px solid var(--line);border-radius:2px;display:block}
+.workscase .wc-works figcaption{margin-top:12px;text-align:center;font-family:"Hiragino Mincho ProN","Yu Mincho",YuMincho,serif;font-weight:400;font-size:clamp(17px,1.9vw,21px);color:var(--ink);letter-spacing:.04em;line-height:1.3}
+.workscase .wc-works figcaption span{display:block;margin-top:4px;font-family:"EBG","Helvetica Neue",Arial,sans-serif;font-size:11px;letter-spacing:.12em;color:var(--kin2)}
+@media(max-width:640px){.workscase .wc-works{grid-template-columns:1fr 1fr;gap:16px 18px;max-width:420px}}
+.workscase .wc-foot{text-align:center;margin-top:clamp(24px,3.6vw,34px)}
+.workscase .wc-note{margin:0 auto;font-size:13.5px;color:var(--faint);letter-spacing:.02em;line-height:2.1}
+.workscase .wc-note a{color:var(--shu);text-decoration:underline;text-underline-offset:.2em}
+.workscase .wc-site{background:var(--shu-tint);padding:3px 9px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+</style>
+<section class="sec workscase" id="works">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <p class="eyebrow">Our work</p>
+      <h2 style="text-wrap:normal">A character becomes the name of a room.</h2>
+      <p class="lead">At Honjin Hirano-ya &ldquo;Oumeiso,&rdquo; a ryokan in Hida-Takayama, each of the sixteen suites is named with a single character — brushed, one by one, by Taku Higano, third-generation head of Garyukai.</p>
+    </div>
+    <div class="wc-works reveal">
+      <figure><img src="/assets/work-tsuki.jpg" width="771" height="1200" loading="lazy" decoding="async" alt="Calligraphy “Moon” (Tsuki) by Taku Higano — a room name at Honjin Hirano-ya “Oumeiso”"><figcaption>月<span>Tsuki</span></figcaption></figure>
+      <figure><img src="/assets/work-kawa.jpg" width="782" height="1200" loading="lazy" decoding="async" alt="Calligraphy “River” (Kawa) by Taku Higano — a room name at Honjin Hirano-ya “Oumeiso”"><figcaption>川<span>Kawa</span></figcaption></figure>
+      <figure><img src="/assets/work-hoshi.jpg" width="786" height="1200" loading="lazy" decoding="async" alt="Calligraphy “Star” (Hoshi) by Taku Higano — a room name at Honjin Hirano-ya “Oumeiso”"><figcaption>星<span>Hoshi</span></figcaption></figure>
+      <figure><img src="/assets/work-hi.jpg" width="775" height="1200" loading="lazy" decoding="async" alt="Calligraphy “Sunlight” (Hi) by Taku Higano — a room name at Honjin Hirano-ya “Oumeiso”"><figcaption>陽<span>Hi</span></figcaption></figure>
+    </div>
+    <div class="wc-foot reveal">
+      <p class="wc-note"><a class="wc-site" href="https://oumeiso.com/room/" target="_blank" rel="noopener noreferrer">Honjin Hirano-ya &ldquo;Oumeiso&rdquo; official site (Takayama, Gifu)</a> &nbsp;·&nbsp; <a href="#contact">Commission a work</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec reasons-sec" id="reasons">
+  <div class="wrap">
+    <div class="sec-head center reveal"><h2>Entrust your work with confidence.</h2></div>
+    <div class="reasons reveal">
+      <div class="uc"><h3>Est. 1940 · three generations</h3><p>More than 85 years of inherited mastery, delivered as a one-of-a-kind work.</p></div>
+      <div class="uc"><h3>By a leading calligrapher</h3><p>Created by third-generation master Taku Higano, a Nitten member who holds senior posts in major calligraphy societies.</p></div>
+      <div class="uc"><h3>A guided, reassuring process</h3><p>We present a pencil draft before brushwork, so the finished piece matches your vision.</p></div>
+      <div class="uc"><h3>Broad capability</h3><p>From companies and individuals to visitors from abroad — on-site and nationwide dispatch available.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec journal" id="journal">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <p class="eyebrow">Journal</p>
+      <h2>In the Master&rsquo;s Words</h2>
+      <p class="lead">The depth of Japanese calligraphy, in the words of<br>Taku Higano, third-generation head of Garyukai.</p>
+    </div>
+    <div class="jgrid reveal"><!--JCARDS--><a class="jhero" href="https://studio.garyukai.jp/en/journal/shodo-unesco-registered/"><div class="jthumb"><img loading="lazy" decoding="async" src="https://studio.garyukai.jp/assets/img_shodo-unesco-life.jpg" alt="Shodo Inscribed as a UNESCO Intangible Cultural Heritage: Japan’s Everyday Handwriting Culture, Carried to the World"></div><div class="jbody"><span class="jcat">News</span><h3>Shodo Inscribed as a UNESCO Intangible Cultural Heritage: Japan’s Everyday Handwriting Culture, Carried to the World</h3><p>On 1 December 2026, Japanese calligraphy (shodo) was officially inscribed as a UNESCO Intangible Cultural Heritage. The meaning of recognising handwriting woven into everyday life, and the vision of Taku Higano of Garyukai for carrying calligraphy to the world.</p><time class="jdate" datetime="2026-12-01">2026.12.01</time><span class="jmore">Read</span></div></a><div class="jcards2"><a class="jcard" href="https://studio.garyukai.jp/en/journal/taku-higano-interview/"><div class="jthumb"><img loading="lazy" decoding="async" src="https://studio.garyukai.jp/assets/img_b7f922aafcbb.jpg" alt="Taku Higano in Conversation: On a “Good” Hand, the Ancient Scripts, and Living by the Brush"></div><div class="jbody"><div class="jhead"><span class="jcat">Interview</span><time class="jdate" datetime="2026-11-28">2026.11.28</time></div><h3>Taku Higano in Conversation: On a “Good” Hand, the Ancient Scripts, and Living by the Brush</h3></div></a><a class="jcard" href="https://studio.garyukai.jp/en/journal/garyukai-85-years/"><div class="jthumb"><img loading="lazy" decoding="async" src="https://studio.garyukai.jp/assets/img_f047b20968b9.jpg" alt="Eighty-Five Years of Garyukai: A Family and Its Circle, Carried by Ink"></div><div class="jbody"><div class="jhead"><span class="jcat">Our History</span><time class="jdate" datetime="2026-10-25">2026.10.25</time></div><h3>Eighty-Five Years of Garyukai: A Family and Its Circle, Carried by Ink</h3></div></a></div><a class="jmore-all" href="https://studio.garyukai.jp/en/journal/">View all articles →</a><!--/JCARDS--></div>
+    <div class="jcta reveal"><h3>Bring calligraphy to your setting.</h3><p>From a logo or a commemorative piece to corporate workshops and talks. Tell us what you have in mind.</p><a class="jcta-btn" href="#contact">Get in touch</a></div>
+  </div>
+</section>
+
 <section class="sec faq" id="faq">
   <div class="wrap">
     <div class="sec-head center reveal"><h2>Frequently Asked Questions</h2></div>
@@ -638,15 +656,29 @@ body.menu-open{overflow:hidden}@media (max-width:1080px){.navtoggle{display:flex
   </div>
 </section>
 
-
-<section class="sec reasons-sec" id="reasons">
+<section class="nlsec" id="newsletter">
   <div class="wrap">
-    <div class="sec-head center reveal"><h2>Entrust your work with confidence.</h2></div>
-    <div class="reasons reveal">
-      <div class="uc"><h3>Est. 1940 · three generations</h3><p>More than 85 years of inherited mastery, delivered as a one-of-a-kind work.</p></div>
-      <div class="uc"><h3>By a leading calligrapher</h3><p>Created by third-generation master Taku Higano, a Nitten member who holds senior posts in major calligraphy societies.</p></div>
-      <div class="uc"><h3>A guided, reassuring process</h3><p>We present a pencil draft before brushwork, so the finished piece matches your vision.</p></div>
-      <div class="uc"><h3>Broad capability</h3><p>From companies and individuals to visitors from abroad — on-site and nationwide dispatch available.</p></div>
+    <div class="nlband reveal">
+      <div class="nl-copy">
+        <p class="eyebrow">Newsletter</p>
+        <h2>Letters on the written word.</h2>
+        <p class="nl-lead">New writing from our journal and occasional notes on our work for companies, about once a month. Just your email — unsubscribe any time.</p>
+      </div>
+      <div>
+        <form class="nlform" id="nlForm" name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="newsletter">
+          <p hidden><label>Do not fill this in: <input name="bot-field"></label></p>
+          <div class="nl-row">
+            <input id="n-email" type="email" name="email" autocomplete="email" required placeholder="your@email.com" aria-label="Email address">
+            <button type="submit">Subscribe</button>
+          </div>
+          <p class="nl-note">We use your address only to send the newsletter, and never share it.</p>
+        </form>
+        <div class="nldone" id="nlDone" hidden>
+          <p class="dd-t">Thank you for subscribing.</p>
+          <p class="dd-b">We look forward to sharing our letters with you.</p>
+        </div>
+      </div>
     </div>
   </div>
 </section>
