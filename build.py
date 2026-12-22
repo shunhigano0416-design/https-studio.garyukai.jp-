@@ -78,6 +78,18 @@ h1{font-family:var(--mincho);font-weight:400;font-size:clamp(28px,4.6vw,44px);li
 .article blockquote{margin:1.4em 0;padding:6px 0 6px 18px;border-left:2px solid var(--shu);color:var(--ink2)}
 .article a{color:var(--shu);text-decoration:underline;text-underline-offset:.2em}
 .article img{width:100%;margin:1.4em 0}
+.artgallery{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,3vw,24px);max-width:540px;margin:1.9em auto}
+.artgallery figure{margin:0}
+.artgallery img{width:100%;height:auto;margin:0;border:1px solid var(--line2);border-radius:2px}
+.artgallery figcaption{margin-top:9px;text-align:center;font-family:"Hiragino Mincho ProN","Yu Mincho",YuMincho,serif;font-weight:600;font-size:19px;color:var(--ink);letter-spacing:.04em;line-height:1.3}
+.artgallery figcaption span{display:block;margin-top:3px;font-family:"Helvetica Neue",Arial,sans-serif;font-weight:400;font-size:11px;letter-spacing:.12em;color:var(--kin2)}
+@media(max-width:480px){.artgallery{max-width:340px}}
+.ltable{width:100%;border-collapse:collapse;margin:1.9em 0;font-size:clamp(14px,1.55vw,15.5px);line-height:1.8}
+.ltable th,.ltable td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line2);vertical-align:top}
+.ltable thead th{font-family:var(--mincho);font-weight:800;color:var(--ink);border-bottom:2px solid var(--line);white-space:nowrap}
+.ltable tbody th{font-family:var(--mincho);font-weight:800;color:var(--ink);white-space:nowrap}
+.ltable tbody td{color:var(--ink2)}
+@media(max-width:560px){.ltable{font-size:13px}.ltable th,.ltable td{padding:9px 7px}.ltable thead th,.ltable tbody th{white-space:normal}}
 .article strong{font-weight:800}.article em{font-style:italic}
 .keyanswer{margin:24px 0 0;background:var(--surface2);border:1px solid var(--line2);border-left:3px solid var(--shu);border-radius:3px;padding:clamp(16px,2.2vw,22px) clamp(18px,2.4vw,26px)}
 .keyanswer .ka-lbl{font-family:var(--mincho);font-weight:800;font-size:12px;letter-spacing:.14em;color:var(--kin2);display:block;margin-bottom:7px}
@@ -238,6 +250,33 @@ def md2html(md):
         elif all(l.lstrip().startswith('>') for l in b.split("\n")):
             inner=" ".join(re.sub(r'^>\s?','',l.lstrip()) for l in b.split("\n"))
             out.append('<blockquote>'+_inline(inner)+'</blockquote>')
+        elif (len(b.split("\n"))>=2 and '|' in b.split("\n")[0]
+              and set(b.split("\n")[1].strip())<=set('|-: ') and '-' in b.split("\n")[1] and '|' in b.split("\n")[1]):
+            def _cells(line):
+                line=line.strip()
+                if line.startswith('|'): line=line[1:]
+                if line.endswith('|'): line=line[:-1]
+                return [c.strip() for c in line.split('|')]
+            lines=[l for l in b.split("\n") if l.strip()]
+            header=_cells(lines[0])
+            thead='<thead><tr>'+''.join(f'<th>{_inline(c)}</th>' for c in header)+'</tr></thead>'
+            trs=[]
+            for r in lines[2:]:
+                cs=_cells(r)
+                tds=''.join((f'<th scope="row">{_inline(c)}</th>' if i==0 else f'<td>{_inline(c)}</td>') for i,c in enumerate(cs))
+                trs.append(f'<tr>{tds}</tr>')
+            out.append(f'<table class="ltable">{thead}<tbody>'+''.join(trs)+'</tbody></table>')
+        elif b.startswith(':::gallery'):
+            inner=b[len(':::gallery'):].strip()
+            if inner.endswith(':::'): inner=inner[:-3].strip()
+            figs=[]
+            for item in inner.split(';;'):
+                p=[x.strip() for x in item.split('|')]
+                if not p or not p[0]: continue
+                src=p[0]; ch=p[1] if len(p)>1 else ''; rom=p[2] if len(p)>2 else ''; alt=p[3] if len(p)>3 else ch
+                cap=(f'<figcaption>{esc(ch)}<span>{esc(rom)}</span></figcaption>') if ch else ''
+                figs.append(f'<figure><img src="{esc(src)}" alt="{esc(alt)}" loading="lazy" decoding="async">{cap}</figure>')
+            out.append('<div class="artgallery">'+''.join(figs)+'</div>')
         elif re.match(r'^!\[[^\]]*\]\([^)]+\)$', b):
             out.append(_inline(b))
         else:

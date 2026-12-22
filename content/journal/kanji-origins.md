@@ -1,7 +1,7 @@
 ---
 slug: kanji-origins
-title_ja: 象形文字とは？　漢字のはじまりと成り立ちのはなし
-title_en: 'Where Kanji Come From: The World of Pictographs'
+title_ja: 象形文字とは？意味・成り立ちと代表例（日・月・山・川）
+title_en: 'What Is a Pictograph? The Origins of Kanji, with Examples'
 category_ja: 書の基礎
 category_en: Primer
 date: '2026-10-14'
@@ -13,8 +13,8 @@ featured: false
 order: 6
 excerpt_ja: 漢字のはじまりは「象形文字」。太陽や月、山や川を線でかたどった文字が、どのように増え、五つの書体へと育っていったのか。
 excerpt_en: Kanji began as pictographs — the sun, the moon, mountains and rivers traced in line. How they multiplied, and grew into the five scripts.
-desc_ja: 象形文字とは、目に見えるものの形を線でかたどった、漢字のはじまりの文字です。太陽・月・山・川の例から、漢字がどのように増え、篆・隷・楷・行・草の五体へ育ったのかまで、臥龍会 三代目・日賀野琢がやさしく解説します。
-desc_en: How did kanji evolve from pictographs? From sun, moon, mountain and river to the 50,000 characters of the Kangxi Dictionary and the five scripts — explained by Taku Higano of Garyukai.
+desc_ja: 象形文字とは、目に見えるものの形を線でかたどった、漢字のはじまりの文字。日・月・山・川などの代表例から、指事文字との違い、漢字が増えて篆・隷・楷・行・草の五体へ育つまでを、臥龍会 三代目・日賀野琢がやさしく解説します。
+desc_en: What is a pictograph (shokei moji)? The earliest kanji, traced from the shapes of real things. Examples like sun, moon, mountain and river, the difference from ideographs, and how kanji grew into the five scripts — explained by Taku Higano of Garyukai.
 answer_ja: "象形文字とは、ものの形を線でかたどって生まれた、漢字のはじまりの文字です。太陽（日）・月・山・川などが代表例で、やがて組み合わさりながら数を増やしていきました。"
 answer_en: "Pictographs (shokei moji) are the earliest kanji — characters born by tracing the shapes of real things in line. Sun, moon, mountain and river are classic examples; from these the characters multiplied."
 faq_ja:
@@ -24,6 +24,8 @@ faq_ja:
     a: "日（太陽の形）、月（三日月の形）、山（連なる峰の形）、川（流れる水の形）などがあります。"
   - q: "漢字はどのように増えていったのですか？"
     a: "象形文字を二つ組み合わせたり、一つを部首にしたりしながら増え、清の時代の『康熙字典』には50,000字を超える漢字が収められたといわれます。"
+  - q: "象形文字と指事文字の違いは何ですか？"
+    a: "象形文字はものの形をかたどった文字で、日・月・山・川などが例です。指事文字は、形に表しにくい事柄を点や線の印で示した文字で、上・下・一・二などが例にあたります。"
 faq_en:
   - q: "What is a pictograph (shokei moji)?"
     a: "It is the earliest form of kanji — a character born by tracing the shape of a real thing in line, such as the sun, moon, mountain or river."
@@ -31,7 +33,9 @@ faq_en:
     a: "Sun (日, the shape of the sun), moon (月, a crescent), mountain (山, a ridge of peaks) and river (川, flowing water)."
   - q: "How did kanji multiply from pictographs?"
     a: "By combining two pictographs, or turning one into a radical. By the Qing dynasty, the Kangxi Dictionary is said to have gathered more than 50,000 characters."
-body_ja: '漢字のはじまりは「象形文字」。目に見える形を、線でかたどった文字です。実は漢字に限らず、古代文明の文字の多くは、身のまわりの物や天体、森羅万象を“絵”のように写すところから生まれました。
+  - q: "What is the difference between a pictograph and an ideograph?"
+    a: "A pictograph (shokei) traces the shape of a real thing, such as sun, moon, mountain or river. An ideograph (shiji) points to something hard to depict using simple marks, as in up, down, one and two."
+body_en: '漢字のはじまりは「象形文字」。目に見える形を、線でかたどった文字です。実は漢字に限らず、古代文明の文字の多くは、身のまわりの物や天体、森羅万象を“絵”のように写すところから生まれました。
 
 
   ## 太陽、月、山、川　形を線にする
@@ -49,10 +53,13 @@ body_ja: '漢字のはじまりは「象形文字」。目に見える形を、�
   - **山**：遠くに見える山並みを、高い峰・低い峰として表す。
 
 
-  ![象形文字から漢字へ。日（太陽の形）、月（三日月の形）、山（連なる峰の形）、川（流れる水の形）という象形文字が、古代の形からいまの漢字へと変化したようすを示した図。](/assets/kanji-origins-pictographs.svg)
-
-
   身近な例をひとつ。スマートフォンの絵文字（アイコン）は、ひと目で意味が伝わります。機能としては、漢字に驚くほど近い。文字とは本来、そういう「見て分かる」仕組みだったのです。
+
+
+  こうして線になった象形の文字は、いまも「作品」として生きています。飛騨高山の旅館「本陣平野屋 櫻明荘」では、全16室の客室名を、臥龍会 三代目・日賀野 琢が一字ずつ揮毫しました。下は、そのうちの「月」と「川」。古代の形を源流にもつ、一字の書です。
+
+
+  :::gallery /assets/work-tsuki.jpg|月|Tsuki|臥龍会 三代目・日賀野 琢の揮毫「月」。本陣平野屋 櫻明荘の客室名;;/assets/work-kawa.jpg|川|Kawa|臥龍会 三代目・日賀野 琢の揮毫「川」。本陣平野屋 櫻明荘の客室名:::
 
 
   ## 二つ重ねて、一つを部首にして　増えていく文字
@@ -73,7 +80,7 @@ body_ja: '漢字のはじまりは「象形文字」。目に見える形を、�
   一字の奥には、太古の人が見た景色があります。そう思うと、ただ「書き写す」文字が、「意味を帯びた形」として立ち上がってくる。字源を知ることは、書の表現を一段深くしてくれます。
 
 
-  書を体験してみたい方、作品をご依頼になりたい方は、[こちらからお気軽に](https://studio.garyukai.jp/#contact)。'
+  一字には、それだけの奥行きがあります。命名や記念の一字、空間を彩る書、題字やロゴとしての作品のご依頼、書道体験のご相談は、[こちらからお気軽に](https://studio.garyukai.jp/#contact)。'
 body_en: 'Kanji began as pictographs — visible forms traced in line. In fact, not only kanji: the scripts of many ancient civilisations were born from drawing the things around us, the heavens, all of creation, as pictures.
 
 
@@ -92,10 +99,13 @@ body_en: 'Kanji began as pictographs — visible forms traced in line. In fact, 
   - **Mountain**: a distant ridge of higher and lower peaks.
 
 
-  ![A diagram showing how the pictographs for sun, moon, mountain and river grew from their ancient forms into today’s kanji.](/assets/kanji-origins-pictographs-en.svg)
-
-
   A familiar example: the emoji on your phone. One glance and you know the meaning. In function they are remarkably close to kanji — for writing was, from the start, a system you could *see and understand*.
+
+
+  These pictographs are not only history. At Honjin Hirano-ya “Oumeiso,” a ryokan in Hida-Takayama, all sixteen suites are named with a single character, brushed one by one by Taku Higano, third-generation head of Garyukai. Below are two of them — moon and river — single characters whose roots reach back to these ancient forms.
+
+
+  :::gallery /assets/work-tsuki.jpg|月|Tsuki|Calligraphy “Moon” (Tsuki) by Taku Higano — a room name at Honjin Hirano-ya “Oumeiso”;;/assets/work-kawa.jpg|川|Kawa|Calligraphy “River” (Kawa) by Taku Higano — a room name at Honjin Hirano-ya “Oumeiso”:::
 
 
   ## Two combined, one made a radical — and the characters multiply
@@ -116,5 +126,5 @@ body_en: 'Kanji began as pictographs — visible forms traced in line. In fact, 
   Behind a single character lies a scene the ancients once saw. Seen that way, a character you merely “copy” rises up as a form charged with meaning. To know a character’s roots is to deepen how you express it.
 
 
-  If you would like to try calligraphy, or commission a work, [please reach out here](https://studio.garyukai.jp/en/#contact).'
+  A single character can become a work — for a name, a milestone, a space, a logo or a sign. If you would like to commission a piece, or try calligraphy yourself, [please reach out here](https://studio.garyukai.jp/en/#contact).'
 ---
