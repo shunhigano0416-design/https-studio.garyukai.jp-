@@ -35,7 +35,7 @@ faq_en:
     a: "By combining two pictographs, or turning one into a radical. By the Qing dynasty, the Kangxi Dictionary is said to have gathered more than 50,000 characters."
   - q: "What is the difference between a pictograph and an ideograph?"
     a: "A pictograph (shokei) traces the shape of a real thing, such as sun, moon, mountain or river. An ideograph (shiji) points to something hard to depict using simple marks, as in up, down, one and two."
-body_en: '漢字のはじまりは「象形文字」。目に見える形を、線でかたどった文字です。実は漢字に限らず、古代文明の文字の多くは、身のまわりの物や天体、森羅万象を“絵”のように写すところから生まれました。
+body_ja: '漢字のはじまりは「象形文字」。目に見える形を、線でかたどった文字です。実は漢字に限らず、古代文明の文字の多くは、身のまわりの物や天体、森羅万象を“絵”のように写すところから生まれました。
 
 
   ## 太陽、月、山、川　形を線にする
