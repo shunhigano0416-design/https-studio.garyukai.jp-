@@ -191,17 +191,18 @@ a{color:inherit}
 
 /* CEO — golden-ratio portrait, no shadow */
 .ceo{background:var(--bg2)}
-.ceo-grid{display:grid;grid-template-columns:0.92fr 1.3fr;gap:clamp(34px,4.5vw,72px);align-items:start}
-.ceo-photo{overflow:hidden;aspect-ratio:4/5;max-height:clamp(420px,46vw,560px);background-size:cover;background-position:center top}
+.ceo-grid{display:grid;grid-template-columns:0.92fr 1.3fr;grid-template-rows:1fr auto;grid-template-areas:"photo text" "more text";column-gap:clamp(34px,4.5vw,72px);row-gap:clamp(20px,2.4vw,30px);align-items:stretch}
+.ceo-photo{grid-area:photo;overflow:hidden;min-height:340px;background-size:cover;background-position:center top}
+.ceo-text{grid-area:text}
 .ceo h3{font-size:clamp(25px,2.8vw,36px);margin-top:16px;font-weight:800}
 .ceo .role{font-family:var(--sans);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);margin-top:16px}
 .ceo .en-name{font-family:var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--ink2);font-size:14px;margin-top:8px}
 .ceo p.bio{margin-top:22px;color:var(--ink2);font-size:16.5px;line-height:2.05;max-width:58ch}
-.tags{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:24px;background:var(--surface2);border:1px solid var(--line2);border-radius:3px;padding:clamp(15px,1.8vw,19px) clamp(18px,2vw,24px)}.ceo-more{display:block;margin-top:34px;text-align:center;text-decoration:none;transition:opacity .25s}.ceo-more:hover .cm-btn{opacity:.68}.ceo-more .cm-t{display:block;font-family:var(--mincho);font-weight:800;font-size:clamp(18px,2vw,21px);color:var(--ink);letter-spacing:.02em;line-height:1.5}.ceo-more .cm-d{display:block;margin:10px auto 0;max-width:42ch;color:var(--ink2);font-size:14.5px;line-height:1.9}.ceo-more .cm-btn{display:inline-block;margin-top:16px;font-family:var(--mincho);font-weight:800;letter-spacing:.04em;color:var(--shu);font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:24px;background:var(--surface2);border:1px solid var(--line2);border-radius:3px;padding:clamp(15px,1.8vw,19px) clamp(18px,2vw,24px)}.ceo-more{grid-area:more;align-self:end;display:block;margin-top:0;text-align:center;text-decoration:none;transition:opacity .25s}.ceo-more:hover .cm-btn{opacity:.68}.ceo-more .cm-t{display:block;font-family:var(--mincho);font-weight:800;font-size:clamp(18px,2vw,21px);color:var(--ink);letter-spacing:.02em;line-height:1.5}.ceo-more .cm-d{display:block;margin:10px auto 0;max-width:42ch;color:var(--ink2);font-size:14.5px;line-height:1.9}.ceo-more .cm-btn{display:inline-block;margin-top:16px;font-family:var(--mincho);font-weight:800;letter-spacing:.04em;color:var(--shu);font-size:15px}
 .tag{font-family:var(--mincho);font-size:14px;letter-spacing:.02em;color:var(--ink2);position:relative;text-decoration:none;transition:color .2s}
 a.tag:hover{color:var(--shu)}
 .tag:not(:last-child)::after{content:"／";position:absolute;right:-19px;color:var(--line)}
-@media (max-width:860px){.ceo-grid{grid-template-columns:1fr}.ceo-photo{max-width:400px}}
+@media (max-width:860px){.ceo-grid{grid-template-columns:1fr;grid-template-rows:none;grid-template-areas:"photo" "text" "more"}.ceo-photo{aspect-ratio:4/5;min-height:0;max-width:400px}.ceo-more{align-self:auto;margin-top:8px}}
 
 /* SERVICES — asymmetric numbered rows, no shadow */
 .svc{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(34px,5vw,80px);align-items:center;
@@ -543,8 +544,8 @@ body.menu-open{overflow:hidden}@media (max-width:980px){.navtoggle{display:flex;
   <div class="wrap">
     <div class="ceo-grid">
       <div class="ceo-photo reveal" style="background-image:url('/assets/img_904b72b379bc.jpg')"></div>
-      <div class="reveal">
-        
+      <div class="ceo-text reveal">
+
         <h3>日賀野 <span class="name-jp">琢</span></h3>
         <p class="en-name">Taku Higano</p>
         <p class="role">有限会社臥龍会 代表取締役 / 臥龍会 三代目</p>
@@ -554,8 +555,8 @@ body.menu-open{overflow:hidden}@media (max-width:980px){.navtoggle{display:flex;
           <a class="tag" href="http://www.shoren.jp/" target="_blank" rel="noopener noreferrer">全日本書道連盟 監事</a><a class="tag" href="https://www.kensinn.org/" target="_blank" rel="noopener noreferrer">謙慎書道会 副事務局長</a>
           <a class="tag" href="https://www.saigaku.ac.jp/" target="_blank" rel="noopener noreferrer">埼玉学園大学 講師</a>
         </div>
-        <a class="ceo-more" href="/about/higano-taku/"><span class="cm-t">臥龍会の系譜と、三代目の歩み</span><span class="cm-d">初代 日賀野東華・二代 日賀野溥・三代 日賀野 <span class="name-jp">琢</span>。日賀野 <span class="name-jp">琢</span>のあゆみと作品への姿勢を、詳しくご紹介します。</span><span class="cm-btn">詳しく見る</span></a>
       </div>
+      <a class="ceo-more reveal" href="/about/higano-taku/"><span class="cm-t">臥龍会の系譜と、三代目の歩み</span><span class="cm-d">初代から三代へと続く、日賀野 <span class="name-jp">琢</span>のあゆみをご紹介します。</span><span class="cm-btn">詳しく見る</span></a>
     </div>
   </div>
 </section>
